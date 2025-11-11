@@ -1,0 +1,8 @@
+# Mark the virtual environment directory as binary (no EOL conversions)
+bigdata2_env/** -text
+
+# Recommended: enforce LF for Python source files in the repository
+*.py text eol=lf
+
+# Keep notebooks as-is
+*.ipynb -text
