@@ -1,0 +1,8 @@
+,avg_vehicle_count_per_hour,avg_vehicle_count_per_hour,avg_vehicle_count_per_hour,avg_speed_kmph,avg_speed_kmph,avg_speed_kmph,traffic_density_index,traffic_density_index,traffic_density_index,no2_emission_g_per_km,no2_emission_g_per_km,no2_emission_g_per_km
+,min,mean,max,min,mean,max,min,mean,max,min,mean,max
+region,,,,,,,,,,,,
+Central,53,1010.58,1995,10,36.27,60,0.2,0.58,1.0,0.0,1.13,4.91
+East,51,1046.51,1991,10,34.52,60,0.21,0.6,1.0,0.0,1.09,4.95
+North,56,1000.96,1993,10,34.18,60,0.2,0.6,1.0,0.0,1.25,4.94
+South,53,1004.64,2000,10,35.02,60,0.2,0.59,1.0,0.0,1.2,4.97
+West,51,999.61,1997,10,35.47,60,0.2,0.59,0.99,0.0,1.24,4.98

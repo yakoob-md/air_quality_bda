@@ -1,0 +1,22 @@
+{
+  "so2_by_industry_type.png": {
+    "title": "SO\u2082 by Industry Type",
+    "description": "Identifies which industry types are the largest SO\u2082 contributors. Power plants and refineries dominate."
+  },
+  "so2_share_by_industry.png": {
+    "title": "SO\u2082 Share Distribution",
+    "description": "Pie chart showing relative contribution of each industry type to total SO\u2082 emissions."
+  },
+  "so2_by_region.png": {
+    "title": "SO\u2082 by Region",
+    "description": "Shows spatial variation in industrial pollution. Some regions have higher industrial activity."
+  },
+  "so2_vs_operation_hours.png": {
+    "title": "SO\u2082 vs Operation Hours",
+    "description": "Longer operation hours lead to higher emissions. Coal-based plants show highest SO\u2082."
+  },
+  "so2_heatmap_industry_region.png": {
+    "title": "SO\u2082 Heatmap by Industry & Region",
+    "description": "Combined view of which industries in which regions contribute most to SO\u2082 pollution."
+  }
+}

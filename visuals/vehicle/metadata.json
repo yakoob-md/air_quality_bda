@@ -1,0 +1,26 @@
+{
+  "vehicle_count_by_region.png": {
+    "title": "Vehicle Count by Region",
+    "description": "Shows traffic load distribution across Delhi regions. Higher counts indicate congested areas."
+  },
+  "speed_vs_density.png": {
+    "title": "Speed vs Density Relationship",
+    "description": "Inverse relationship between density and speed. Higher congestion = lower speed = higher emissions."
+  },
+  "vehicle_heatmap_district_type.png": {
+    "title": "Vehicle Count by District & Type",
+    "description": "Identifies high-traffic zones and vehicle type distribution. Shows which areas have specific vehicle concentrations."
+  },
+  "speed_distribution_by_vehicle_type.png": {
+    "title": "Speed by Vehicle Type",
+    "description": "Different vehicle types show varying speed patterns. Slower vehicles contribute more to congestion."
+  },
+  "correlation_traffic_emissions.png": {
+    "title": "Traffic-Emission Correlations",
+    "description": "Shows how speed, density, and vehicle count correlate with pollution. Higher density = higher emissions."
+  },
+  "emissions_by_fuel_type.png": {
+    "title": "NO\u2082 by Fuel Type",
+    "description": "Diesel and petrol vehicles produce significantly higher emissions than electric/CNG vehicles."
+  }
+}

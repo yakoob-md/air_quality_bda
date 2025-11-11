@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_db1d0370635d001be8fe1c96da358aef {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_div {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_db1d0370635d001be8fe1c96da358aef" ></div>
+        
+    
+            <div class="folium-map" id="map_div" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_db1d0370635d001be8fe1c96da358aef = L.map(
+                "map_db1d0370635d001be8fe1c96da358aef",
+                {
+                    center: [28.6139, 77.209],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_72f30ca32125e33f04382cb0d765e5e0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_72f30ca32125e33f04382cb0d765e5e0.addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+            var circle_4520dfa4b5c90133f7d15222f4e0309d = L.circle(
+                [28.75, 77.2],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+        var popup_6ca122b1b27c3f16e5da5268b255f26c = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c12db5fcf91589af7b40cbc9d3ec5c42 = $(`<div id="html_c12db5fcf91589af7b40cbc9d3ec5c42" style="width: 100.0%; height: 100.0%;">North Delhi: level ~ 188.8</div>`)[0];
+                popup_6ca122b1b27c3f16e5da5268b255f26c.setContent(html_c12db5fcf91589af7b40cbc9d3ec5c42);
+            
+        
+
+        circle_4520dfa4b5c90133f7d15222f4e0309d.bindPopup(popup_6ca122b1b27c3f16e5da5268b255f26c)
+        ;
+
+        
+    
+    
+            var circle_2c6e02f31f447b69380c2cd5b1510575 = L.circle(
+                [28.48, 77.2],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+        var popup_c00db53ec9aaf8a94a02f4000fe2444e = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5092a6ca8ccbeb61abdfac344aa19310 = $(`<div id="html_5092a6ca8ccbeb61abdfac344aa19310" style="width: 100.0%; height: 100.0%;">South Delhi: level ~ 188.8</div>`)[0];
+                popup_c00db53ec9aaf8a94a02f4000fe2444e.setContent(html_5092a6ca8ccbeb61abdfac344aa19310);
+            
+        
+
+        circle_2c6e02f31f447b69380c2cd5b1510575.bindPopup(popup_c00db53ec9aaf8a94a02f4000fe2444e)
+        ;
+
+        
+    
+    
+            var circle_e770fcbe411f746789896ff4743b7f74 = L.circle(
+                [28.64, 77.32],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+        var popup_4e711e8aafef34767b832194cceb9cae = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_818fe14be0e55f636aaa9c0d8a395265 = $(`<div id="html_818fe14be0e55f636aaa9c0d8a395265" style="width: 100.0%; height: 100.0%;">East Delhi: level ~ 188.8</div>`)[0];
+                popup_4e711e8aafef34767b832194cceb9cae.setContent(html_818fe14be0e55f636aaa9c0d8a395265);
+            
+        
+
+        circle_e770fcbe411f746789896ff4743b7f74.bindPopup(popup_4e711e8aafef34767b832194cceb9cae)
+        ;
+
+        
+    
+    
+            var circle_750ef172ed135ff1fccf9d3a8002b43e = L.circle(
+                [28.64, 77.04],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+        var popup_36c40551afed92da0b87e37490f94e7b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5947b381d1bace304587588e15f71619 = $(`<div id="html_5947b381d1bace304587588e15f71619" style="width: 100.0%; height: 100.0%;">West Delhi: level ~ 188.8</div>`)[0];
+                popup_36c40551afed92da0b87e37490f94e7b.setContent(html_5947b381d1bace304587588e15f71619);
+            
+        
+
+        circle_750ef172ed135ff1fccf9d3a8002b43e.bindPopup(popup_36c40551afed92da0b87e37490f94e7b)
+        ;
+
+        
+    
+    
+            var circle_d907d98b44662c6dc06505c6780ef8e8 = L.circle(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+        var popup_23f64d5daafe651620aaedf0771ce335 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6f565022c970c7ca8f1d4586a7a54b76 = $(`<div id="html_6f565022c970c7ca8f1d4586a7a54b76" style="width: 100.0%; height: 100.0%;">Central Delhi: level ~ 188.8</div>`)[0];
+                popup_23f64d5daafe651620aaedf0771ce335.setContent(html_6f565022c970c7ca8f1d4586a7a54b76);
+            
+        
+
+        circle_d907d98b44662c6dc06505c6780ef8e8.bindPopup(popup_23f64d5daafe651620aaedf0771ce335)
+        ;
+
+        
+    
+    
+            tile_layer_72f30ca32125e33f04382cb0d765e5e0.addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+            var map_div = L.map(
+                "map_div",
+                {
+                    center: [28.6139, 77.209],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_div_0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e", "detectRetina": false, "maxNativeZoom": 20, "maxZoom": 20, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abcd", "tms": false}
+            );
+        
+    
+            tile_layer_72f30ca32125e33f04382cb0d765e5e0.addTo(map_db1d0370635d001be8fe1c96da358aef);
+        
+    
+            tile_layer_div_0.addTo(map_div);
+        
+    
+            var circle_div_1 = L.circle(
+                [28.75, 77.2],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_div);
+        
+    
+        var popup_div_1_0 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c12db5fcf91589af7b40cbc9d3ec5c42 = $(`<div id="html_c12db5fcf91589af7b40cbc9d3ec5c42" style="width: 100.0%; height: 100.0%;">North Delhi: level ~ 188.8</div>`)[0];
+                popup_div_1_0.setContent(html_c12db5fcf91589af7b40cbc9d3ec5c42);
+            
+        
+
+        circle_div_1.bindPopup(popup_div_1_0)
+        ;
+
+        
+    
+    
+            var circle_div_2 = L.circle(
+                [28.48, 77.2],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_div);
+        
+    
+        var popup_div_2_0 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5092a6ca8ccbeb61abdfac344aa19310 = $(`<div id="html_5092a6ca8ccbeb61abdfac344aa19310" style="width: 100.0%; height: 100.0%;">South Delhi: level ~ 188.8</div>`)[0];
+                popup_div_2_0.setContent(html_5092a6ca8ccbeb61abdfac344aa19310);
+            
+        
+
+        circle_div_2.bindPopup(popup_div_2_0)
+        ;
+
+        
+    
+    
+            var circle_div_3 = L.circle(
+                [28.64, 77.32],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_div);
+        
+    
+        var popup_div_3_0 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_818fe14be0e55f636aaa9c0d8a395265 = $(`<div id="html_818fe14be0e55f636aaa9c0d8a395265" style="width: 100.0%; height: 100.0%;">East Delhi: level ~ 188.8</div>`)[0];
+                popup_div_3_0.setContent(html_818fe14be0e55f636aaa9c0d8a395265);
+            
+        
+
+        circle_div_3.bindPopup(popup_div_3_0)
+        ;
+
+        
+    
+    
+            var circle_div_4 = L.circle(
+                [28.64, 77.04],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_div);
+        
+    
+        var popup_div_4_0 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_5947b381d1bace304587588e15f71619 = $(`<div id="html_5947b381d1bace304587588e15f71619" style="width: 100.0%; height: 100.0%;">West Delhi: level ~ 188.8</div>`)[0];
+                popup_div_4_0.setContent(html_5947b381d1bace304587588e15f71619);
+            
+        
+
+        circle_div_4.bindPopup(popup_div_4_0)
+        ;
+
+        
+    
+    
+            var circle_div_5 = L.circle(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "#c8e6c9", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c8e6c9", "fillOpacity": 0.45, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 566.495446556958, "stroke": true, "weight": 3}
+            ).addTo(map_div);
+        
+    
+        var popup_div_5_0 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6f565022c970c7ca8f1d4586a7a54b76 = $(`<div id="html_6f565022c970c7ca8f1d4586a7a54b76" style="width: 100.0%; height: 100.0%;">Central Delhi: level ~ 188.8</div>`)[0];
+                popup_div_5_0.setContent(html_6f565022c970c7ca8f1d4586a7a54b76);
+            
+        
+
+        circle_div_5.bindPopup(popup_div_5_0)
+        ;
+
+        
+    
+</script>
+</html>

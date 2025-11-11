@@ -1,0 +1,8 @@
+,avg_pm10_concentration_ugm3,avg_pm10_concentration_ugm3,avg_pm10_concentration_ugm3,avg_pm10_concentration_ugm3,avg_pm2_5_concentration_ugm3,avg_pm2_5_concentration_ugm3,avg_pm2_5_concentration_ugm3,avg_pm2_5_concentration_ugm3,active_machinery_count,active_machinery_count,active_machinery_count
+,min,mean,max,std,min,mean,max,std,min,mean,max
+region,,,,,,,,,,,
+Central,83.23,317.13,598.34,157.14,40.57,201.25,398.78,107.93,2,25.55,50
+East,81.61,324.08,597.46,156.98,40.01,204.15,398.78,107.06,2,26.78,50
+North,81.03,297.21,599.75,157.0,40.71,187.51,399.76,108.52,2,25.32,50
+South,80.39,303.55,598.84,150.88,40.16,193.96,398.9,103.51,2,26.72,50
+West,80.91,315.94,599.3,152.33,40.67,195.71,399.22,105.61,2,26.08,50

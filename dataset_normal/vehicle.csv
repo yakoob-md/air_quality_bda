@@ -1,0 +1,2001 @@
+record_id,region,district,vehicle_type,avg_vehicle_count_per_hour,avg_speed_kmph,traffic_density_index,fuel_type,no2_emission_g_per_km,co_emission_g_per_km,pm2_5_emission_g_per_km,time_of_day,date_recorded
+VH001,North,North Delhi,Delivery Van,1321,35,0.28,Electric,0,1.14,0,Night,03-01-2024
+VH002,South,South Delhi,3-Wheeler,1183,11,0.72,CNG,0.54,0.38,0.24,Night,12-10-2025
+VH003,North,North Delhi,Bus,738,11,0.89,Electric,0,6.98,0,Morning,04-11-2025
+VH004,Central,South West,Delivery Van,115,19,0.24,Diesel,4.26,1.86,0.61,Afternoon,22-03-2025
+VH005,North,West Delhi,Bus,286,23,0.48,Diesel,3.79,7.52,0.82,Evening,17-07-2024
+VH006,South,West Delhi,3-Wheeler,1295,31,0.62,Electric,0,0.95,0,Afternoon,10-01-2024
+VH007,West,Central Delhi,Bus,1386,47,0.4,Petrol,0.97,4.5,0.54,Night,01-07-2025
+VH008,Central,North Delhi,Car,1294,24,0.88,CNG,0.71,0.92,0.14,Night,09-03-2024
+VH009,Central,East Delhi,Bus,778,45,0.8,Diesel,1.32,8.77,0.83,Night,05-08-2024
+VH010,West,North Delhi,Car,1650,52,0.31,Electric,0,4.96,0,Morning,23-09-2024
+VH011,Central,North East,2-Wheeler,1334,34,0.94,Diesel,2.18,6.26,0.56,Afternoon,07-08-2025
+VH012,North,South Delhi,Bus,1528,18,0.89,Petrol,0.92,0.36,0.3,Evening,05-03-2025
+VH013,Central,East Delhi,Car,1571,38,0.53,Petrol,1.75,8.32,0.42,Evening,30-08-2024
+VH014,South,North East,Car,602,34,0.31,Electric,0,5.75,0,Night,04-03-2025
+VH015,West,East Delhi,3-Wheeler,927,25,0.57,CNG,0.77,8.25,0.19,Morning,23-06-2024
+VH016,West,West Delhi,2-Wheeler,51,26,0.36,CNG,0.86,3.56,0.12,Afternoon,09-05-2025
+VH017,East,New Delhi,Truck,1582,29,0.48,Petrol,1.96,3.5,0.29,Morning,22-01-2024
+VH018,North,New Delhi,2-Wheeler,686,20,0.33,Petrol,0.53,4.19,0.32,Night,27-04-2024
+VH019,North,North East,Truck,1007,54,0.49,Electric,0,5.05,0,Night,25-08-2025
+VH020,East,North East,Truck,56,41,0.29,Petrol,1.6,5.61,0.41,Morning,22-09-2024
+VH021,West,North East,Car,475,50,0.82,Petrol,1.87,3.52,0.36,Afternoon,27-05-2025
+VH022,East,North Delhi,2-Wheeler,1375,45,0.82,Petrol,1.59,5.01,0.42,Morning,02-04-2025
+VH023,Central,North East,Truck,1251,23,0.89,Electric,0,5.02,0,Evening,28-08-2025
+VH024,South,South Delhi,3-Wheeler,234,52,0.63,Electric,0,3.99,0,Evening,22-03-2025
+VH025,West,Central Delhi,Delivery Van,1243,55,0.8,Electric,0,3.43,0,Night,06-01-2024
+VH026,South,New Delhi,Car,1162,59,0.33,Electric,0,7.6,0,Evening,02-06-2024
+VH027,North,South West,3-Wheeler,1705,36,0.79,Electric,0,8.43,0,Morning,28-03-2025
+VH028,South,North Delhi,Car,1540,24,0.7,Electric,0,5.02,0,Evening,06-05-2024
+VH029,South,Central Delhi,Truck,152,28,0.6,Petrol,0.55,2.87,0.28,Night,14-06-2025
+VH030,West,Central Delhi,3-Wheeler,861,58,0.89,Electric,0,2.48,0,Night,27-01-2024
+VH031,North,North East,2-Wheeler,884,28,0.67,CNG,0.27,9.33,0.17,Afternoon,14-02-2024
+VH032,South,Central Delhi,Delivery Van,74,14,0.69,CNG,0.49,7.68,0.13,Morning,09-01-2025
+VH033,Central,New Delhi,Bus,666,32,0.65,Electric,0,3.67,0,Afternoon,01-07-2024
+VH034,West,South Delhi,3-Wheeler,59,60,0.52,CNG,0.42,8.85,0.18,Evening,10-12-2024
+VH035,South,New Delhi,Bus,1320,44,0.59,Petrol,1.96,2.23,0.12,Evening,25-01-2024
+VH036,Central,North Delhi,Bus,1873,39,0.59,CNG,0.3,3.75,0.22,Evening,29-07-2025
+VH037,West,West Delhi,Delivery Van,1961,24,0.68,Diesel,2.55,1.05,0.98,Night,16-03-2024
+VH038,East,South West,Bus,1458,43,0.5,Petrol,0.87,9.74,0.13,Morning,12-10-2025
+VH039,North,Central Delhi,Bus,842,17,0.6,Electric,0,5.62,0,Night,29-07-2024
+VH040,West,Central Delhi,2-Wheeler,1018,33,0.71,CNG,0.53,4.78,0.23,Afternoon,22-06-2025
+VH041,East,North Delhi,Truck,944,41,0.29,Electric,0,6.77,0,Evening,17-09-2025
+VH042,North,Central Delhi,Truck,1206,40,0.42,Electric,0,1.18,0,Evening,03-04-2024
+VH043,West,Central Delhi,2-Wheeler,151,20,0.75,Diesel,3.96,6.26,1.64,Night,13-10-2024
+VH044,Central,South West,Bus,1962,24,0.52,CNG,0.86,9.95,0.24,Morning,09-12-2024
+VH045,East,Central Delhi,Truck,1320,44,0.99,CNG,0.62,0.22,0.12,Morning,09-11-2024
+VH046,Central,West Delhi,2-Wheeler,208,59,0.25,Electric,0,8.26,0,Morning,06-12-2024
+VH047,Central,New Delhi,Delivery Van,692,48,0.47,CNG,0.64,3.35,0.14,Night,27-10-2025
+VH048,East,East Delhi,3-Wheeler,1244,43,0.87,Diesel,1.18,3.8,1.35,Morning,11-09-2025
+VH049,East,South West,Bus,725,57,0.73,Petrol,1.07,2.38,0.57,Morning,28-08-2024
+VH050,Central,North Delhi,2-Wheeler,1208,18,0.4,CNG,0.48,5.44,0.29,Afternoon,14-03-2025
+VH051,South,West Delhi,Bus,688,36,0.84,Petrol,0.62,1.94,0.28,Evening,08-07-2024
+VH052,Central,South West,2-Wheeler,552,30,0.39,Petrol,1.31,5.57,0.59,Afternoon,01-08-2024
+VH053,South,West Delhi,3-Wheeler,816,19,0.64,Electric,0,1.57,0,Evening,14-06-2025
+VH054,Central,New Delhi,Truck,232,39,0.82,Diesel,2.65,7.77,1.92,Morning,23-09-2025
+VH055,North,South West,Truck,63,51,0.78,CNG,0.4,4.02,0.1,Night,03-07-2025
+VH056,North,Central Delhi,Delivery Van,1660,22,0.45,Electric,0,1.63,0,Afternoon,25-07-2024
+VH057,Central,New Delhi,3-Wheeler,1386,59,0.41,Electric,0,6.08,0,Morning,16-04-2024
+VH058,North,North Delhi,Bus,1236,48,0.88,Petrol,0.68,2.56,0.55,Night,27-07-2024
+VH059,West,Central Delhi,Car,1243,22,0.34,CNG,0.86,5.05,0.2,Evening,16-08-2025
+VH060,North,West Delhi,Car,312,10,0.95,CNG,0.34,3.55,0.21,Night,22-09-2025
+VH061,Central,South West,3-Wheeler,1714,26,0.94,CNG,0.64,7.54,0.1,Afternoon,16-05-2024
+VH062,Central,Central Delhi,Delivery Van,704,47,0.92,CNG,0.63,8.4,0.1,Afternoon,18-11-2024
+VH063,South,North Delhi,Bus,657,40,0.31,Electric,0,1.33,0,Evening,04-10-2024
+VH064,North,Central Delhi,Bus,1815,20,0.71,Petrol,1.65,4.51,0.37,Morning,11-09-2024
+VH065,North,South Delhi,2-Wheeler,1015,52,0.23,Petrol,1.15,4.74,0.53,Afternoon,01-06-2024
+VH066,South,New Delhi,2-Wheeler,1379,40,0.75,CNG,0.21,9.62,0.29,Afternoon,31-03-2024
+VH067,North,North Delhi,Bus,647,47,0.45,Petrol,1.79,8.41,0.34,Night,04-01-2025
+VH068,South,South Delhi,Truck,1881,37,0.62,CNG,0.77,8.46,0.1,Evening,21-01-2024
+VH069,East,West Delhi,Delivery Van,1788,28,0.51,Diesel,4,4.23,1.41,Afternoon,09-10-2024
+VH070,Central,South West,3-Wheeler,434,30,0.7,Diesel,3.59,5.58,0.75,Evening,09-02-2024
+VH071,South,West Delhi,Truck,477,52,0.36,Petrol,1.65,1.11,0.32,Afternoon,03-06-2025
+VH072,South,South Delhi,Bus,1103,22,0.31,Electric,0,6.34,0,Night,12-04-2024
+VH073,Central,South Delhi,Delivery Van,1075,52,0.36,CNG,0.96,2.22,0.3,Morning,24-05-2024
+VH074,South,South West,Truck,1006,29,0.92,Petrol,1.9,1.66,0.26,Night,29-07-2024
+VH075,East,East Delhi,Bus,556,57,0.22,CNG,0.66,3.98,0.15,Evening,25-11-2024
+VH076,South,West Delhi,2-Wheeler,1087,48,0.56,Diesel,1.39,8.41,1.76,Afternoon,09-03-2024
+VH077,South,New Delhi,2-Wheeler,1105,30,0.21,CNG,0.48,0.59,0.09,Evening,05-10-2025
+VH078,West,North Delhi,Car,654,10,0.72,CNG,0.93,2.03,0.17,Afternoon,14-06-2025
+VH079,Central,North Delhi,Delivery Van,108,37,0.71,Petrol,1.73,6.02,0.49,Afternoon,29-01-2024
+VH080,East,North Delhi,Truck,902,19,0.65,Petrol,1.33,6.7,0.12,Morning,25-09-2025
+VH081,North,South Delhi,2-Wheeler,1273,15,0.33,Electric,0,0.98,0,Evening,03-07-2024
+VH082,North,Central Delhi,Delivery Van,1303,33,0.89,Petrol,1.63,9.2,0.42,Afternoon,02-08-2024
+VH083,North,East Delhi,2-Wheeler,103,34,0.26,Diesel,4.5,7.9,1.05,Afternoon,26-12-2024
+VH084,North,South West,Car,126,35,0.76,Electric,0,5.32,0,Night,31-03-2024
+VH085,Central,South Delhi,3-Wheeler,1912,15,0.69,Petrol,1.4,10,0.18,Evening,20-06-2024
+VH086,East,North Delhi,3-Wheeler,1779,10,0.6,CNG,1,6.36,0.25,Night,12-08-2025
+VH087,East,New Delhi,Bus,824,46,0.81,Petrol,1.23,3.5,0.33,Evening,05-01-2025
+VH088,North,North East,Delivery Van,331,59,0.76,Diesel,2.12,8.59,1.05,Night,14-07-2024
+VH089,North,South Delhi,Truck,1514,47,0.67,Electric,0,4.26,0,Afternoon,05-08-2024
+VH090,North,Central Delhi,Bus,1752,49,0.33,Electric,0,6.43,0,Morning,18-10-2024
+VH091,West,Central Delhi,Car,748,37,0.22,Diesel,3.95,0.84,1.86,Night,31-08-2025
+VH092,East,South Delhi,2-Wheeler,1483,28,0.39,Petrol,1.9,2.06,0.13,Night,24-09-2024
+VH093,Central,North Delhi,Truck,1155,30,0.54,Petrol,0.65,6.58,0.54,Evening,05-01-2025
+VH094,East,South West,Delivery Van,1536,25,0.97,CNG,0.44,8.08,0.16,Night,10-08-2025
+VH095,North,South West,Car,254,14,0.34,CNG,0.42,7.64,0.08,Evening,28-01-2024
+VH096,East,South Delhi,Bus,104,50,0.89,Petrol,0.91,1.4,0.31,Afternoon,17-02-2025
+VH097,West,East Delhi,2-Wheeler,1334,38,0.2,Petrol,0.73,1.87,0.35,Evening,08-08-2025
+VH098,West,Central Delhi,Car,664,54,0.32,CNG,0.59,4.88,0.13,Evening,17-01-2025
+VH099,East,North East,2-Wheeler,1183,17,0.59,Diesel,1.31,9.38,1.36,Night,30-03-2024
+VH100,West,West Delhi,Delivery Van,1128,17,0.96,CNG,0.96,4.38,0.09,Afternoon,28-10-2024
+VH101,Central,South West,2-Wheeler,190,59,0.73,Petrol,0.77,1.5,0.59,Afternoon,11-04-2024
+VH102,West,East Delhi,3-Wheeler,1742,36,0.72,Petrol,1.1,0.32,0.32,Night,10-03-2024
+VH103,South,South West,Car,1202,39,0.51,Diesel,1.51,5.57,1.53,Afternoon,09-08-2024
+VH104,Central,South Delhi,2-Wheeler,172,11,0.54,Diesel,4.19,5.88,1.8,Morning,18-12-2024
+VH105,North,Central Delhi,Truck,468,29,0.43,Diesel,1.09,7.63,0.9,Evening,21-02-2024
+VH106,South,North Delhi,Bus,161,19,0.89,CNG,0.98,3.44,0.08,Night,11-05-2025
+VH107,North,North Delhi,Delivery Van,1417,53,0.62,Electric,0,6.5,0,Evening,14-04-2024
+VH108,South,North Delhi,Truck,688,12,0.9,Diesel,4.97,3.13,1.91,Night,11-10-2024
+VH109,West,New Delhi,Car,1375,41,0.69,CNG,0.67,3.7,0.08,Morning,21-06-2025
+VH110,South,North Delhi,2-Wheeler,1429,13,0.59,CNG,0.74,7.48,0.24,Night,11-10-2025
+VH111,North,South West,3-Wheeler,1268,28,0.28,Petrol,1.22,1.47,0.53,Evening,30-11-2024
+VH112,West,North East,Truck,1767,16,0.54,Diesel,2.63,5.89,1.94,Afternoon,15-10-2025
+VH113,South,West Delhi,Truck,1423,14,0.89,Electric,0,9.32,0,Evening,16-04-2025
+VH114,West,Central Delhi,3-Wheeler,914,17,0.57,Diesel,1.81,5.97,1.79,Morning,03-02-2025
+VH115,North,North Delhi,Delivery Van,400,35,0.35,CNG,0.68,9.19,0.11,Afternoon,25-09-2024
+VH116,Central,Central Delhi,Delivery Van,243,24,0.4,CNG,0.34,1.86,0.12,Night,15-12-2024
+VH117,West,North Delhi,Bus,1556,29,0.64,Petrol,1.94,0.84,0.53,Morning,07-03-2025
+VH118,North,Central Delhi,Truck,1612,10,0.72,Diesel,2.59,4.24,1.14,Evening,11-08-2024
+VH119,South,Central Delhi,Bus,123,53,0.29,CNG,0.71,9.76,0.3,Afternoon,22-03-2025
+VH120,South,North East,3-Wheeler,1537,54,0.44,Diesel,4.35,4.56,1.88,Evening,17-05-2025
+VH121,East,Central Delhi,3-Wheeler,1962,24,0.32,Diesel,1.37,7.49,0.78,Evening,22-04-2025
+VH122,Central,New Delhi,Bus,423,13,0.69,Diesel,4.01,9.78,1.87,Morning,18-07-2024
+VH123,East,New Delhi,2-Wheeler,1519,34,0.68,Diesel,2.72,4.82,1.91,Evening,26-08-2024
+VH124,West,South Delhi,Bus,1451,41,0.57,CNG,0.35,3.29,0.2,Morning,29-11-2024
+VH125,South,North Delhi,Car,1668,60,0.52,CNG,0.67,4.59,0.28,Night,02-01-2024
+VH126,North,West Delhi,Car,1139,12,0.56,Petrol,1.23,4.7,0.36,Evening,08-04-2024
+VH127,North,North East,Bus,1719,57,0.74,CNG,0.56,2.61,0.13,Evening,12-02-2024
+VH128,East,New Delhi,Delivery Van,558,12,0.42,CNG,0.71,8.53,0.07,Morning,03-09-2024
+VH129,North,South West,Car,1667,26,0.69,Electric,0,0.37,0,Morning,01-02-2025
+VH130,South,West Delhi,2-Wheeler,935,40,0.76,Diesel,4.46,6.53,1.45,Morning,11-02-2025
+VH131,West,South Delhi,2-Wheeler,613,12,0.67,Petrol,1.82,3.42,0.59,Morning,15-08-2025
+VH132,East,South West,Truck,1242,35,0.79,CNG,0.52,6.88,0.1,Evening,30-07-2024
+VH133,South,South Delhi,Bus,163,54,0.56,Petrol,1.47,2.06,0.5,Evening,22-07-2025
+VH134,West,New Delhi,2-Wheeler,913,29,0.39,Diesel,2.07,3.13,0.6,Night,15-01-2024
+VH135,West,North East,Delivery Van,1363,55,0.63,Petrol,1.69,1.02,0.24,Night,04-01-2024
+VH136,East,New Delhi,2-Wheeler,517,45,0.72,Petrol,1.04,9.5,0.26,Night,16-08-2024
+VH137,South,West Delhi,Car,1122,35,0.92,Diesel,1.9,2.59,1.12,Morning,11-08-2025
+VH138,East,South West,3-Wheeler,95,54,0.87,Diesel,1.75,5.8,0.83,Night,15-01-2025
+VH139,North,South Delhi,3-Wheeler,1125,16,0.58,Diesel,4.07,4.03,1.14,Afternoon,06-02-2025
+VH140,Central,South Delhi,Truck,1626,46,0.58,Petrol,1.37,8.68,0.45,Night,11-04-2025
+VH141,Central,Central Delhi,Delivery Van,1295,42,0.23,Diesel,4.04,1.17,1.63,Afternoon,13-04-2025
+VH142,North,New Delhi,3-Wheeler,1168,59,0.41,Diesel,4.25,7.6,0.91,Morning,27-02-2025
+VH143,East,West Delhi,3-Wheeler,599,56,0.5,Petrol,1.17,1.45,0.55,Evening,13-08-2025
+VH144,South,South Delhi,Delivery Van,1782,25,0.46,Petrol,1.68,8.07,0.48,Morning,09-05-2025
+VH145,East,North East,Delivery Van,879,35,0.28,Electric,0,9.6,0,Night,01-09-2024
+VH146,East,West Delhi,Delivery Van,1273,43,0.99,Diesel,3.77,6.18,1.66,Morning,13-06-2025
+VH147,South,North East,2-Wheeler,1893,60,0.21,Petrol,1.07,3.84,0.45,Evening,04-06-2025
+VH148,North,East Delhi,Bus,624,12,0.55,Diesel,1.09,3.26,1.25,Night,03-11-2024
+VH149,East,South Delhi,2-Wheeler,973,46,0.5,Diesel,1.16,1.53,1.35,Afternoon,14-04-2025
+VH150,West,North Delhi,3-Wheeler,1814,55,0.67,CNG,0.48,3.15,0.18,Night,10-11-2025
+VH151,South,West Delhi,3-Wheeler,1408,17,0.74,Electric,0,6.86,0,Evening,19-01-2025
+VH152,West,Central Delhi,Car,1078,53,0.54,Diesel,1.59,2.25,0.51,Night,17-03-2025
+VH153,Central,North Delhi,Delivery Van,1648,60,0.7,Electric,0,9.66,0,Evening,15-07-2024
+VH154,West,South Delhi,2-Wheeler,765,13,0.23,CNG,0.51,9.76,0.1,Morning,11-05-2025
+VH155,South,South Delhi,Truck,1633,21,0.29,Petrol,1.45,4.63,0.18,Evening,20-04-2025
+VH156,West,North Delhi,Car,1049,44,0.92,Diesel,2.51,1.61,1.92,Morning,13-07-2025
+VH157,East,East Delhi,Delivery Van,658,44,0.82,Electric,0,5.49,0,Afternoon,05-11-2025
+VH158,North,West Delhi,3-Wheeler,185,38,0.26,Petrol,1.59,1.13,0.52,Evening,12-02-2025
+VH159,South,East Delhi,Delivery Van,1327,12,0.3,CNG,0.26,8.67,0.16,Morning,02-03-2024
+VH160,West,North East,Truck,1006,18,0.21,Petrol,1.12,6.93,0.54,Evening,23-07-2025
+VH161,West,South West,Truck,1218,53,0.3,Electric,0,8.09,0,Morning,28-02-2024
+VH162,Central,North East,3-Wheeler,1141,58,0.78,Electric,0,6.85,0,Evening,04-08-2024
+VH163,East,North Delhi,Truck,905,52,1,Petrol,1.67,3.25,0.41,Evening,28-04-2024
+VH164,West,South Delhi,Car,251,58,0.27,Petrol,1.98,7.36,0.56,Evening,24-01-2024
+VH165,North,North East,Delivery Van,1684,10,0.85,Diesel,1.63,8.33,2,Night,25-07-2025
+VH166,South,Central Delhi,Car,519,13,0.93,Petrol,1.66,8.81,0.42,Night,16-02-2025
+VH167,West,West Delhi,Truck,1303,46,0.32,Petrol,1.79,8.75,0.18,Afternoon,13-03-2025
+VH168,North,North East,3-Wheeler,274,51,0.93,Electric,0,2.49,0,Morning,20-04-2024
+VH169,North,New Delhi,2-Wheeler,370,37,0.47,Petrol,0.66,6.72,0.44,Morning,22-03-2024
+VH170,Central,West Delhi,Bus,161,37,0.97,CNG,0.43,9.47,0.12,Evening,13-02-2024
+VH171,East,East Delhi,3-Wheeler,1237,58,0.73,Petrol,0.94,4.67,0.29,Afternoon,23-12-2024
+VH172,Central,Central Delhi,Car,1688,29,0.36,Electric,0,9.97,0,Evening,17-02-2025
+VH173,North,South West,Truck,173,29,0.46,Electric,0,7.92,0,Night,11-03-2025
+VH174,South,North East,2-Wheeler,1978,49,0.23,CNG,0.69,5.77,0.23,Evening,04-07-2025
+VH175,East,North East,Car,614,12,0.36,Petrol,1.4,1.61,0.42,Morning,24-08-2024
+VH176,South,North Delhi,2-Wheeler,890,11,0.31,Diesel,2.12,9.24,1.81,Afternoon,13-07-2025
+VH177,East,North Delhi,3-Wheeler,1750,11,0.74,Electric,0,4.66,0,Evening,16-02-2024
+VH178,South,South West,2-Wheeler,992,41,0.63,Diesel,3.89,1.97,1.08,Evening,27-01-2025
+VH179,Central,East Delhi,2-Wheeler,386,21,0.97,Diesel,1.77,1.94,0.51,Afternoon,21-05-2025
+VH180,East,Central Delhi,Delivery Van,1651,44,0.76,CNG,0.52,7.4,0.11,Afternoon,26-03-2024
+VH181,South,West Delhi,Truck,1629,40,0.62,Electric,0,1.8,0,Morning,21-08-2025
+VH182,West,West Delhi,3-Wheeler,865,39,0.4,CNG,0.59,3.49,0.14,Morning,14-03-2025
+VH183,Central,Central Delhi,Bus,1724,60,0.83,Diesel,3.64,5.81,1.14,Morning,04-11-2025
+VH184,Central,West Delhi,3-Wheeler,909,48,0.96,CNG,0.61,3.11,0.18,Night,02-07-2024
+VH185,West,North East,Car,1379,35,0.67,Petrol,1.78,6.73,0.24,Evening,25-01-2024
+VH186,Central,South West,3-Wheeler,376,14,0.71,Electric,0,6.68,0,Morning,20-01-2025
+VH187,South,New Delhi,Car,1102,15,1,Electric,0,4.39,0,Afternoon,28-09-2024
+VH188,South,East Delhi,2-Wheeler,663,50,0.61,Diesel,2.4,6.15,0.82,Afternoon,23-06-2024
+VH189,East,South West,3-Wheeler,796,51,0.53,CNG,0.9,7.07,0.18,Morning,18-04-2024
+VH190,North,North East,Bus,816,39,0.79,Petrol,1.29,9.86,0.48,Morning,01-09-2025
+VH191,West,North East,2-Wheeler,826,24,0.77,Electric,0,3,0,Morning,15-01-2025
+VH192,East,South West,2-Wheeler,443,14,0.8,Electric,0,4.66,0,Afternoon,11-03-2024
+VH193,East,East Delhi,Car,1309,41,0.8,Electric,0,9.57,0,Night,13-06-2025
+VH194,North,South West,Delivery Van,1256,48,0.36,Petrol,1.11,0.4,0.13,Night,07-08-2024
+VH195,East,North Delhi,Truck,1261,20,0.31,Petrol,1.43,9.01,0.11,Evening,24-01-2024
+VH196,North,North Delhi,Car,1983,31,0.43,Diesel,2.07,2.39,1.49,Night,23-07-2025
+VH197,East,North East,Delivery Van,1594,49,0.81,Electric,0,5.88,0,Night,14-06-2025
+VH198,Central,South Delhi,3-Wheeler,380,20,0.42,Petrol,0.83,8.15,0.44,Morning,29-06-2025
+VH199,Central,New Delhi,2-Wheeler,935,17,0.57,Diesel,4.49,5.24,1.24,Night,01-04-2025
+VH200,South,South West,3-Wheeler,814,48,0.74,CNG,0.8,8.11,0.06,Evening,03-05-2024
+VH201,Central,North Delhi,Car,562,56,0.69,Petrol,1.1,3.46,0.44,Evening,22-06-2024
+VH202,North,North Delhi,Truck,1611,32,0.77,CNG,0.52,4.08,0.06,Night,16-07-2024
+VH203,Central,South Delhi,Bus,1207,38,0.33,Petrol,1.61,3.94,0.44,Afternoon,06-09-2024
+VH204,West,Central Delhi,Bus,1331,36,0.52,Electric,0,4.35,0,Evening,08-11-2024
+VH205,North,South West,3-Wheeler,752,15,0.31,Petrol,1.16,9.25,0.45,Morning,01-05-2025
+VH206,North,South Delhi,Car,236,36,0.61,Diesel,4.42,6.93,0.7,Morning,06-06-2024
+VH207,Central,New Delhi,Truck,706,43,0.53,Petrol,1.72,7.38,0.54,Night,12-01-2024
+VH208,South,South West,Car,1578,45,0.33,Diesel,3.84,7.18,0.81,Night,27-09-2024
+VH209,South,Central Delhi,2-Wheeler,1692,19,0.58,Electric,0,1.2,0,Night,07-11-2024
+VH210,South,West Delhi,2-Wheeler,825,24,0.25,Electric,0,1.79,0,Afternoon,26-12-2024
+VH211,East,North Delhi,Car,1075,56,0.43,Diesel,3.42,6.08,1.74,Afternoon,28-07-2024
+VH212,East,South West,Bus,693,17,0.97,Petrol,0.54,6.45,0.28,Afternoon,25-03-2025
+VH213,North,New Delhi,Bus,624,31,0.91,Diesel,1.85,9.59,1.48,Morning,05-01-2024
+VH214,Central,South West,3-Wheeler,652,17,0.97,Diesel,1.09,4.66,1.62,Afternoon,22-01-2025
+VH215,Central,North East,2-Wheeler,1154,25,0.77,CNG,0.97,2.84,0.25,Night,05-01-2024
+VH216,North,South Delhi,Bus,289,14,0.75,Petrol,0.51,1.45,0.4,Afternoon,14-04-2025
+VH217,East,North Delhi,2-Wheeler,226,14,0.6,Petrol,0.81,1.95,0.42,Evening,26-05-2024
+VH218,Central,East Delhi,Delivery Van,924,49,0.37,Diesel,2.94,5.58,0.99,Evening,26-09-2025
+VH219,North,South West,Car,1911,51,0.38,Diesel,4.09,6.55,1.44,Afternoon,18-05-2025
+VH220,West,North Delhi,3-Wheeler,806,16,0.56,Electric,0,9.85,0,Evening,07-09-2024
+VH221,Central,Central Delhi,Delivery Van,787,43,0.75,Electric,0,3.9,0,Night,24-01-2024
+VH222,East,Central Delhi,2-Wheeler,970,27,0.48,Electric,0,8.6,0,Evening,26-04-2025
+VH223,South,North Delhi,Car,175,28,0.77,CNG,0.55,3.51,0.12,Afternoon,26-04-2024
+VH224,West,North East,3-Wheeler,1509,46,0.79,Diesel,3.85,2.94,1.09,Night,27-09-2025
+VH225,Central,East Delhi,Bus,101,52,0.85,Petrol,1.17,8.29,0.31,Morning,15-10-2025
+VH226,Central,South Delhi,3-Wheeler,1056,42,0.39,Electric,0,1.96,0,Afternoon,12-02-2025
+VH227,South,Central Delhi,Truck,1083,26,0.53,Electric,0,9.69,0,Afternoon,27-08-2025
+VH228,Central,East Delhi,Bus,1887,59,0.26,Electric,0,5.73,0,Afternoon,14-04-2025
+VH229,South,New Delhi,Truck,414,57,0.82,Electric,0,1.63,0,Night,13-02-2024
+VH230,Central,South West,2-Wheeler,310,13,0.32,Petrol,1.78,5.88,0.39,Night,25-12-2024
+VH231,West,East Delhi,Car,1594,23,0.72,CNG,0.71,0.42,0.24,Afternoon,26-08-2025
+VH232,South,West Delhi,3-Wheeler,853,35,0.95,Petrol,1.03,7.87,0.46,Morning,13-03-2025
+VH233,South,North East,3-Wheeler,1483,47,0.57,Diesel,3.5,0.38,0.82,Evening,26-05-2024
+VH234,Central,North Delhi,Truck,1826,16,0.58,CNG,0.44,4.15,0.18,Afternoon,20-05-2024
+VH235,South,West Delhi,3-Wheeler,1127,46,0.91,Electric,0,6.58,0,Night,24-01-2025
+VH236,South,New Delhi,Truck,1799,47,0.41,Diesel,3.51,1.44,1.86,Night,06-04-2025
+VH237,North,South Delhi,Truck,1343,54,0.87,CNG,0.48,7.68,0.24,Evening,22-09-2024
+VH238,Central,West Delhi,Bus,1436,19,0.51,Electric,0,8.04,0,Afternoon,12-08-2025
+VH239,Central,New Delhi,Delivery Van,851,59,0.28,CNG,0.91,3.43,0.23,Evening,05-06-2025
+VH240,West,South Delhi,2-Wheeler,1707,50,0.97,Electric,0,0.23,0,Evening,28-07-2024
+VH241,North,East Delhi,Bus,889,37,0.93,Electric,0,6.87,0,Night,10-04-2024
+VH242,Central,North Delhi,Delivery Van,448,19,0.61,Petrol,1.3,2.37,0.34,Night,02-01-2024
+VH243,West,East Delhi,2-Wheeler,1590,14,0.39,Diesel,2.57,6.91,1.74,Morning,31-07-2025
+VH244,East,South Delhi,Bus,1912,43,0.55,Electric,0,3.77,0,Morning,16-05-2025
+VH245,West,South West,Bus,572,17,0.91,Petrol,1.13,2.57,0.46,Night,05-04-2025
+VH246,South,South Delhi,3-Wheeler,1252,37,0.59,Diesel,4.32,0.68,0.68,Afternoon,22-02-2024
+VH247,Central,New Delhi,Car,407,56,0.9,Electric,0,5.94,0,Morning,05-09-2024
+VH248,East,North Delhi,Delivery Van,928,25,0.71,CNG,0.34,0.68,0.23,Evening,27-07-2024
+VH249,Central,North East,Car,54,60,0.5,CNG,0.26,4.23,0.2,Evening,05-07-2025
+VH250,North,North East,Bus,1242,15,0.37,CNG,0.85,0.39,0.19,Evening,06-01-2025
+VH251,Central,South Delhi,2-Wheeler,1283,46,0.7,CNG,0.69,2.18,0.24,Morning,26-06-2025
+VH252,Central,South Delhi,Car,578,48,0.81,Diesel,1.98,9.73,0.82,Evening,20-04-2025
+VH253,North,Central Delhi,Truck,1199,14,0.94,CNG,0.38,7.15,0.18,Afternoon,21-07-2025
+VH254,Central,North Delhi,Delivery Van,1633,25,0.49,Petrol,0.92,5.32,0.37,Morning,01-02-2024
+VH255,Central,East Delhi,3-Wheeler,836,11,0.2,Petrol,1.31,9.56,0.29,Morning,03-10-2025
+VH256,West,Central Delhi,Bus,120,17,0.37,Electric,0,2.46,0,Morning,20-02-2024
+VH257,North,New Delhi,2-Wheeler,598,25,0.5,Electric,0,8.56,0,Morning,08-05-2025
+VH258,North,North East,2-Wheeler,860,59,0.59,Electric,0,5.12,0,Afternoon,10-05-2024
+VH259,Central,North East,Truck,813,20,0.65,Diesel,1.18,8.16,0.78,Night,03-04-2025
+VH260,West,West Delhi,Delivery Van,443,40,0.68,Electric,0,0.48,0,Morning,31-03-2024
+VH261,East,Central Delhi,3-Wheeler,1526,41,0.94,CNG,0.28,9.25,0.14,Night,27-04-2025
+VH262,Central,New Delhi,Bus,1657,55,0.75,CNG,0.62,3.3,0.14,Afternoon,12-04-2025
+VH263,North,North East,Bus,131,16,0.66,Electric,0,1.38,0,Evening,25-08-2024
+VH264,West,Central Delhi,3-Wheeler,1429,13,0.3,Diesel,3.75,2.37,1.83,Morning,11-01-2024
+VH265,South,South Delhi,3-Wheeler,1007,55,0.21,Petrol,1.92,5.19,0.32,Evening,24-04-2024
+VH266,West,West Delhi,3-Wheeler,1929,41,0.38,Diesel,1.25,8.08,0.73,Morning,19-04-2025
+VH267,Central,South Delhi,Truck,968,35,0.44,CNG,0.77,6.9,0.11,Night,10-01-2025
+VH268,Central,South West,2-Wheeler,765,11,0.24,Petrol,1.74,5.03,0.59,Morning,28-01-2024
+VH269,Central,South West,Truck,1481,52,0.34,Petrol,1.39,4.83,0.24,Afternoon,28-02-2025
+VH270,East,East Delhi,2-Wheeler,1748,26,0.41,CNG,0.44,2.78,0.23,Morning,12-07-2025
+VH271,Central,North Delhi,3-Wheeler,539,33,0.95,CNG,0.96,6.72,0.22,Afternoon,04-03-2024
+VH272,North,North Delhi,Car,1818,30,0.95,Petrol,1.49,0.51,0.28,Evening,28-07-2025
+VH273,West,North East,3-Wheeler,1796,18,0.91,Diesel,1.12,3.41,0.87,Morning,05-02-2025
+VH274,Central,New Delhi,3-Wheeler,1318,14,0.89,CNG,0.8,4.19,0.12,Afternoon,19-11-2024
+VH275,West,West Delhi,Truck,251,56,0.5,Diesel,2.64,8.45,1.23,Afternoon,17-08-2025
+VH276,East,West Delhi,Delivery Van,158,32,0.5,Electric,0,2.18,0,Morning,11-12-2024
+VH277,South,North East,Car,81,59,0.61,Petrol,1.22,2.5,0.28,Morning,06-06-2024
+VH278,North,South Delhi,2-Wheeler,296,49,0.49,Petrol,1.74,5.69,0.36,Morning,07-06-2024
+VH279,East,South West,Bus,610,42,0.43,Electric,0,9.71,0,Evening,09-06-2024
+VH280,East,North Delhi,Truck,649,48,0.77,Petrol,0.99,1.07,0.46,Morning,07-06-2025
+VH281,East,South West,Delivery Van,783,35,0.6,Electric,0,2.48,0,Evening,20-04-2025
+VH282,Central,Central Delhi,Bus,923,49,0.33,Diesel,1.85,2.67,0.63,Afternoon,09-08-2024
+VH283,Central,South West,3-Wheeler,294,59,0.69,Petrol,1.76,4.55,0.58,Evening,08-08-2024
+VH284,North,North Delhi,2-Wheeler,1837,58,0.61,Petrol,0.55,3.31,0.48,Night,22-10-2025
+VH285,East,East Delhi,Car,56,13,0.53,Diesel,2.7,8.43,0.56,Afternoon,26-09-2025
+VH286,Central,North East,Delivery Van,441,29,0.95,CNG,0.47,5.1,0.12,Morning,15-03-2025
+VH287,West,South West,Truck,1251,54,0.93,Petrol,0.61,4.82,0.57,Night,23-01-2024
+VH288,East,North East,3-Wheeler,1585,52,0.38,Petrol,0.68,9.47,0.16,Afternoon,07-05-2025
+VH289,East,North Delhi,3-Wheeler,759,26,0.61,Diesel,3.18,8.19,1.04,Evening,24-10-2024
+VH290,South,North Delhi,2-Wheeler,325,35,0.62,CNG,0.55,6.68,0.12,Night,18-02-2025
+VH291,Central,Central Delhi,Bus,1659,37,0.97,Petrol,0.99,4.1,0.11,Afternoon,12-10-2025
+VH292,East,South Delhi,3-Wheeler,1200,13,0.47,Petrol,0.79,4.48,0.37,Night,24-01-2024
+VH293,South,West Delhi,Bus,1433,28,0.45,Diesel,3.82,2.31,0.65,Afternoon,24-02-2025
+VH294,West,New Delhi,Car,750,26,0.59,Petrol,1.33,7.54,0.15,Evening,27-05-2024
+VH295,South,South West,2-Wheeler,657,29,0.72,Diesel,4.33,7.38,1.98,Afternoon,16-05-2024
+VH296,East,North Delhi,Bus,1822,49,0.43,Electric,0,5.19,0,Afternoon,02-02-2025
+VH297,South,South Delhi,Delivery Van,1905,28,0.87,Petrol,1.61,9.99,0.11,Afternoon,27-03-2024
+VH298,East,North East,Delivery Van,1200,21,0.8,Electric,0,8.58,0,Afternoon,04-11-2025
+VH299,South,West Delhi,Bus,1491,53,0.54,Electric,0,3.61,0,Afternoon,06-04-2024
+VH300,East,Central Delhi,Truck,469,53,0.23,CNG,0.81,5.4,0.28,Night,11-01-2024
+VH301,Central,South West,Bus,53,40,0.79,CNG,0.75,6.02,0.11,Evening,08-05-2025
+VH302,North,South Delhi,Delivery Van,707,58,0.21,Electric,0,8.18,0,Morning,12-06-2024
+VH303,Central,East Delhi,Truck,508,53,0.89,Electric,0,5.54,0,Afternoon,13-08-2024
+VH304,East,New Delhi,Bus,929,41,0.54,Electric,0,6.04,0,Night,26-01-2024
+VH305,West,South Delhi,2-Wheeler,181,34,0.97,Diesel,1.14,4.43,1.27,Evening,11-08-2024
+VH306,Central,North Delhi,Bus,1061,16,0.35,Electric,0,8.84,0,Morning,29-03-2025
+VH307,South,New Delhi,Bus,1528,41,0.77,Electric,0,4.37,0,Afternoon,16-07-2025
+VH308,West,East Delhi,3-Wheeler,261,23,0.45,Petrol,1.62,0.21,0.37,Afternoon,14-04-2025
+VH309,East,North Delhi,Delivery Van,1690,55,0.84,Petrol,1.92,5.67,0.18,Evening,02-06-2024
+VH310,South,North Delhi,Delivery Van,492,18,0.82,Petrol,1.64,5.11,0.58,Evening,11-09-2025
+VH311,South,West Delhi,2-Wheeler,219,11,0.47,CNG,0.98,7.45,0.08,Evening,04-01-2025
+VH312,West,South West,Bus,1268,37,0.49,Electric,0,0.7,0,Evening,25-06-2025
+VH313,Central,Central Delhi,Truck,1374,30,0.63,Diesel,4.39,8.26,0.55,Night,10-11-2025
+VH314,West,New Delhi,Bus,649,46,0.84,Electric,0,5.36,0,Afternoon,19-08-2025
+VH315,West,South Delhi,Car,1172,19,0.25,Petrol,1.74,7.91,0.57,Evening,02-06-2024
+VH316,East,West Delhi,Car,1706,48,0.32,CNG,0.8,9.33,0.22,Evening,05-07-2024
+VH317,Central,South Delhi,Delivery Van,1689,49,0.79,Diesel,2.04,4.89,1.34,Night,25-07-2024
+VH318,East,West Delhi,Truck,1710,11,0.64,Electric,0,3.17,0,Night,30-03-2025
+VH319,North,Central Delhi,2-Wheeler,1476,41,0.88,Petrol,1.7,0.84,0.23,Morning,06-05-2024
+VH320,North,West Delhi,Delivery Van,101,20,0.43,CNG,0.42,4.84,0.16,Afternoon,10-04-2025
+VH321,West,North Delhi,3-Wheeler,1532,24,0.83,Electric,0,0.6,0,Morning,18-10-2024
+VH322,North,West Delhi,Truck,1255,42,0.3,CNG,0.66,1.53,0.13,Evening,09-04-2025
+VH323,North,South Delhi,Delivery Van,1713,35,0.72,Electric,0,6.26,0,Night,15-09-2025
+VH324,East,Central Delhi,Delivery Van,139,22,0.35,Electric,0,7.16,0,Evening,20-07-2024
+VH325,Central,East Delhi,2-Wheeler,1240,17,0.46,Diesel,3.56,5.11,1.87,Afternoon,13-09-2024
+VH326,South,Central Delhi,Car,920,55,0.92,Diesel,3.26,6.74,1.28,Morning,19-02-2024
+VH327,Central,North East,3-Wheeler,1305,43,0.87,Petrol,0.58,7,0.4,Morning,09-07-2024
+VH328,East,South Delhi,Car,482,25,0.43,Electric,0,3.41,0,Night,19-10-2025
+VH329,North,South West,Delivery Van,1006,26,0.74,Diesel,2.69,3.21,1.96,Night,05-11-2025
+VH330,West,West Delhi,Truck,1690,31,0.56,Petrol,1.11,1.98,0.36,Afternoon,25-01-2024
+VH331,South,Central Delhi,2-Wheeler,1062,33,0.49,Electric,0,3.36,0,Morning,21-03-2025
+VH332,West,East Delhi,Car,52,52,0.23,CNG,0.41,1.13,0.3,Morning,23-10-2024
+VH333,East,West Delhi,Bus,489,10,0.49,Diesel,4.95,8.66,0.94,Evening,18-05-2024
+VH334,West,South Delhi,3-Wheeler,469,49,0.63,Electric,0,5.99,0,Afternoon,29-02-2024
+VH335,South,West Delhi,Delivery Van,711,31,0.79,Electric,0,9.41,0,Afternoon,16-01-2024
+VH336,East,North Delhi,3-Wheeler,1082,14,0.82,Electric,0,1.61,0,Night,05-02-2025
+VH337,Central,North East,Bus,1505,12,0.56,CNG,0.88,4.26,0.1,Night,13-02-2025
+VH338,South,South Delhi,3-Wheeler,341,36,0.34,Diesel,4.12,9.59,1.93,Morning,12-07-2024
+VH339,North,South West,Truck,1241,54,0.32,Diesel,1.82,5.65,1.02,Evening,20-05-2025
+VH340,North,South Delhi,Truck,1439,47,0.56,Diesel,1.41,2.15,0.72,Evening,14-12-2024
+VH341,North,South Delhi,Truck,256,40,0.66,Electric,0,3.12,0,Evening,02-09-2025
+VH342,West,North Delhi,2-Wheeler,1331,58,0.21,CNG,0.24,0.46,0.27,Afternoon,17-06-2025
+VH343,North,West Delhi,2-Wheeler,1952,23,0.3,Diesel,1.69,7.33,1.29,Morning,14-06-2025
+VH344,Central,Central Delhi,Car,107,16,0.61,CNG,0.66,4.66,0.19,Afternoon,15-10-2024
+VH345,East,East Delhi,Delivery Van,227,28,0.24,Electric,0,2.85,0,Evening,22-06-2025
+VH346,Central,North Delhi,Bus,1177,53,0.69,Electric,0,3.19,0,Night,11-01-2024
+VH347,East,East Delhi,Car,397,43,0.8,CNG,0.52,4.35,0.08,Night,08-04-2024
+VH348,North,North East,3-Wheeler,1313,60,0.6,Diesel,4.42,2.97,0.63,Afternoon,08-01-2025
+VH349,Central,West Delhi,Car,848,59,0.99,Petrol,1.21,1.94,0.1,Morning,17-03-2024
+VH350,Central,South West,Truck,1469,38,0.99,Petrol,1.48,5.99,0.49,Evening,21-09-2025
+VH351,West,East Delhi,Truck,1340,46,0.2,Electric,0,7.45,0,Afternoon,04-06-2024
+VH352,Central,South West,Delivery Van,1124,32,0.98,Petrol,1.09,3.12,0.12,Night,16-06-2024
+VH353,West,North Delhi,Car,1001,25,0.33,Electric,0,1.45,0,Evening,01-02-2025
+VH354,North,South West,2-Wheeler,417,48,0.29,Petrol,1.31,3.64,0.32,Morning,03-06-2024
+VH355,South,South West,Delivery Van,1915,45,0.79,Petrol,1.16,7.07,0.28,Night,10-04-2024
+VH356,Central,South Delhi,Delivery Van,783,24,0.52,Electric,0,3.78,0,Morning,23-12-2024
+VH357,West,New Delhi,Truck,1719,35,0.88,CNG,0.49,0.92,0.19,Evening,19-11-2024
+VH358,Central,North East,3-Wheeler,326,60,0.2,Diesel,2.87,5.73,0.95,Morning,25-06-2025
+VH359,North,Central Delhi,Car,1177,48,0.56,Diesel,4.06,9.76,1.88,Night,12-06-2025
+VH360,East,New Delhi,3-Wheeler,613,21,0.71,Electric,0,4.61,0,Evening,08-07-2025
+VH361,Central,East Delhi,3-Wheeler,467,29,0.39,Diesel,2.95,7.68,1.1,Morning,11-05-2025
+VH362,West,South Delhi,2-Wheeler,1250,47,0.25,CNG,0.99,4.63,0.08,Evening,22-09-2024
+VH363,Central,South Delhi,Delivery Van,750,37,0.77,Electric,0,6.66,0,Morning,18-03-2024
+VH364,Central,New Delhi,Truck,1898,27,0.45,Diesel,2.45,8.74,1.96,Morning,06-02-2024
+VH365,South,Central Delhi,3-Wheeler,1732,14,0.85,Diesel,2.67,2.87,1.69,Night,02-04-2024
+VH366,West,North East,2-Wheeler,1778,44,0.96,CNG,0.42,3.41,0.21,Evening,18-09-2025
+VH367,Central,New Delhi,2-Wheeler,736,29,0.33,Petrol,1.05,4.24,0.59,Night,28-04-2025
+VH368,Central,New Delhi,Delivery Van,1125,34,0.36,CNG,0.24,0.85,0.2,Morning,27-08-2024
+VH369,South,North Delhi,Truck,712,48,0.6,Diesel,2.61,4.26,1.01,Evening,01-01-2024
+VH370,Central,New Delhi,Car,1625,53,0.83,CNG,0.96,5.51,0.09,Night,23-03-2025
+VH371,Central,New Delhi,Truck,1826,33,0.62,Petrol,1.14,9.74,0.39,Afternoon,17-11-2024
+VH372,Central,South West,Bus,1987,22,0.52,Diesel,3.02,6.26,0.86,Night,03-08-2025
+VH373,Central,North Delhi,Truck,1698,21,0.72,CNG,0.22,3.18,0.26,Afternoon,17-09-2025
+VH374,North,New Delhi,3-Wheeler,717,43,0.63,Petrol,0.83,0.76,0.47,Evening,06-11-2025
+VH375,Central,New Delhi,Car,53,12,0.44,CNG,0.23,6.34,0.25,Morning,26-10-2024
+VH376,South,North East,3-Wheeler,1566,10,0.95,CNG,0.56,0.38,0.24,Morning,26-01-2025
+VH377,Central,North Delhi,2-Wheeler,1584,35,0.3,Diesel,2.37,2.7,1.18,Night,24-08-2025
+VH378,East,Central Delhi,Bus,1345,27,0.68,Electric,0,7.86,0,Evening,19-09-2024
+VH379,West,East Delhi,Truck,1366,16,0.26,Diesel,1.62,6.99,1.62,Afternoon,01-05-2025
+VH380,West,Central Delhi,Car,1697,41,0.52,Diesel,1.62,8.39,1.25,Night,08-05-2025
+VH381,South,North Delhi,Car,601,58,0.66,Diesel,4.77,0.54,0.77,Evening,21-02-2024
+VH382,Central,North East,Car,1512,22,0.95,Diesel,4.17,0.89,1.13,Evening,08-09-2024
+VH383,West,New Delhi,Bus,1959,56,0.72,Diesel,1.63,4.37,0.78,Afternoon,02-07-2025
+VH384,North,East Delhi,Truck,450,14,0.92,CNG,0.49,4.79,0.24,Afternoon,17-02-2024
+VH385,North,West Delhi,Bus,937,40,0.38,CNG,0.65,6.77,0.26,Night,20-03-2024
+VH386,West,South Delhi,Truck,758,51,0.25,CNG,0.86,8.33,0.2,Morning,31-10-2024
+VH387,North,Central Delhi,2-Wheeler,1967,10,0.79,Diesel,3.42,9.23,1.9,Afternoon,10-07-2024
+VH388,Central,West Delhi,Bus,1838,54,0.31,Electric,0,0.91,0,Night,28-09-2025
+VH389,West,Central Delhi,Truck,625,21,0.43,Electric,0,9.99,0,Night,01-06-2025
+VH390,West,Central Delhi,Truck,1349,11,0.44,Diesel,3.09,6.95,1.79,Morning,14-06-2024
+VH391,Central,New Delhi,Car,559,44,0.7,Diesel,2.46,5.21,0.87,Evening,28-06-2025
+VH392,North,Central Delhi,Car,1331,42,0.3,Electric,0,3.75,0,Morning,16-01-2025
+VH393,South,North Delhi,Truck,915,37,0.8,Electric,0,4.49,0,Afternoon,21-06-2024
+VH394,North,Central Delhi,2-Wheeler,1386,55,0.92,Diesel,4,9.77,1.07,Morning,01-10-2025
+VH395,Central,East Delhi,2-Wheeler,1553,29,0.48,CNG,0.71,0.71,0.09,Night,13-10-2024
+VH396,North,East Delhi,Bus,1635,29,0.35,Electric,0,7.17,0,Night,10-07-2024
+VH397,East,Central Delhi,Car,1251,48,0.22,CNG,0.36,3.55,0.08,Evening,18-08-2025
+VH398,North,South Delhi,3-Wheeler,761,45,0.77,CNG,0.26,9.59,0.11,Afternoon,31-10-2024
+VH399,North,Central Delhi,Car,284,32,0.68,Diesel,3.83,3.18,1.63,Evening,30-07-2025
+VH400,West,East Delhi,Car,502,23,0.75,Electric,0,7.53,0,Evening,26-06-2024
+VH401,West,South Delhi,2-Wheeler,532,24,0.97,Diesel,3.14,7.86,0.63,Afternoon,14-09-2024
+VH402,East,South West,Truck,488,36,0.22,Electric,0,7.58,0,Afternoon,02-09-2025
+VH403,Central,Central Delhi,Bus,1038,29,0.75,Electric,0,9.11,0,Night,15-10-2024
+VH404,East,West Delhi,Delivery Van,712,22,0.51,Electric,0,1.42,0,Night,08-07-2024
+VH405,East,South Delhi,Bus,1566,29,0.28,CNG,0.34,8.42,0.3,Afternoon,31-01-2024
+VH406,West,New Delhi,2-Wheeler,1125,35,0.24,CNG,0.72,7.88,0.24,Afternoon,15-04-2025
+VH407,West,New Delhi,Delivery Van,585,46,0.31,Diesel,3.55,1.69,0.96,Morning,18-11-2024
+VH408,South,North East,Car,803,17,0.5,CNG,0.5,7.37,0.13,Afternoon,07-02-2025
+VH409,East,South Delhi,Car,1845,42,0.61,Diesel,2.29,0.46,1.11,Afternoon,14-04-2024
+VH410,Central,North East,2-Wheeler,1260,60,0.35,Diesel,4.85,2.82,1.13,Night,13-10-2025
+VH411,East,North East,Car,1043,57,0.49,Diesel,2,3.4,1.03,Afternoon,09-04-2024
+VH412,Central,South West,Truck,1634,28,0.85,Diesel,1.66,9.84,1.7,Evening,13-03-2025
+VH413,East,West Delhi,Delivery Van,1944,43,0.41,Electric,0,2.45,0,Night,19-11-2024
+VH414,East,New Delhi,Delivery Van,381,53,0.63,Diesel,3.23,9.53,1.61,Morning,16-03-2024
+VH415,West,North East,Truck,569,54,0.66,CNG,0.67,1.83,0.24,Evening,19-05-2024
+VH416,South,East Delhi,Bus,648,11,0.76,Electric,0,8.8,0,Morning,15-01-2025
+VH417,East,North East,3-Wheeler,1889,53,0.22,Petrol,1.05,6.22,0.1,Evening,10-05-2025
+VH418,North,South Delhi,Bus,1377,17,0.56,Diesel,4.84,6.15,1.73,Night,28-09-2025
+VH419,East,East Delhi,Delivery Van,696,11,0.57,Diesel,2.92,1.03,1.22,Morning,12-07-2025
+VH420,West,East Delhi,2-Wheeler,999,37,0.37,CNG,0.52,4.8,0.23,Evening,24-04-2024
+VH421,West,Central Delhi,3-Wheeler,1342,14,0.86,Diesel,1.87,8.32,1.52,Afternoon,30-01-2024
+VH422,Central,Central Delhi,3-Wheeler,707,56,0.42,Petrol,1.89,5.11,0.47,Night,17-10-2025
+VH423,North,West Delhi,Car,1102,18,0.37,Petrol,1.46,4.85,0.51,Evening,16-04-2024
+VH424,Central,South West,3-Wheeler,1732,34,0.68,CNG,0.31,2.75,0.27,Afternoon,10-04-2025
+VH425,North,North Delhi,2-Wheeler,971,49,0.87,CNG,0.6,1.14,0.08,Evening,10-08-2024
+VH426,East,West Delhi,Bus,1346,25,0.57,Petrol,1.6,5.47,0.15,Afternoon,05-05-2025
+VH427,Central,East Delhi,Bus,1815,23,0.67,CNG,0.71,8.4,0.06,Morning,27-04-2025
+VH428,North,East Delhi,Car,1442,47,0.2,Petrol,1.32,1.08,0.42,Morning,03-09-2024
+VH429,South,Central Delhi,2-Wheeler,210,17,0.51,Diesel,4.45,7.12,1.12,Evening,18-04-2024
+VH430,West,East Delhi,3-Wheeler,1206,26,0.7,Diesel,1.23,0.96,0.9,Evening,21-10-2025
+VH431,North,East Delhi,2-Wheeler,1470,55,0.91,Diesel,4.78,1.22,1.66,Evening,21-04-2024
+VH432,West,East Delhi,Truck,1408,49,0.44,Electric,0,6.47,0,Afternoon,14-10-2024
+VH433,West,East Delhi,2-Wheeler,455,16,0.25,Petrol,0.52,5.64,0.53,Afternoon,30-12-2024
+VH434,West,North East,3-Wheeler,644,19,0.21,CNG,0.77,7.11,0.26,Morning,16-11-2024
+VH435,South,West Delhi,2-Wheeler,408,13,0.51,Petrol,1.47,5.8,0.12,Evening,30-09-2024
+VH436,Central,New Delhi,Delivery Van,981,47,0.53,Electric,0,2.75,0,Morning,05-10-2024
+VH437,Central,New Delhi,Truck,1509,59,0.22,Diesel,1.43,1.05,1.64,Night,21-09-2024
+VH438,Central,West Delhi,3-Wheeler,1302,50,0.71,Diesel,2.47,0.64,1.04,Afternoon,06-05-2025
+VH439,Central,North East,2-Wheeler,1924,32,0.57,Electric,0,6.63,0,Night,08-05-2024
+VH440,Central,West Delhi,Truck,1123,51,0.64,Petrol,1.63,7.22,0.11,Afternoon,29-08-2025
+VH441,Central,West Delhi,2-Wheeler,1014,16,0.93,CNG,0.64,9.89,0.15,Morning,26-05-2025
+VH442,Central,East Delhi,Bus,1252,56,0.91,Diesel,3.91,9.04,0.81,Evening,27-07-2025
+VH443,Central,North Delhi,Delivery Van,1177,38,0.3,Electric,0,8.09,0,Night,02-05-2024
+VH444,Central,East Delhi,Truck,1892,60,0.46,Diesel,2.22,3.31,1.04,Evening,16-01-2024
+VH445,East,South Delhi,Bus,772,23,0.35,Diesel,2.86,7.46,1.83,Night,11-03-2025
+VH446,Central,New Delhi,3-Wheeler,95,24,0.93,Petrol,1.3,0.67,0.51,Evening,28-11-2024
+VH447,North,North East,3-Wheeler,153,13,0.69,CNG,0.46,1.5,0.16,Morning,21-04-2024
+VH448,Central,Central Delhi,Car,1444,52,0.21,Petrol,1.3,8.7,0.36,Afternoon,15-10-2024
+VH449,Central,East Delhi,Bus,1640,48,0.99,Diesel,1.65,1.95,1.97,Night,01-08-2025
+VH450,South,New Delhi,Delivery Van,1576,59,0.27,CNG,0.78,3.24,0.21,Afternoon,19-04-2024
+VH451,South,East Delhi,Delivery Van,1321,34,0.73,Electric,0,8.18,0,Evening,16-03-2025
+VH452,West,New Delhi,2-Wheeler,1735,50,0.84,CNG,0.62,2.36,0.11,Morning,11-03-2025
+VH453,East,East Delhi,Delivery Van,1957,52,0.21,Diesel,1.63,7.83,1.46,Afternoon,10-02-2024
+VH454,Central,North Delhi,Truck,549,41,0.62,Petrol,0.97,2.17,0.18,Morning,26-02-2025
+VH455,Central,North Delhi,Bus,1403,45,0.39,Petrol,0.59,8.72,0.14,Morning,14-08-2025
+VH456,East,North East,Truck,1024,14,0.22,Electric,0,9.97,0,Night,30-10-2024
+VH457,South,South West,Car,165,39,0.3,Diesel,3.67,5.43,0.92,Morning,03-08-2025
+VH458,Central,New Delhi,2-Wheeler,126,33,0.69,Petrol,0.96,7.93,0.54,Night,19-04-2024
+VH459,South,East Delhi,2-Wheeler,437,30,0.43,CNG,0.53,2.84,0.22,Evening,06-02-2024
+VH460,West,North East,Truck,326,12,0.47,Diesel,1.98,8.82,1.18,Morning,01-12-2024
+VH461,Central,New Delhi,Car,1878,51,0.3,Diesel,1.43,0.24,0.86,Afternoon,11-07-2025
+VH462,East,Central Delhi,3-Wheeler,1256,33,0.65,Petrol,1.22,0.83,0.28,Afternoon,11-03-2025
+VH463,North,South West,Truck,1880,10,0.66,Petrol,1.41,4.7,0.53,Night,19-05-2025
+VH464,West,South West,Car,1314,49,0.65,Diesel,4.52,8.36,1.84,Morning,11-07-2025
+VH465,Central,South West,Bus,1365,53,0.79,CNG,0.23,4.32,0.06,Morning,21-06-2024
+VH466,South,Central Delhi,3-Wheeler,683,17,0.24,CNG,0.38,3.7,0.17,Morning,21-10-2025
+VH467,South,North Delhi,Delivery Van,1735,15,0.22,Petrol,0.85,3.41,0.39,Night,04-04-2024
+VH468,East,Central Delhi,Car,538,27,0.89,Electric,0,0.97,0,Evening,05-06-2024
+VH469,North,East Delhi,Delivery Van,1942,46,0.37,Diesel,3.48,9.11,1.08,Evening,23-05-2025
+VH470,Central,South Delhi,Truck,294,54,0.25,Electric,0,6.76,0,Morning,22-02-2025
+VH471,East,New Delhi,Truck,320,20,0.67,Petrol,1.66,4.31,0.47,Night,16-01-2025
+VH472,South,South West,Delivery Van,473,55,1,CNG,0.55,2.07,0.14,Evening,12-09-2024
+VH473,West,West Delhi,2-Wheeler,1327,38,0.63,Diesel,3.06,3.51,1.55,Evening,30-12-2024
+VH474,North,North East,3-Wheeler,676,20,0.96,Petrol,1.03,8.4,0.19,Morning,14-04-2025
+VH475,South,South West,2-Wheeler,1407,38,0.66,Electric,0,2.22,0,Afternoon,17-10-2025
+VH476,Central,East Delhi,Truck,1265,58,0.24,Electric,0,0.91,0,Morning,31-03-2025
+VH477,North,East Delhi,Car,1362,17,0.47,Diesel,3.96,3.39,0.98,Morning,06-06-2025
+VH478,South,East Delhi,Car,1166,43,0.53,Diesel,4.94,8.91,1.53,Morning,30-09-2025
+VH479,South,North Delhi,Bus,1940,42,0.7,Electric,0,3.22,0,Afternoon,25-02-2024
+VH480,Central,South West,Car,1872,41,0.71,Electric,0,4.97,0,Morning,25-04-2025
+VH481,North,South Delhi,Car,1856,15,0.24,Diesel,3.22,8.13,0.54,Morning,24-09-2025
+VH482,Central,New Delhi,3-Wheeler,1122,28,0.55,Electric,0,4.51,0,Afternoon,19-02-2024
+VH483,South,West Delhi,Bus,1614,21,0.62,Diesel,1.63,5.02,1.52,Afternoon,20-07-2024
+VH484,South,New Delhi,Delivery Van,870,52,0.42,Petrol,1.77,1.09,0.15,Night,24-06-2024
+VH485,East,South Delhi,Car,1415,52,0.49,Diesel,2.32,4.28,0.65,Night,19-08-2025
+VH486,East,South Delhi,3-Wheeler,674,13,0.4,Diesel,2.68,0.38,1.27,Night,21-10-2025
+VH487,West,East Delhi,Car,1051,34,0.37,Petrol,0.96,7.37,0.57,Afternoon,25-03-2025
+VH488,North,West Delhi,Delivery Van,633,25,0.46,Electric,0,8.53,0,Evening,25-06-2024
+VH489,South,North Delhi,3-Wheeler,1650,31,0.86,Petrol,1.93,7.97,0.57,Evening,10-02-2024
+VH490,West,West Delhi,3-Wheeler,1948,49,0.86,Petrol,1.25,4.53,0.59,Afternoon,03-09-2024
+VH491,Central,South Delhi,3-Wheeler,1600,27,0.37,Electric,0,8.31,0,Afternoon,09-09-2025
+VH492,Central,North East,Car,1302,35,0.84,Electric,0,0.72,0,Afternoon,16-03-2025
+VH493,North,Central Delhi,Delivery Van,304,10,0.65,Petrol,1.49,1.65,0.59,Morning,10-01-2024
+VH494,East,South Delhi,2-Wheeler,1055,48,0.6,CNG,0.22,1.39,0.23,Morning,01-02-2025
+VH495,West,South West,Bus,281,55,0.68,CNG,0.72,4.61,0.3,Afternoon,13-02-2024
+VH496,Central,South West,Delivery Van,1060,50,0.57,Petrol,0.89,6.33,0.12,Night,01-11-2024
+VH497,North,Central Delhi,2-Wheeler,1150,52,0.59,Electric,0,8.32,0,Evening,13-03-2025
+VH498,North,South West,Bus,1121,27,0.34,CNG,0.33,8.38,0.19,Evening,14-11-2024
+VH499,West,South Delhi,Bus,1633,55,0.45,Diesel,2.18,9.31,1.85,Evening,25-06-2025
+VH500,East,Central Delhi,Delivery Van,1803,55,0.53,CNG,0.96,6.8,0.21,Afternoon,06-01-2024
+VH501,West,North East,Delivery Van,1293,16,0.46,CNG,0.5,8.32,0.15,Afternoon,26-02-2025
+VH502,Central,South West,Truck,919,56,0.84,CNG,0.25,8.54,0.12,Morning,02-04-2024
+VH503,Central,North East,Car,1751,58,0.77,Electric,0,0.26,0,Morning,07-09-2024
+VH504,East,South Delhi,Delivery Van,1039,23,0.82,Diesel,1.28,0.24,1.23,Evening,03-11-2024
+VH505,Central,North East,3-Wheeler,473,43,0.81,Electric,0,6.44,0,Morning,09-01-2024
+VH506,North,Central Delhi,Car,586,22,0.36,CNG,0.24,6.77,0.24,Night,17-04-2024
+VH507,South,South West,3-Wheeler,1056,44,0.35,Electric,0,4.71,0,Evening,04-05-2025
+VH508,South,New Delhi,3-Wheeler,531,41,0.7,CNG,0.53,8.97,0.1,Night,08-05-2024
+VH509,South,West Delhi,3-Wheeler,1672,26,0.36,CNG,0.26,6.62,0.28,Night,15-03-2025
+VH510,East,South Delhi,Bus,192,20,0.55,Petrol,0.54,7.2,0.37,Morning,22-02-2024
+VH511,Central,South West,Car,615,15,0.5,Electric,0,8.55,0,Afternoon,22-04-2025
+VH512,Central,West Delhi,Car,1796,53,0.36,Electric,0,0.35,0,Afternoon,23-08-2025
+VH513,Central,Central Delhi,Bus,1407,37,0.36,CNG,0.67,9.71,0.18,Morning,10-10-2025
+VH514,East,Central Delhi,Delivery Van,51,16,0.82,Petrol,1.9,4.85,0.22,Night,07-04-2025
+VH515,South,East Delhi,3-Wheeler,261,27,0.85,Petrol,1.19,7.68,0.43,Afternoon,23-09-2025
+VH516,North,North Delhi,3-Wheeler,381,13,0.51,Petrol,1.57,9.32,0.44,Morning,13-07-2024
+VH517,Central,South West,2-Wheeler,92,46,0.53,Petrol,1.19,3.29,0.38,Afternoon,30-05-2024
+VH518,North,North Delhi,Car,638,13,0.99,Petrol,0.83,7.07,0.49,Afternoon,05-01-2025
+VH519,West,Central Delhi,2-Wheeler,1768,50,0.34,Petrol,1.38,0.8,0.22,Morning,25-05-2024
+VH520,West,West Delhi,Delivery Van,769,51,0.33,Diesel,4.03,2.58,1.85,Afternoon,26-09-2024
+VH521,South,West Delhi,3-Wheeler,1440,22,0.49,Petrol,1.15,4.66,0.11,Night,04-08-2025
+VH522,North,West Delhi,3-Wheeler,1612,37,0.54,Electric,0,3.16,0,Night,15-05-2025
+VH523,East,South West,3-Wheeler,1391,31,0.93,Electric,0,4.5,0,Night,27-06-2025
+VH524,Central,West Delhi,Bus,316,39,0.23,Electric,0,3.24,0,Morning,01-05-2025
+VH525,South,West Delhi,2-Wheeler,512,41,0.85,CNG,0.23,5.88,0.12,Night,29-05-2024
+VH526,North,West Delhi,Car,1546,47,0.3,Petrol,1.78,1.45,0.55,Afternoon,06-03-2024
+VH527,West,North East,Delivery Van,671,47,0.49,Petrol,1.71,3.67,0.11,Evening,04-03-2024
+VH528,North,North East,Truck,853,50,0.57,Petrol,0.91,4.14,0.51,Night,02-07-2024
+VH529,West,Central Delhi,3-Wheeler,1722,25,0.99,Diesel,2.38,2.15,1.12,Evening,18-03-2024
+VH530,East,Central Delhi,2-Wheeler,612,55,0.6,Electric,0,4.12,0,Evening,20-09-2025
+VH531,Central,New Delhi,Truck,1599,51,0.36,Electric,0,2.21,0,Evening,24-12-2024
+VH532,South,West Delhi,Truck,252,32,0.66,Petrol,1.97,0.43,0.32,Night,20-01-2024
+VH533,South,South West,Bus,265,60,0.79,Electric,0,6.86,0,Night,06-02-2025
+VH534,West,New Delhi,Truck,851,51,0.43,Electric,0,9.15,0,Morning,19-05-2025
+VH535,West,East Delhi,Car,727,21,0.44,Diesel,3.36,2.23,1.37,Afternoon,31-01-2025
+VH536,West,South Delhi,Bus,503,39,0.57,CNG,0.95,7.1,0.17,Afternoon,28-11-2024
+VH537,North,North East,Truck,693,45,0.32,CNG,0.74,1.58,0.1,Morning,21-07-2024
+VH538,North,South Delhi,3-Wheeler,904,49,0.42,Electric,0,4.34,0,Morning,05-01-2024
+VH539,Central,South Delhi,Bus,1477,26,0.58,Diesel,4.26,9.75,1.85,Night,19-10-2024
+VH540,East,South West,2-Wheeler,1101,46,0.99,Petrol,1.93,3.09,0.49,Afternoon,01-04-2025
+VH541,West,South West,Car,936,53,0.28,Diesel,3.96,2.77,1.56,Evening,25-11-2024
+VH542,East,East Delhi,Car,1274,40,0.93,CNG,0.98,1.24,0.16,Evening,10-10-2025
+VH543,North,South West,Truck,1418,59,0.31,Diesel,3.32,8.53,0.76,Morning,01-04-2025
+VH544,Central,South West,Car,987,41,0.46,Electric,0,8.67,0,Morning,28-03-2025
+VH545,South,West Delhi,2-Wheeler,259,59,0.55,Petrol,0.58,6.23,0.15,Afternoon,26-06-2025
+VH546,East,East Delhi,Delivery Van,919,44,0.85,Electric,0,2.19,0,Evening,13-12-2024
+VH547,West,North Delhi,Truck,1328,21,0.32,Diesel,4.21,3.18,1.31,Night,01-10-2025
+VH548,East,North East,2-Wheeler,1649,25,0.55,Diesel,4.17,4.82,1.08,Morning,20-01-2025
+VH549,Central,South West,3-Wheeler,361,43,0.36,Petrol,0.92,6.59,0.51,Evening,28-09-2024
+VH550,South,North East,Truck,372,27,0.62,CNG,0.72,0.75,0.11,Night,07-05-2024
+VH551,South,Central Delhi,2-Wheeler,420,25,0.2,Petrol,0.88,7.78,0.37,Afternoon,15-09-2024
+VH552,South,New Delhi,Delivery Van,285,21,0.48,CNG,0.77,2.28,0.17,Morning,29-12-2024
+VH553,West,East Delhi,2-Wheeler,604,40,0.52,Petrol,1.76,6.73,0.41,Night,08-01-2024
+VH554,Central,South Delhi,Car,1963,33,0.29,Electric,0,9.05,0,Morning,15-06-2025
+VH555,West,South West,Truck,887,10,0.23,Petrol,1.33,2.23,0.34,Afternoon,16-03-2025
+VH556,West,Central Delhi,Car,1259,51,0.2,Diesel,3.79,8.22,1.93,Night,19-08-2024
+VH557,West,East Delhi,3-Wheeler,833,46,0.9,Petrol,1.46,4.46,0.36,Night,24-03-2024
+VH558,West,North East,Truck,1237,58,0.54,CNG,0.77,8.28,0.13,Morning,08-04-2024
+VH559,West,South West,Car,1038,11,0.22,CNG,0.29,3.84,0.19,Afternoon,21-07-2025
+VH560,East,North Delhi,Delivery Van,1952,47,0.77,Electric,0,1.59,0,Afternoon,14-08-2024
+VH561,West,East Delhi,Car,541,35,0.9,Electric,0,6.56,0,Evening,28-04-2024
+VH562,East,North Delhi,2-Wheeler,363,31,0.39,Diesel,4.85,3.36,1.07,Morning,19-03-2024
+VH563,West,West Delhi,Car,353,44,0.91,Electric,0,8.85,0,Evening,03-08-2024
+VH564,West,Central Delhi,Car,1233,59,0.82,Petrol,0.81,7.76,0.42,Morning,06-05-2025
+VH565,North,East Delhi,Truck,764,30,0.43,CNG,0.33,9.85,0.06,Evening,04-01-2024
+VH566,East,South Delhi,2-Wheeler,979,23,0.39,Diesel,2.66,0.35,0.55,Afternoon,03-08-2024
+VH567,Central,Central Delhi,Delivery Van,467,50,0.48,Diesel,2.42,0.87,1.27,Afternoon,23-10-2025
+VH568,South,North East,3-Wheeler,734,51,0.95,Diesel,1.22,4.41,0.91,Afternoon,15-05-2025
+VH569,North,West Delhi,Bus,1200,59,0.41,Diesel,2.19,2.29,0.62,Morning,19-06-2025
+VH570,South,South West,Car,1384,38,0.98,Petrol,1.82,0.97,0.55,Afternoon,15-02-2025
+VH571,Central,North Delhi,Delivery Van,1617,35,0.91,Electric,0,2.85,0,Morning,19-01-2024
+VH572,East,New Delhi,2-Wheeler,779,29,0.51,CNG,0.66,7.25,0.06,Morning,19-04-2025
+VH573,North,South Delhi,Car,632,32,0.82,Diesel,4.94,4.05,1.38,Afternoon,10-06-2025
+VH574,South,East Delhi,Bus,1073,17,0.78,Electric,0,0.21,0,Morning,30-07-2025
+VH575,South,New Delhi,Delivery Van,776,57,0.58,Electric,0,4.45,0,Morning,25-06-2024
+VH576,South,North East,Delivery Van,1447,20,0.55,Petrol,1.2,3.48,0.45,Evening,10-08-2024
+VH577,East,West Delhi,Truck,1169,10,0.47,Electric,0,1.53,0,Evening,21-12-2024
+VH578,West,South West,Delivery Van,636,35,0.4,CNG,0.43,7.55,0.2,Night,23-01-2025
+VH579,East,North Delhi,Truck,1748,27,0.79,Petrol,0.9,1.32,0.14,Evening,30-07-2024
+VH580,South,South West,Truck,1138,49,0.34,Petrol,1.39,2.73,0.3,Morning,05-03-2024
+VH581,North,New Delhi,2-Wheeler,1517,36,0.66,Electric,0,7.06,0,Morning,26-11-2024
+VH582,South,East Delhi,2-Wheeler,1576,28,0.67,Petrol,1.91,7.14,0.12,Night,02-08-2024
+VH583,South,North East,Bus,1841,42,0.85,Petrol,1.84,2.65,0.58,Afternoon,20-04-2025
+VH584,Central,North Delhi,Car,444,37,0.61,Petrol,1.09,5.08,0.38,Night,05-10-2024
+VH585,East,West Delhi,3-Wheeler,143,16,0.25,CNG,0.51,9.94,0.08,Morning,15-10-2025
+VH586,West,West Delhi,Delivery Van,642,27,0.58,Electric,0,9.32,0,Night,19-06-2024
+VH587,West,South West,2-Wheeler,925,23,0.33,CNG,0.75,3.81,0.12,Evening,04-01-2024
+VH588,North,East Delhi,Bus,588,51,0.25,Electric,0,3.35,0,Morning,22-08-2024
+VH589,West,West Delhi,2-Wheeler,1202,44,0.64,Diesel,1.8,9.66,1.04,Evening,19-07-2024
+VH590,Central,Central Delhi,3-Wheeler,784,56,0.5,Petrol,1.14,1.93,0.35,Night,15-01-2025
+VH591,Central,Central Delhi,2-Wheeler,394,40,0.96,Electric,0,4.55,0,Afternoon,03-10-2025
+VH592,North,East Delhi,Car,1612,45,0.33,Diesel,3.73,1.51,1.95,Morning,24-03-2025
+VH593,Central,New Delhi,Delivery Van,239,13,0.26,CNG,0.89,8.19,0.09,Afternoon,01-05-2024
+VH594,West,New Delhi,3-Wheeler,878,40,0.67,CNG,0.96,1.15,0.11,Afternoon,19-01-2024
+VH595,South,South Delhi,Delivery Van,1992,31,0.27,Diesel,4.79,2.4,1.25,Night,18-06-2024
+VH596,Central,Central Delhi,2-Wheeler,889,20,0.88,CNG,0.7,2.32,0.23,Evening,23-12-2024
+VH597,West,South West,Bus,1483,19,0.24,Diesel,3.55,6.01,1.14,Afternoon,02-04-2025
+VH598,South,East Delhi,Truck,447,14,0.33,Petrol,1.79,2.73,0.48,Evening,02-04-2025
+VH599,Central,North Delhi,3-Wheeler,1221,60,0.9,Diesel,1.5,1.06,1.81,Evening,08-04-2024
+VH600,East,Central Delhi,Car,863,41,0.77,CNG,0.83,1.02,0.28,Evening,27-02-2025
+VH601,South,South West,Delivery Van,1662,42,0.98,Electric,0,8.12,0,Night,18-08-2024
+VH602,North,New Delhi,2-Wheeler,1931,48,0.54,Diesel,3.53,7.82,0.83,Morning,24-03-2025
+VH603,East,South West,Bus,1707,17,0.59,CNG,0.68,8.49,0.09,Evening,21-09-2024
+VH604,South,North East,Delivery Van,1390,43,0.48,Petrol,0.73,8.79,0.41,Night,07-10-2024
+VH605,North,West Delhi,Delivery Van,612,35,0.88,Diesel,4.65,6.9,1.28,Morning,15-05-2025
+VH606,East,Central Delhi,2-Wheeler,1671,14,0.46,Electric,0,0.7,0,Night,23-05-2025
+VH607,West,South Delhi,Car,1978,16,0.38,Petrol,0.66,7.2,0.37,Night,26-09-2025
+VH608,Central,Central Delhi,Bus,691,32,0.88,Electric,0,8.84,0,Afternoon,09-12-2024
+VH609,South,West Delhi,3-Wheeler,204,43,0.44,Petrol,0.81,8.3,0.45,Evening,03-05-2024
+VH610,West,South West,2-Wheeler,742,26,0.56,Diesel,4.98,0.39,0.9,Afternoon,03-08-2024
+VH611,Central,North East,Car,230,33,0.87,Petrol,1.92,6.94,0.14,Afternoon,07-08-2025
+VH612,North,South West,Delivery Van,1816,58,0.94,Diesel,1.86,6.05,1.36,Afternoon,09-06-2025
+VH613,West,South Delhi,Delivery Van,1672,23,0.27,Petrol,1.12,3.92,0.32,Night,22-04-2024
+VH614,Central,New Delhi,3-Wheeler,1390,50,0.56,Petrol,1.3,1.95,0.2,Night,14-08-2025
+VH615,North,New Delhi,2-Wheeler,866,21,0.89,CNG,0.57,1.66,0.13,Morning,03-06-2024
+VH616,Central,North Delhi,3-Wheeler,1634,31,0.37,CNG,0.66,7.89,0.22,Night,13-06-2024
+VH617,Central,South West,Car,201,12,0.57,Petrol,0.52,0.88,0.46,Evening,27-05-2025
+VH618,West,North East,Truck,898,25,0.36,Petrol,0.63,7.81,0.39,Morning,03-08-2025
+VH619,Central,West Delhi,Car,1671,56,0.75,CNG,0.66,1.47,0.09,Night,13-05-2025
+VH620,East,Central Delhi,Car,1187,13,0.97,Electric,0,9.5,0,Night,03-03-2024
+VH621,North,South Delhi,2-Wheeler,1114,42,0.93,CNG,0.28,5.32,0.22,Morning,03-07-2025
+VH622,South,North East,Delivery Van,500,15,0.47,CNG,0.21,3.7,0.15,Morning,27-10-2025
+VH623,East,North Delhi,Car,1357,35,0.63,Petrol,0.96,8.22,0.38,Afternoon,07-01-2025
+VH624,South,South Delhi,3-Wheeler,1606,34,0.99,CNG,0.77,3.63,0.18,Evening,23-09-2025
+VH625,North,East Delhi,Bus,574,25,0.34,Petrol,1.94,6.41,0.51,Night,01-10-2024
+VH626,East,West Delhi,Car,958,47,0.21,Electric,0,5.05,0,Afternoon,04-09-2025
+VH627,South,West Delhi,2-Wheeler,159,55,0.73,Electric,0,5.97,0,Night,02-03-2025
+VH628,Central,East Delhi,Car,1617,39,0.44,Electric,0,2.22,0,Night,22-11-2024
+VH629,North,East Delhi,Delivery Van,917,40,0.3,Electric,0,2.64,0,Afternoon,01-03-2024
+VH630,East,New Delhi,Car,93,53,0.21,Petrol,1.1,1.67,0.37,Morning,20-08-2025
+VH631,West,South West,3-Wheeler,1940,13,0.62,Electric,0,6.59,0,Afternoon,17-04-2024
+VH632,South,South West,Bus,865,29,0.45,Petrol,1.1,8.37,0.27,Night,12-08-2024
+VH633,West,South Delhi,Bus,1987,58,0.6,CNG,0.25,8.41,0.12,Evening,08-02-2024
+VH634,South,Central Delhi,Truck,1187,50,0.76,Diesel,3.62,7.59,0.97,Evening,22-07-2025
+VH635,Central,South Delhi,Car,1292,30,0.93,Electric,0,1.01,0,Night,16-07-2025
+VH636,Central,Central Delhi,Truck,1613,33,0.99,Electric,0,6.15,0,Afternoon,05-04-2024
+VH637,East,East Delhi,3-Wheeler,920,34,0.99,Diesel,2.15,1.39,0.65,Night,05-05-2025
+VH638,Central,South West,2-Wheeler,492,49,0.48,Electric,0,8.05,0,Night,09-08-2024
+VH639,East,East Delhi,2-Wheeler,1574,21,0.87,Petrol,0.52,5.38,0.26,Night,12-04-2025
+VH640,East,North Delhi,Truck,919,44,0.58,Electric,0,2.32,0,Night,04-05-2025
+VH641,Central,South West,Delivery Van,226,35,0.37,Petrol,1.28,0.57,0.59,Afternoon,20-01-2025
+VH642,South,North Delhi,3-Wheeler,201,17,0.35,Diesel,4.34,3.03,1.47,Morning,26-11-2024
+VH643,North,Central Delhi,2-Wheeler,1961,18,0.97,Diesel,4.08,0.3,0.8,Afternoon,13-09-2024
+VH644,West,East Delhi,Car,611,18,0.94,Diesel,2.37,9.28,1.19,Night,23-03-2025
+VH645,South,New Delhi,Car,756,54,0.87,Diesel,3.14,9.12,1.71,Night,11-02-2025
+VH646,Central,North Delhi,Truck,1406,53,0.26,Petrol,1.73,1.14,0.12,Evening,13-10-2025
+VH647,East,South Delhi,Truck,143,60,0.81,Petrol,0.83,9.7,0.54,Morning,24-06-2024
+VH648,South,South Delhi,Bus,1648,51,0.24,CNG,0.84,6.77,0.14,Evening,07-11-2024
+VH649,Central,North Delhi,Car,491,35,0.39,Petrol,0.52,6.55,0.2,Evening,21-02-2025
+VH650,East,Central Delhi,3-Wheeler,175,59,0.34,Diesel,3.26,8,0.93,Morning,02-05-2024
+VH651,East,New Delhi,Bus,1784,20,0.4,Diesel,1.31,8.27,1.09,Night,28-06-2024
+VH652,East,West Delhi,Car,1827,44,0.34,Petrol,1.7,1.3,0.6,Evening,17-06-2024
+VH653,Central,North East,3-Wheeler,1552,48,0.22,Petrol,1.65,1.4,0.55,Night,20-02-2024
+VH654,North,North Delhi,2-Wheeler,1031,30,0.86,Petrol,1.73,8.83,0.2,Night,22-08-2024
+VH655,North,Central Delhi,Truck,1125,60,0.29,Petrol,1.05,8.05,0.1,Night,05-07-2024
+VH656,South,North Delhi,Bus,603,54,0.27,CNG,0.89,7.58,0.06,Night,07-09-2025
+VH657,North,South West,2-Wheeler,291,50,0.53,Electric,0,6.88,0,Evening,11-01-2025
+VH658,South,Central Delhi,Bus,1130,43,0.89,CNG,0.93,4.47,0.1,Evening,20-06-2025
+VH659,North,East Delhi,Truck,1714,36,0.48,Petrol,1.25,3.6,0.12,Morning,27-04-2025
+VH660,North,East Delhi,Bus,571,22,0.55,Electric,0,7.2,0,Night,23-10-2025
+VH661,West,Central Delhi,3-Wheeler,1580,42,0.39,Electric,0,2.72,0,Night,02-11-2025
+VH662,East,North Delhi,Delivery Van,1729,42,0.51,Petrol,1.33,3.48,0.41,Evening,20-07-2025
+VH663,Central,North East,Bus,1995,33,0.65,Petrol,0.62,1.45,0.43,Morning,15-06-2024
+VH664,East,South Delhi,2-Wheeler,67,23,0.58,CNG,0.89,9.82,0.18,Morning,06-02-2025
+VH665,North,South West,Bus,1764,53,0.21,Petrol,0.51,3.69,0.14,Evening,03-11-2024
+VH666,North,North East,Bus,636,47,0.6,Diesel,3.55,0.95,0.62,Afternoon,24-02-2025
+VH667,South,South Delhi,Bus,1413,31,0.47,Petrol,1.38,0.88,0.42,Afternoon,10-09-2025
+VH668,Central,West Delhi,Bus,527,49,0.47,CNG,0.54,0.69,0.3,Night,07-07-2025
+VH669,South,South Delhi,Car,216,46,0.55,Electric,0,8.01,0,Morning,11-01-2024
+VH670,Central,South Delhi,2-Wheeler,1031,16,0.28,CNG,0.86,7.3,0.15,Evening,25-06-2024
+VH671,East,East Delhi,3-Wheeler,1547,48,0.83,Electric,0,5.37,0,Evening,29-10-2025
+VH672,South,Central Delhi,2-Wheeler,689,42,0.77,CNG,0.38,3.34,0.07,Morning,20-07-2024
+VH673,South,South West,Truck,650,16,0.34,Diesel,1.61,6.19,1.82,Evening,20-02-2024
+VH674,East,South West,Delivery Van,855,22,0.42,Petrol,1.74,9.5,0.26,Afternoon,29-04-2024
+VH675,North,North East,3-Wheeler,1073,35,0.87,Diesel,4.16,1.91,1.18,Evening,29-04-2024
+VH676,North,East Delhi,Bus,490,23,0.52,Electric,0,3.82,0,Afternoon,25-01-2024
+VH677,West,East Delhi,Bus,1085,21,0.59,CNG,0.61,3.41,0.21,Night,13-01-2025
+VH678,Central,East Delhi,Truck,1888,17,0.8,Electric,0,5.22,0,Evening,13-04-2024
+VH679,South,North East,Car,1922,23,0.99,CNG,0.71,5.22,0.29,Night,27-06-2025
+VH680,South,New Delhi,Car,1902,59,0.24,CNG,0.69,3.72,0.29,Evening,20-04-2025
+VH681,Central,West Delhi,Delivery Van,142,44,0.84,Petrol,1.32,9.71,0.17,Afternoon,24-04-2024
+VH682,Central,North Delhi,Car,179,20,0.99,Petrol,1.93,4.17,0.48,Morning,14-12-2024
+VH683,South,North Delhi,3-Wheeler,422,31,0.56,Petrol,1.22,4.56,0.39,Evening,18-06-2024
+VH684,East,Central Delhi,3-Wheeler,733,27,0.58,Petrol,1.69,6.91,0.43,Evening,22-09-2025
+VH685,West,South West,3-Wheeler,1496,27,0.72,Petrol,0.59,4.75,0.2,Morning,15-07-2025
+VH686,South,North Delhi,Bus,1490,16,0.21,CNG,0.44,1.5,0.25,Night,24-01-2024
+VH687,North,North East,2-Wheeler,717,37,0.68,Petrol,1.44,2.99,0.49,Morning,08-05-2024
+VH688,North,North Delhi,Delivery Van,491,46,0.6,Electric,0,8.62,0,Afternoon,04-06-2025
+VH689,Central,Central Delhi,Bus,1514,42,0.47,Electric,0,9.17,0,Evening,31-05-2024
+VH690,Central,South West,Bus,900,32,0.44,Electric,0,1.72,0,Night,03-01-2024
+VH691,West,Central Delhi,Bus,664,57,0.24,Diesel,4.64,3.87,0.59,Afternoon,27-01-2024
+VH692,South,North East,Bus,1633,50,0.51,CNG,0.29,2.5,0.3,Night,13-01-2025
+VH693,West,North Delhi,3-Wheeler,1633,43,0.38,Petrol,1.49,1.81,0.11,Night,27-01-2024
+VH694,West,New Delhi,Bus,359,39,0.83,Electric,0,2.28,0,Afternoon,12-04-2025
+VH695,North,Central Delhi,3-Wheeler,1988,23,0.64,CNG,0.71,5.1,0.17,Morning,11-08-2024
+VH696,East,New Delhi,3-Wheeler,1503,40,0.93,Electric,0,7.42,0,Night,31-12-2024
+VH697,Central,East Delhi,Car,79,42,0.73,CNG,0.66,1.13,0.15,Evening,12-09-2025
+VH698,West,Central Delhi,Delivery Van,1037,11,0.77,Electric,0,2.17,0,Night,30-07-2024
+VH699,North,Central Delhi,Car,1877,49,0.6,Diesel,1.75,3.45,1.45,Morning,15-06-2025
+VH700,East,North East,2-Wheeler,1769,40,0.95,Diesel,2.2,2.36,1.04,Afternoon,12-04-2024
+VH701,Central,New Delhi,3-Wheeler,1530,23,0.71,Electric,0,3.1,0,Night,27-02-2024
+VH702,North,North East,Bus,1096,53,0.26,Diesel,3.99,1.21,0.53,Evening,14-01-2025
+VH703,South,New Delhi,3-Wheeler,1959,18,0.38,Diesel,4.97,2.07,1.57,Afternoon,19-08-2024
+VH704,South,East Delhi,Bus,1559,58,0.36,Electric,0,9.35,0,Evening,23-04-2024
+VH705,South,North East,Bus,634,17,0.36,Petrol,1.74,9.75,0.22,Morning,07-09-2024
+VH706,West,Central Delhi,2-Wheeler,1150,48,0.23,CNG,0.6,7.75,0.19,Night,13-02-2024
+VH707,West,New Delhi,Truck,62,34,0.78,Diesel,2,9.06,1.09,Afternoon,21-06-2025
+VH708,North,North East,2-Wheeler,494,34,0.89,Electric,0,1.85,0,Morning,12-05-2024
+VH709,East,North Delhi,Delivery Van,1240,49,0.65,Electric,0,7.22,0,Morning,09-04-2024
+VH710,Central,South West,Car,690,38,0.33,CNG,0.69,7.86,0.19,Evening,28-08-2025
+VH711,Central,North Delhi,Bus,1904,20,0.85,Diesel,1.38,9.37,1.74,Morning,17-05-2024
+VH712,South,East Delhi,Truck,1280,18,0.7,Petrol,1.47,8.49,0.34,Morning,31-05-2024
+VH713,Central,West Delhi,Car,1972,16,0.68,Electric,0,5.31,0,Morning,30-11-2024
+VH714,South,South West,Bus,697,21,0.86,Electric,0,6.96,0,Evening,14-03-2024
+VH715,West,West Delhi,Car,1857,12,0.55,Diesel,1.7,4.93,1.68,Morning,27-08-2024
+VH716,West,Central Delhi,Delivery Van,1690,30,0.67,CNG,0.29,6,0.07,Morning,30-12-2024
+VH717,North,North East,Delivery Van,495,37,0.37,Diesel,2.58,0.53,0.74,Evening,14-01-2025
+VH718,North,Central Delhi,Car,1248,56,0.98,Petrol,1.33,5.95,0.22,Night,12-10-2024
+VH719,North,North Delhi,Truck,629,58,0.73,Diesel,3.56,7.98,1.64,Morning,19-08-2024
+VH720,Central,North East,Car,1850,32,0.67,CNG,0.21,0.57,0.27,Night,05-04-2024
+VH721,West,Central Delhi,Truck,1632,53,0.26,CNG,0.61,1.37,0.12,Night,04-03-2025
+VH722,South,North East,Truck,1128,37,0.24,Electric,0,5.65,0,Evening,08-08-2024
+VH723,Central,South Delhi,Bus,1188,28,0.23,Electric,0,5.43,0,Afternoon,08-01-2025
+VH724,South,North Delhi,Truck,1055,38,0.23,Diesel,3.19,7.73,1.74,Afternoon,14-06-2025
+VH725,Central,Central Delhi,3-Wheeler,810,44,0.41,Diesel,2.63,3.5,1.56,Afternoon,22-03-2025
+VH726,East,New Delhi,Car,1991,25,0.25,Diesel,4.53,5.86,1.96,Afternoon,01-09-2024
+VH727,South,East Delhi,2-Wheeler,1229,59,0.9,CNG,0.42,7.09,0.2,Evening,30-07-2025
+VH728,East,New Delhi,Truck,1858,27,0.22,CNG,0.59,9.26,0.11,Morning,18-12-2024
+VH729,West,South West,3-Wheeler,793,50,0.67,Petrol,1.05,6.06,0.59,Evening,29-08-2024
+VH730,West,Central Delhi,2-Wheeler,1518,48,0.43,Diesel,3.52,8.39,1.68,Evening,05-03-2025
+VH731,East,North Delhi,Truck,423,34,0.3,CNG,0.89,2.42,0.06,Morning,22-11-2024
+VH732,North,East Delhi,Truck,1736,30,0.91,CNG,0.54,5.8,0.2,Evening,18-04-2025
+VH733,North,East Delhi,Bus,1384,57,0.76,CNG,0.21,0.21,0.09,Morning,07-10-2025
+VH734,South,North Delhi,Delivery Van,1576,44,0.58,Petrol,0.59,1.73,0.15,Evening,24-02-2024
+VH735,South,North East,3-Wheeler,1104,25,0.26,Petrol,1.41,5.26,0.55,Evening,30-06-2024
+VH736,East,North Delhi,2-Wheeler,149,52,0.91,Electric,0,5.62,0,Evening,21-05-2025
+VH737,South,South Delhi,Truck,1845,17,0.84,CNG,0.69,1.72,0.29,Evening,16-11-2024
+VH738,Central,New Delhi,3-Wheeler,1073,20,0.75,CNG,0.33,6.01,0.15,Afternoon,20-02-2024
+VH739,West,West Delhi,2-Wheeler,1790,17,0.99,Diesel,1.75,6.69,1.31,Evening,24-07-2024
+VH740,North,South West,Truck,318,38,0.43,CNG,0.36,9.11,0.07,Night,27-07-2024
+VH741,West,North Delhi,3-Wheeler,675,34,0.55,Petrol,1.23,9.44,0.22,Evening,19-07-2025
+VH742,South,North East,Car,1542,43,0.95,Petrol,0.62,1.31,0.53,Night,24-01-2024
+VH743,West,North Delhi,3-Wheeler,1324,54,0.62,Petrol,1.06,8.24,0.21,Night,03-07-2024
+VH744,North,East Delhi,Bus,1974,10,0.65,Diesel,2.69,7.13,1.68,Night,16-09-2025
+VH745,East,Central Delhi,Truck,577,24,0.55,Electric,0,1,0,Morning,13-01-2024
+VH746,North,West Delhi,Delivery Van,124,53,0.24,Diesel,3.59,5.96,1.04,Afternoon,12-07-2025
+VH747,South,South West,2-Wheeler,823,28,0.44,Petrol,1.88,8.47,0.29,Afternoon,01-01-2024
+VH748,South,South Delhi,2-Wheeler,1419,47,0.33,Petrol,1.61,9.94,0.16,Evening,04-08-2024
+VH749,North,South West,Delivery Van,1255,15,0.61,Electric,0,9.25,0,Evening,13-09-2025
+VH750,East,South West,Car,1181,48,0.4,CNG,0.43,3.89,0.15,Night,07-08-2025
+VH751,East,South West,Delivery Van,1204,22,0.84,Electric,0,4.61,0,Night,22-04-2025
+VH752,East,South Delhi,Truck,1806,20,0.39,Petrol,1.91,3.21,0.15,Night,17-01-2024
+VH753,South,New Delhi,3-Wheeler,875,30,0.56,Petrol,0.62,6.86,0.22,Night,08-01-2024
+VH754,North,North Delhi,2-Wheeler,1372,33,0.84,Petrol,1.68,6.68,0.46,Night,07-03-2024
+VH755,East,Central Delhi,Delivery Van,1679,13,0.8,Petrol,1.31,1.61,0.59,Afternoon,19-09-2025
+VH756,West,East Delhi,Car,168,26,0.61,Petrol,1.18,8.33,0.37,Night,15-10-2024
+VH757,North,North East,Car,1033,35,0.32,Petrol,1.01,5.54,0.39,Night,15-09-2024
+VH758,South,New Delhi,Bus,868,21,0.39,Electric,0,4.17,0,Night,13-08-2025
+VH759,North,North East,3-Wheeler,1453,13,0.52,Petrol,1.67,4.96,0.13,Morning,16-09-2025
+VH760,East,West Delhi,Bus,1473,48,0.54,Petrol,1.12,9.69,0.29,Afternoon,12-10-2025
+VH761,Central,East Delhi,Bus,988,35,0.73,Electric,0,6.57,0,Morning,23-12-2024
+VH762,East,East Delhi,2-Wheeler,1006,51,0.28,Electric,0,3.72,0,Morning,19-12-2024
+VH763,Central,East Delhi,Delivery Van,1710,55,0.71,Electric,0,5.18,0,Evening,07-03-2025
+VH764,Central,West Delhi,2-Wheeler,248,41,0.73,CNG,0.33,2.18,0.13,Evening,07-10-2024
+VH765,Central,Central Delhi,Truck,518,57,0.89,CNG,0.3,9.92,0.06,Afternoon,16-03-2025
+VH766,West,South West,2-Wheeler,908,45,0.99,Electric,0,3.07,0,Evening,17-06-2025
+VH767,West,North Delhi,Delivery Van,1060,10,0.87,Diesel,1.82,5.71,0.52,Afternoon,14-09-2025
+VH768,Central,North East,Truck,306,35,0.51,CNG,0.92,1.53,0.29,Night,27-05-2025
+VH769,East,New Delhi,Bus,1658,46,0.67,Electric,0,2.72,0,Afternoon,05-10-2024
+VH770,North,Central Delhi,Truck,1108,22,0.39,Diesel,3.45,4.36,0.96,Morning,01-01-2024
+VH771,South,South Delhi,Car,368,55,0.21,Electric,0,8.42,0,Evening,06-03-2024
+VH772,South,West Delhi,Truck,1098,49,0.72,Diesel,1.67,0.65,1.4,Night,06-12-2024
+VH773,Central,Central Delhi,2-Wheeler,1520,41,0.99,CNG,0.41,4.8,0.27,Night,06-01-2025
+VH774,Central,West Delhi,Delivery Van,536,49,0.49,CNG,0.81,3.24,0.06,Morning,08-08-2025
+VH775,West,Central Delhi,Car,611,35,0.39,Electric,0,0.74,0,Morning,27-04-2025
+VH776,West,West Delhi,Car,181,22,0.69,CNG,0.65,4.93,0.29,Afternoon,10-04-2024
+VH777,West,New Delhi,Delivery Van,737,58,0.65,Petrol,1.47,8.22,0.59,Night,15-01-2025
+VH778,South,South West,3-Wheeler,951,17,0.82,Petrol,0.59,5.09,0.28,Morning,22-05-2024
+VH779,North,Central Delhi,2-Wheeler,1490,20,0.76,Electric,0,1.73,0,Morning,17-03-2025
+VH780,Central,North East,Truck,1241,34,0.58,Petrol,1.92,5.16,0.18,Morning,26-05-2024
+VH781,Central,West Delhi,Delivery Van,753,17,0.69,Petrol,0.71,6.84,0.39,Night,30-09-2025
+VH782,North,East Delhi,Delivery Van,890,22,0.35,Electric,0,1.98,0,Evening,26-06-2025
+VH783,East,South Delhi,Bus,1198,10,0.34,Petrol,1.69,6.06,0.21,Afternoon,13-04-2025
+VH784,East,New Delhi,Truck,1114,43,0.67,Diesel,1.1,8.4,0.99,Night,30-04-2025
+VH785,South,New Delhi,Truck,1070,42,0.69,Petrol,1.05,1.26,0.22,Afternoon,29-04-2024
+VH786,Central,West Delhi,Delivery Van,467,15,0.36,Petrol,1.02,3.58,0.24,Afternoon,16-04-2024
+VH787,North,East Delhi,3-Wheeler,372,53,0.58,Petrol,1.38,7.9,0.44,Morning,09-10-2025
+VH788,East,New Delhi,2-Wheeler,1089,41,0.75,Petrol,1.84,8.89,0.3,Morning,27-03-2025
+VH789,Central,South West,2-Wheeler,1403,36,0.52,Diesel,3.74,0.35,1.41,Morning,13-02-2024
+VH790,North,South Delhi,Truck,893,30,0.43,CNG,0.94,3.07,0.08,Morning,22-03-2025
+VH791,West,North East,Truck,383,43,0.99,Diesel,2.94,2.68,1.79,Morning,07-04-2024
+VH792,Central,North East,Car,629,35,0.45,Petrol,1.06,5.63,0.56,Night,22-09-2024
+VH793,East,North East,Delivery Van,429,39,0.29,Electric,0,7.41,0,Night,16-11-2024
+VH794,South,North Delhi,3-Wheeler,633,60,0.34,CNG,0.61,1.34,0.15,Night,10-03-2024
+VH795,East,New Delhi,3-Wheeler,450,21,0.4,CNG,0.49,2.09,0.14,Evening,01-04-2025
+VH796,North,New Delhi,2-Wheeler,419,12,0.49,CNG,0.64,0.42,0.21,Night,29-06-2025
+VH797,West,New Delhi,Truck,1278,36,0.89,Petrol,1.09,4.76,0.48,Afternoon,31-10-2025
+VH798,East,South West,2-Wheeler,144,36,0.94,Diesel,4.4,0.78,1.97,Evening,06-04-2024
+VH799,North,South West,Truck,976,26,0.92,CNG,0.73,5.78,0.13,Night,28-05-2024
+VH800,East,South West,2-Wheeler,1096,13,0.48,Petrol,1.17,4.5,0.39,Night,13-01-2024
+VH801,West,East Delhi,2-Wheeler,939,31,0.91,Electric,0,9.78,0,Night,18-01-2024
+VH802,Central,Central Delhi,Truck,729,19,0.99,Diesel,3.4,0.25,1.34,Night,19-11-2024
+VH803,South,South West,Delivery Van,820,18,0.71,Diesel,1.92,1.22,0.97,Morning,09-02-2025
+VH804,West,Central Delhi,Car,1154,44,0.27,Diesel,4.18,7.59,0.97,Morning,12-02-2025
+VH805,North,South West,3-Wheeler,1229,35,0.44,CNG,0.9,3.12,0.3,Afternoon,10-07-2024
+VH806,East,West Delhi,Car,348,56,0.22,Diesel,3.17,9.48,0.6,Afternoon,17-06-2025
+VH807,North,North East,Truck,465,23,0.29,Electric,0,5.43,0,Evening,19-08-2024
+VH808,East,South West,2-Wheeler,1043,39,0.96,Electric,0,2.78,0,Afternoon,25-09-2025
+VH809,South,South Delhi,Delivery Van,143,57,0.86,Electric,0,8.02,0,Morning,21-05-2025
+VH810,North,South Delhi,Car,1312,43,0.84,Diesel,1.65,6.85,1.57,Morning,14-12-2024
+VH811,South,Central Delhi,Delivery Van,856,46,0.32,Petrol,1.97,9.69,0.15,Morning,12-03-2025
+VH812,Central,North Delhi,Delivery Van,1348,15,0.54,Petrol,0.93,0.62,0.28,Night,09-11-2025
+VH813,Central,North East,Truck,1866,19,0.35,Petrol,1.5,6.88,0.49,Morning,01-01-2025
+VH814,South,Central Delhi,2-Wheeler,1530,34,0.66,Electric,0,2.73,0,Night,12-08-2024
+VH815,North,South Delhi,3-Wheeler,1014,60,0.72,CNG,0.45,8.92,0.21,Evening,04-01-2025
+VH816,East,New Delhi,Bus,615,20,0.66,Petrol,1.62,7.07,0.5,Morning,03-10-2025
+VH817,Central,Central Delhi,2-Wheeler,1477,14,0.22,Diesel,2.17,5.19,1.95,Afternoon,30-01-2025
+VH818,Central,New Delhi,3-Wheeler,1487,38,0.55,Diesel,3.33,1.87,1.24,Night,14-05-2025
+VH819,South,Central Delhi,Car,971,56,0.24,Electric,0,5.49,0,Evening,10-01-2025
+VH820,East,South West,Car,1903,58,0.4,Electric,0,6.48,0,Evening,17-04-2025
+VH821,South,South West,3-Wheeler,375,47,0.82,CNG,0.26,0.62,0.07,Evening,05-06-2025
+VH822,Central,South Delhi,Car,1034,54,0.24,Electric,0,8.79,0,Morning,28-01-2025
+VH823,East,South Delhi,Delivery Van,1495,33,0.81,Electric,0,7.62,0,Evening,15-05-2024
+VH824,Central,North Delhi,Delivery Van,192,60,0.94,Electric,0,6.54,0,Afternoon,04-05-2025
+VH825,South,South Delhi,2-Wheeler,308,51,0.89,Electric,0,3.55,0,Evening,04-04-2025
+VH826,North,Central Delhi,Truck,544,41,0.88,Diesel,4.73,5.77,0.75,Night,05-05-2024
+VH827,West,Central Delhi,Bus,956,12,0.74,Diesel,2.36,6.7,1.18,Night,29-02-2024
+VH828,East,New Delhi,Truck,1156,20,0.89,CNG,0.32,1.02,0.26,Morning,15-07-2024
+VH829,West,North Delhi,Delivery Van,899,41,0.42,Petrol,1.78,7,0.34,Morning,07-06-2024
+VH830,West,East Delhi,2-Wheeler,1282,41,0.29,CNG,0.39,8.76,0.2,Night,04-03-2025
+VH831,North,Central Delhi,Delivery Van,320,23,0.54,CNG,0.8,3.6,0.23,Morning,15-03-2025
+VH832,East,West Delhi,Car,312,10,0.39,Petrol,1.12,7.77,0.32,Evening,18-02-2024
+VH833,North,North Delhi,2-Wheeler,56,25,0.81,Electric,0,7.38,0,Morning,04-07-2025
+VH834,Central,East Delhi,Bus,1993,40,0.94,Petrol,0.61,9.98,0.4,Night,01-10-2024
+VH835,South,New Delhi,3-Wheeler,723,11,0.23,Electric,0,3.12,0,Evening,10-07-2025
+VH836,South,North East,Truck,505,22,0.52,Petrol,1.82,9.23,0.38,Evening,22-01-2024
+VH837,South,Central Delhi,Bus,694,15,0.26,Electric,0,7.51,0,Night,18-02-2025
+VH838,West,West Delhi,Car,78,24,0.31,Electric,0,5.75,0,Evening,05-10-2025
+VH839,Central,North Delhi,3-Wheeler,1413,28,0.86,CNG,0.58,1.82,0.06,Night,29-04-2025
+VH840,East,North East,Car,1240,15,0.71,Diesel,2.25,8.62,1.48,Night,13-09-2025
+VH841,North,South West,3-Wheeler,1228,59,0.76,Diesel,1.04,2.86,0.89,Evening,18-01-2024
+VH842,Central,West Delhi,2-Wheeler,1782,57,0.98,CNG,0.56,0.83,0.14,Evening,02-06-2024
+VH843,North,South West,Delivery Van,1444,55,0.22,Electric,0,3.22,0,Afternoon,15-08-2025
+VH844,West,South Delhi,3-Wheeler,1475,17,0.9,CNG,0.83,6.37,0.26,Night,02-06-2024
+VH845,West,East Delhi,Delivery Van,1181,27,0.31,CNG,0.46,9.64,0.09,Afternoon,19-02-2025
+VH846,West,West Delhi,Car,1927,47,0.6,Petrol,1.06,1.14,0.14,Evening,12-02-2024
+VH847,South,West Delhi,Delivery Van,618,60,0.76,Petrol,0.98,1.66,0.28,Morning,12-07-2024
+VH848,East,South Delhi,Delivery Van,1045,35,0.88,Electric,0,6.73,0,Evening,13-08-2024
+VH849,West,East Delhi,3-Wheeler,1223,55,0.39,Petrol,0.81,5.99,0.49,Morning,03-07-2025
+VH850,West,East Delhi,Delivery Van,1634,48,0.39,Electric,0,7.49,0,Afternoon,30-05-2024
+VH851,North,South Delhi,2-Wheeler,1558,11,0.91,Electric,0,1.54,0,Night,26-02-2024
+VH852,Central,North East,Delivery Van,629,13,0.22,Petrol,0.53,4.03,0.54,Afternoon,06-09-2024
+VH853,South,New Delhi,Truck,1211,15,0.22,CNG,0.27,4.54,0.25,Evening,20-02-2024
+VH854,North,South West,Bus,323,18,0.97,CNG,0.88,3,0.23,Afternoon,22-07-2024
+VH855,West,New Delhi,Bus,1206,50,0.46,Diesel,3.7,0.87,0.69,Afternoon,17-10-2025
+VH856,Central,South Delhi,Delivery Van,458,46,0.23,Electric,0,2.15,0,Afternoon,20-09-2024
+VH857,East,Central Delhi,Truck,977,39,0.4,Electric,0,4.83,0,Morning,08-01-2025
+VH858,South,South West,2-Wheeler,1126,20,0.56,Petrol,0.99,0.96,0.11,Morning,06-05-2024
+VH859,South,North Delhi,2-Wheeler,724,52,0.44,Electric,0,3.24,0,Morning,29-02-2024
+VH860,Central,South Delhi,2-Wheeler,898,58,0.9,CNG,0.92,5.54,0.26,Night,10-11-2024
+VH861,East,West Delhi,Car,1446,10,0.84,Petrol,0.97,9.44,0.49,Night,07-02-2025
+VH862,North,East Delhi,Car,105,54,0.42,Petrol,0.84,2.44,0.42,Night,20-02-2024
+VH863,East,New Delhi,Bus,620,33,0.5,CNG,0.45,3.25,0.19,Afternoon,27-04-2025
+VH864,Central,West Delhi,Bus,1046,53,0.4,Diesel,2.9,0.77,1.77,Night,10-06-2024
+VH865,West,West Delhi,Bus,365,28,0.9,Petrol,1.59,2.32,0.1,Morning,10-03-2024
+VH866,South,North Delhi,Bus,1938,53,0.8,CNG,0.51,5.29,0.15,Morning,28-04-2025
+VH867,South,Central Delhi,2-Wheeler,641,30,0.39,CNG,0.58,5.58,0.05,Morning,19-05-2025
+VH868,West,Central Delhi,Bus,1489,58,0.89,CNG,0.99,3.98,0.11,Evening,08-11-2025
+VH869,South,East Delhi,3-Wheeler,1539,36,0.64,Diesel,1.87,8.68,1.24,Afternoon,13-07-2025
+VH870,North,South West,Truck,197,23,0.71,Electric,0,7.24,0,Night,17-07-2024
+VH871,North,Central Delhi,3-Wheeler,571,14,0.83,Electric,0,7.9,0,Morning,12-05-2025
+VH872,North,South West,2-Wheeler,772,18,0.46,Diesel,2.66,7.44,1.41,Morning,18-07-2025
+VH873,West,New Delhi,Car,1511,54,0.76,Diesel,4.83,2.57,0.79,Afternoon,25-06-2025
+VH874,East,West Delhi,3-Wheeler,1145,20,0.62,Electric,0,2.6,0,Afternoon,20-06-2024
+VH875,South,West Delhi,Car,1416,55,0.89,CNG,0.76,9.13,0.08,Afternoon,01-09-2025
+VH876,North,New Delhi,Delivery Van,480,35,0.54,CNG,0.23,2.46,0.09,Morning,18-07-2024
+VH877,North,North East,Car,683,60,0.47,CNG,0.77,2.85,0.26,Evening,29-06-2025
+VH878,East,North East,Delivery Van,542,45,0.61,CNG,0.66,8.65,0.26,Night,15-02-2024
+VH879,East,New Delhi,3-Wheeler,59,35,0.43,CNG,0.48,7.68,0.15,Morning,12-08-2025
+VH880,South,North Delhi,2-Wheeler,1554,59,0.83,Electric,0,2.3,0,Afternoon,26-08-2024
+VH881,South,New Delhi,Bus,978,53,0.83,Electric,0,2.44,0,Evening,07-05-2025
+VH882,North,Central Delhi,3-Wheeler,1084,16,0.75,Diesel,3.35,6.58,1.67,Evening,13-07-2024
+VH883,South,South Delhi,Bus,1002,45,0.38,Petrol,1.67,4.66,0.22,Evening,07-04-2024
+VH884,Central,Central Delhi,Truck,1041,50,0.47,Petrol,0.86,4.5,0.53,Evening,23-03-2024
+VH885,East,South West,2-Wheeler,244,20,0.92,Petrol,1.24,2.95,0.17,Afternoon,12-05-2024
+VH886,West,West Delhi,3-Wheeler,1270,54,0.64,Petrol,0.65,4.12,0.25,Morning,02-06-2024
+VH887,East,South West,Car,1594,14,0.78,Diesel,3.08,6.91,1.71,Night,09-07-2024
+VH888,North,East Delhi,Bus,635,56,0.57,Diesel,2.68,2.04,1.91,Morning,14-02-2024
+VH889,West,North Delhi,Delivery Van,557,27,0.94,CNG,0.62,6.95,0.13,Evening,12-04-2024
+VH890,North,South Delhi,3-Wheeler,273,18,0.4,Diesel,1.36,8.11,1.31,Morning,10-12-2024
+VH891,West,North East,3-Wheeler,1069,54,0.94,Diesel,1.55,7.78,0.77,Night,26-06-2024
+VH892,West,South Delhi,3-Wheeler,1119,55,0.84,CNG,0.96,2.1,0.26,Night,13-01-2024
+VH893,North,Central Delhi,Car,645,52,0.37,CNG,0.86,1.64,0.25,Evening,23-08-2025
+VH894,Central,South Delhi,Car,1083,50,0.75,Electric,0,1.32,0,Evening,17-03-2025
+VH895,North,East Delhi,Truck,1655,12,0.36,Diesel,1.81,1.32,1.96,Night,13-10-2024
+VH896,West,South West,3-Wheeler,545,27,0.37,CNG,0.5,6.83,0.25,Night,08-10-2024
+VH897,West,South West,3-Wheeler,1626,52,0.57,Petrol,0.52,2.67,0.33,Afternoon,01-05-2024
+VH898,Central,East Delhi,Bus,310,50,0.46,Electric,0,1.24,0,Night,30-03-2024
+VH899,South,New Delhi,Truck,884,58,0.84,Diesel,2.69,3.98,1.29,Evening,02-02-2024
+VH900,Central,North East,Bus,573,60,0.56,Diesel,2.89,5.01,1.2,Morning,09-11-2025
+VH901,Central,East Delhi,Car,651,11,0.51,CNG,0.71,8.6,0.29,Afternoon,13-09-2024
+VH902,Central,West Delhi,2-Wheeler,1315,18,0.69,CNG,0.34,2.61,0.17,Afternoon,21-02-2025
+VH903,East,South Delhi,Bus,1332,56,0.62,CNG,0.98,7.26,0.1,Evening,22-01-2024
+VH904,West,West Delhi,3-Wheeler,1176,47,0.59,Petrol,1.68,0.47,0.12,Morning,30-09-2025
+VH905,West,South Delhi,Bus,1185,48,0.47,Diesel,2.37,2.32,0.68,Afternoon,10-08-2024
+VH906,East,North Delhi,3-Wheeler,325,55,0.24,Diesel,3.59,0.74,0.6,Morning,07-09-2024
+VH907,North,South West,3-Wheeler,1746,24,0.4,CNG,0.83,4.07,0.14,Night,20-06-2025
+VH908,East,Central Delhi,Car,403,14,0.88,Diesel,1.49,7.83,1.62,Night,14-10-2025
+VH909,East,South Delhi,Bus,807,19,0.67,Electric,0,6.25,0,Evening,01-03-2024
+VH910,South,Central Delhi,2-Wheeler,1724,50,0.79,Electric,0,6.19,0,Morning,12-03-2025
+VH911,West,South Delhi,Delivery Van,1909,59,0.46,CNG,0.5,4.03,0.2,Afternoon,10-01-2025
+VH912,South,South Delhi,2-Wheeler,1553,11,0.45,Diesel,2.18,7.1,1.49,Night,20-07-2025
+VH913,West,East Delhi,Car,320,38,0.27,CNG,0.78,1.04,0.19,Night,07-10-2025
+VH914,East,West Delhi,2-Wheeler,1831,29,0.67,Electric,0,7.17,0,Night,11-10-2024
+VH915,East,East Delhi,Truck,131,25,0.93,Petrol,1.79,2.82,0.14,Afternoon,29-10-2025
+VH916,North,North Delhi,2-Wheeler,1863,45,0.76,Diesel,4.11,5.2,1.18,Afternoon,02-08-2025
+VH917,East,West Delhi,Delivery Van,131,36,0.52,Diesel,1.09,2.91,0.57,Afternoon,14-10-2025
+VH918,Central,South Delhi,3-Wheeler,1229,38,0.29,Petrol,1.08,0.93,0.25,Night,28-09-2024
+VH919,North,West Delhi,Truck,1464,26,0.54,Diesel,1.33,5.24,0.6,Morning,24-01-2025
+VH920,South,South West,Truck,829,56,0.77,Electric,0,4.65,0,Night,28-07-2025
+VH921,Central,South Delhi,3-Wheeler,1428,43,0.75,Petrol,1.2,3.44,0.1,Afternoon,06-02-2025
+VH922,Central,Central Delhi,Bus,92,36,0.54,CNG,0.86,7.52,0.05,Afternoon,28-09-2024
+VH923,East,South West,Truck,1470,39,0.35,Diesel,2.14,5.28,1.7,Afternoon,01-01-2024
+VH924,West,South West,2-Wheeler,771,32,0.35,Diesel,4.47,5.3,1.27,Night,07-06-2024
+VH925,West,South West,Car,1119,36,0.85,Electric,0,6.08,0,Evening,03-08-2025
+VH926,Central,North East,2-Wheeler,1076,53,0.44,Electric,0,4.97,0,Afternoon,13-05-2024
+VH927,West,West Delhi,Truck,1080,13,0.68,Electric,0,5.01,0,Evening,22-04-2025
+VH928,West,New Delhi,3-Wheeler,111,25,0.97,Electric,0,0.23,0,Morning,07-10-2025
+VH929,South,North Delhi,2-Wheeler,307,34,0.65,Diesel,4.76,5.31,1.56,Afternoon,06-04-2025
+VH930,East,East Delhi,Bus,1807,60,0.55,CNG,0.88,7.18,0.21,Afternoon,20-04-2024
+VH931,South,New Delhi,2-Wheeler,1453,41,0.64,CNG,0.91,3.86,0.21,Morning,21-03-2024
+VH932,North,New Delhi,Car,652,38,0.54,Diesel,1.18,4.47,1.75,Night,14-11-2024
+VH933,East,North Delhi,Truck,1350,17,0.55,Diesel,4.88,1.62,1.2,Morning,20-10-2025
+VH934,West,North Delhi,Truck,848,32,0.36,Petrol,1.49,4.25,0.37,Evening,22-11-2024
+VH935,Central,South Delhi,Bus,1884,41,0.63,CNG,0.91,1.15,0.09,Night,05-06-2024
+VH936,East,South Delhi,3-Wheeler,96,27,0.53,Electric,0,0.53,0,Afternoon,10-01-2025
+VH937,East,North East,2-Wheeler,1270,57,0.26,CNG,0.61,3.88,0.07,Night,01-01-2025
+VH938,Central,East Delhi,2-Wheeler,552,27,0.54,Petrol,1.91,2.4,0.23,Morning,10-07-2024
+VH939,North,West Delhi,3-Wheeler,460,36,0.66,Diesel,4.19,8.95,1.51,Evening,04-06-2024
+VH940,Central,South West,Car,830,30,0.45,Petrol,0.73,1.37,0.41,Evening,10-09-2025
+VH941,Central,South West,2-Wheeler,280,35,0.91,Diesel,2.73,8.64,1.26,Morning,22-08-2024
+VH942,West,North East,3-Wheeler,877,58,0.98,Diesel,4.14,4.35,1.34,Evening,22-03-2024
+VH943,South,North East,Car,792,48,0.98,Diesel,2.51,7.32,0.87,Night,07-06-2025
+VH944,East,Central Delhi,Delivery Van,998,29,0.29,CNG,1,1.01,0.2,Morning,20-06-2025
+VH945,North,West Delhi,2-Wheeler,1126,29,0.52,Diesel,2.65,7.14,1,Evening,25-10-2025
+VH946,Central,West Delhi,3-Wheeler,1172,30,1,Diesel,3.82,4.45,1.2,Morning,13-01-2025
+VH947,West,North East,2-Wheeler,1906,58,0.6,CNG,0.83,0.36,0.16,Evening,07-10-2024
+VH948,West,West Delhi,Bus,675,51,0.75,CNG,0.75,6.85,0.28,Night,11-09-2024
+VH949,South,New Delhi,Delivery Van,706,44,0.24,CNG,0.84,1.66,0.27,Night,24-01-2024
+VH950,South,East Delhi,Delivery Van,331,39,0.42,Diesel,2.69,5.17,1.17,Morning,17-04-2024
+VH951,North,North Delhi,2-Wheeler,731,50,0.57,Electric,0,6.68,0,Morning,10-05-2025
+VH952,Central,East Delhi,Delivery Van,765,10,0.7,Electric,0,7.85,0,Afternoon,15-01-2024
+VH953,South,West Delhi,2-Wheeler,1674,24,0.73,Diesel,2.71,1.36,0.68,Afternoon,10-07-2025
+VH954,South,West Delhi,Car,830,58,0.74,Diesel,1.3,4.32,1.5,Afternoon,12-06-2025
+VH955,East,New Delhi,Delivery Van,1332,54,0.61,CNG,0.64,5.89,0.18,Afternoon,02-02-2024
+VH956,South,New Delhi,Bus,797,21,0.66,Petrol,0.73,8.65,0.44,Morning,23-06-2024
+VH957,North,East Delhi,3-Wheeler,1330,33,0.44,Diesel,4.33,2.92,1.25,Morning,07-08-2024
+VH958,West,Central Delhi,2-Wheeler,1921,26,0.58,Petrol,0.81,4.2,0.59,Afternoon,18-03-2025
+VH959,East,South Delhi,Delivery Van,314,18,0.82,CNG,0.99,1.26,0.16,Evening,08-11-2024
+VH960,South,Central Delhi,3-Wheeler,1360,60,0.96,Petrol,1.18,3.34,0.39,Morning,06-11-2024
+VH961,North,North East,Delivery Van,582,54,0.84,Petrol,0.73,8.61,0.26,Afternoon,25-01-2024
+VH962,North,North Delhi,Car,1836,56,0.76,CNG,0.74,4.68,0.19,Morning,06-05-2025
+VH963,South,West Delhi,3-Wheeler,1672,32,0.58,Electric,0,1.32,0,Afternoon,06-05-2024
+VH964,Central,North East,Car,328,10,0.9,CNG,0.87,5.7,0.16,Morning,04-07-2025
+VH965,East,North East,Car,254,19,0.71,Petrol,0.9,3.72,0.15,Afternoon,24-03-2024
+VH966,Central,North East,3-Wheeler,757,55,0.44,CNG,0.66,1,0.13,Evening,01-05-2024
+VH967,South,South Delhi,Truck,1152,20,0.27,Diesel,1.5,0.39,0.75,Evening,18-01-2025
+VH968,South,South Delhi,Bus,1598,56,0.99,CNG,0.48,5.98,0.16,Morning,07-06-2024
+VH969,West,South West,Truck,510,18,0.57,Diesel,2.3,0.21,1.35,Morning,02-06-2025
+VH970,North,South Delhi,Bus,1710,25,0.76,CNG,0.32,2.27,0.15,Afternoon,05-10-2025
+VH971,West,North Delhi,3-Wheeler,766,59,0.59,Electric,0,2.34,0,Night,06-12-2024
+VH972,East,East Delhi,Delivery Van,1238,15,0.22,Diesel,3.79,8.58,0.55,Evening,26-08-2024
+VH973,South,New Delhi,3-Wheeler,546,14,0.28,Electric,0,4.98,0,Morning,21-05-2024
+VH974,Central,South West,Car,653,50,0.81,Electric,0,0.66,0,Evening,05-08-2024
+VH975,South,Central Delhi,Bus,1923,32,0.91,CNG,0.51,1.74,0.2,Evening,31-03-2024
+VH976,South,Central Delhi,Delivery Van,479,41,0.31,Electric,0,2.47,0,Afternoon,28-03-2025
+VH977,Central,South West,3-Wheeler,1256,32,0.49,CNG,0.6,3.04,0.28,Afternoon,27-05-2025
+VH978,North,North Delhi,3-Wheeler,223,12,0.44,Petrol,1.96,3.25,0.59,Evening,18-07-2024
+VH979,East,South West,Car,1607,14,0.5,Electric,0,7.48,0,Night,19-03-2024
+VH980,South,West Delhi,3-Wheeler,884,28,0.21,Electric,0,1.13,0,Morning,24-05-2024
+VH981,South,North East,Car,1961,28,0.43,Electric,0,4.55,0,Evening,12-02-2024
+VH982,Central,East Delhi,2-Wheeler,932,40,0.48,CNG,0.7,0.37,0.13,Morning,21-05-2025
+VH983,East,North East,Car,1779,23,0.87,Diesel,4.7,3.1,0.66,Night,13-10-2025
+VH984,East,North East,3-Wheeler,1056,24,0.9,Petrol,1.4,9.54,0.23,Night,29-01-2025
+VH985,West,South Delhi,Truck,1428,22,0.94,CNG,0.79,0.78,0.07,Morning,14-12-2024
+VH986,South,East Delhi,Delivery Van,512,54,0.98,Petrol,0.9,6.85,0.5,Evening,26-04-2025
+VH987,South,West Delhi,Bus,1812,15,0.51,Diesel,2.7,8.03,0.73,Night,02-10-2024
+VH988,North,East Delhi,3-Wheeler,942,13,0.79,CNG,0.71,4.86,0.19,Morning,03-08-2025
+VH989,West,North Delhi,3-Wheeler,1319,44,0.75,CNG,0.25,5.73,0.13,Night,19-06-2025
+VH990,North,East Delhi,Car,1400,58,0.5,Electric,0,4.43,0,Evening,27-08-2025
+VH991,West,North Delhi,2-Wheeler,801,10,0.26,Petrol,0.76,9.24,0.36,Night,06-04-2025
+VH992,North,East Delhi,2-Wheeler,742,39,0.29,Electric,0,0.84,0,Evening,25-04-2025
+VH993,Central,North Delhi,Car,298,36,0.67,Diesel,1.78,1.72,0.92,Morning,23-05-2025
+VH994,South,North Delhi,Bus,933,43,0.97,Petrol,1.27,6.75,0.2,Evening,07-08-2025
+VH995,North,New Delhi,Truck,1086,16,0.87,Petrol,0.76,9.87,0.55,Evening,24-04-2025
+VH996,Central,North Delhi,Bus,1163,42,0.2,Electric,0,1.91,0,Morning,18-01-2025
+VH997,West,South West,Car,1823,32,0.8,CNG,0.69,0.88,0.09,Afternoon,02-10-2025
+VH998,Central,Central Delhi,3-Wheeler,502,22,0.49,Petrol,1.46,6.92,0.17,Night,23-03-2024
+VH999,Central,North East,2-Wheeler,139,47,0.32,Diesel,2.52,9.51,0.51,Evening,30-07-2025
+VH1000,East,Central Delhi,Truck,1866,42,0.48,Diesel,1.43,0.81,1.7,Morning,09-07-2024
+VH1001,Central,North East,2-Wheeler,1294,52,0.48,Diesel,2.97,4.87,1.81,Night,04-02-2024
+VH1002,East,Central Delhi,Car,948,45,0.36,Petrol,1.32,5.08,0.2,Night,04-01-2025
+VH1003,Central,West Delhi,Car,1706,16,0.7,CNG,0.25,5.69,0.12,Evening,30-08-2025
+VH1004,East,West Delhi,Car,1294,44,0.55,CNG,0.78,5.03,0.16,Afternoon,27-12-2024
+VH1005,Central,North Delhi,2-Wheeler,1459,16,0.72,Diesel,2.02,8.91,0.83,Night,27-08-2024
+VH1006,South,South Delhi,Truck,1758,37,0.92,CNG,0.88,2.63,0.21,Morning,11-08-2024
+VH1007,West,South West,Truck,1213,18,0.33,CNG,0.71,0.24,0.11,Morning,21-07-2024
+VH1008,Central,North Delhi,Truck,484,47,0.81,Diesel,3.47,2.73,1.37,Afternoon,17-07-2024
+VH1009,Central,South West,Car,857,22,0.4,Electric,0,1.64,0,Evening,13-06-2024
+VH1010,North,New Delhi,Bus,1805,33,0.44,Diesel,2.08,9.53,1.88,Night,08-03-2024
+VH1011,East,South Delhi,Truck,1026,60,0.52,Diesel,1.98,5.12,1.65,Morning,25-05-2025
+VH1012,East,New Delhi,3-Wheeler,1337,48,0.32,Diesel,3.76,9.3,1.1,Morning,15-05-2024
+VH1013,East,North East,Delivery Van,108,49,0.66,Electric,0,1.82,0,Evening,06-04-2024
+VH1014,West,New Delhi,3-Wheeler,186,27,0.84,CNG,0.89,4.52,0.15,Morning,11-05-2024
+VH1015,North,South Delhi,Bus,465,53,0.74,Diesel,3.3,9.01,1.91,Night,09-06-2024
+VH1016,Central,West Delhi,Truck,1012,28,0.52,Petrol,1.84,0.31,0.29,Evening,15-01-2024
+VH1017,South,Central Delhi,Delivery Van,918,38,0.28,Electric,0,1.47,0,Night,19-01-2024
+VH1018,East,Central Delhi,2-Wheeler,448,11,0.42,CNG,0.7,1.44,0.2,Afternoon,09-06-2024
+VH1019,South,North Delhi,Delivery Van,588,34,0.9,Diesel,1.7,1.76,1.98,Night,30-03-2024
+VH1020,South,South Delhi,Car,291,55,0.59,Petrol,1.99,2.07,0.26,Afternoon,03-04-2025
+VH1021,East,North Delhi,3-Wheeler,1341,14,0.81,CNG,0.25,9.59,0.15,Afternoon,08-06-2025
+VH1022,South,West Delhi,Truck,1886,21,0.42,Diesel,1.38,5.18,1.81,Evening,21-10-2025
+VH1023,North,North East,Truck,226,30,0.59,CNG,0.65,2.07,0.2,Afternoon,30-12-2024
+VH1024,East,North Delhi,Truck,457,53,0.86,Petrol,1.3,0.57,0.39,Morning,01-06-2024
+VH1025,North,South West,Delivery Van,1946,46,0.68,Petrol,1.11,4.28,0.45,Evening,08-08-2024
+VH1026,East,Central Delhi,2-Wheeler,1516,23,0.57,Electric,0,6.15,0,Morning,09-08-2024
+VH1027,Central,Central Delhi,Bus,1127,26,0.77,Petrol,1.71,2.71,0.14,Morning,10-07-2025
+VH1028,Central,New Delhi,3-Wheeler,1769,52,0.88,Petrol,1.76,9.38,0.52,Evening,07-05-2024
+VH1029,Central,New Delhi,Truck,586,26,0.22,Petrol,0.7,8.51,0.41,Night,01-02-2025
+VH1030,North,West Delhi,3-Wheeler,947,44,0.31,Diesel,1.98,6.51,1.71,Evening,04-05-2024
+VH1031,East,North East,Bus,1680,21,0.61,Electric,0,6.26,0,Night,16-01-2025
+VH1032,South,South West,2-Wheeler,998,39,0.56,CNG,0.52,1.92,0.15,Night,16-02-2024
+VH1033,North,East Delhi,3-Wheeler,958,38,0.84,CNG,0.21,7.54,0.17,Morning,27-08-2025
+VH1034,North,New Delhi,Truck,1297,11,0.53,Diesel,1.06,7.08,1.85,Afternoon,19-09-2025
+VH1035,East,South Delhi,Car,1677,57,0.38,Electric,0,1.91,0,Afternoon,24-08-2025
+VH1036,East,North East,Delivery Van,971,31,0.63,Diesel,3.57,7.24,0.51,Morning,31-08-2025
+VH1037,West,North Delhi,Car,789,27,0.81,Petrol,1.55,8.28,0.54,Night,31-01-2025
+VH1038,West,East Delhi,2-Wheeler,924,40,0.6,Petrol,1.94,3.39,0.22,Afternoon,25-04-2025
+VH1039,North,South West,3-Wheeler,382,11,0.46,Diesel,2.79,8,1.94,Night,15-04-2024
+VH1040,South,New Delhi,Delivery Van,703,41,0.81,Petrol,0.5,3.95,0.44,Morning,14-04-2025
+VH1041,East,North Delhi,Car,1051,54,0.37,CNG,0.48,6.6,0.16,Night,04-05-2025
+VH1042,North,New Delhi,Bus,1407,36,0.52,Petrol,1.64,7.48,0.46,Night,24-04-2025
+VH1043,East,West Delhi,Car,767,41,0.4,CNG,0.32,9.31,0.06,Morning,09-04-2025
+VH1044,West,East Delhi,3-Wheeler,881,50,0.38,Diesel,3.7,6.23,1.77,Evening,03-04-2024
+VH1045,South,South West,Delivery Van,1097,59,0.64,Petrol,1.22,8.41,0.12,Night,29-03-2025
+VH1046,South,New Delhi,Bus,1619,30,0.23,Diesel,3.18,2.9,1.26,Night,08-09-2024
+VH1047,Central,New Delhi,Delivery Van,851,58,0.43,Electric,0,0.61,0,Evening,06-11-2025
+VH1048,Central,South Delhi,Bus,1549,55,0.42,Electric,0,1.89,0,Afternoon,27-04-2025
+VH1049,West,North Delhi,Bus,1848,40,0.35,CNG,0.71,5.44,0.23,Morning,12-11-2024
+VH1050,East,New Delhi,3-Wheeler,570,49,0.84,CNG,0.47,4.26,0.23,Afternoon,21-10-2024
+VH1051,South,North Delhi,2-Wheeler,1096,53,0.84,Petrol,0.72,5.16,0.22,Morning,18-07-2025
+VH1052,North,North Delhi,Delivery Van,216,18,0.44,Electric,0,6.53,0,Afternoon,11-08-2024
+VH1053,North,West Delhi,2-Wheeler,1621,11,0.79,Petrol,0.7,9.42,0.26,Morning,19-04-2025
+VH1054,Central,North Delhi,3-Wheeler,973,54,0.32,Diesel,4.45,4.62,1.32,Night,29-07-2025
+VH1055,Central,Central Delhi,Car,676,26,0.68,CNG,0.9,2.63,0.11,Evening,28-02-2025
+VH1056,South,East Delhi,Truck,889,43,0.99,Diesel,4.17,1.2,1.66,Night,31-07-2025
+VH1057,North,South West,Truck,608,60,0.44,Electric,0,8.29,0,Morning,01-09-2024
+VH1058,East,Central Delhi,Bus,177,41,0.3,Diesel,1.66,0.74,0.79,Evening,12-07-2025
+VH1059,South,New Delhi,Truck,1227,51,0.21,Petrol,1.48,1.6,0.15,Night,16-06-2025
+VH1060,West,West Delhi,2-Wheeler,1956,34,0.2,Diesel,1.33,9.5,1.85,Evening,06-04-2024
+VH1061,South,South West,2-Wheeler,1078,45,0.62,Diesel,3.98,8.27,1.13,Morning,29-07-2024
+VH1062,Central,West Delhi,2-Wheeler,1115,32,0.33,Petrol,1.08,0.25,0.28,Afternoon,30-06-2024
+VH1063,South,North Delhi,Truck,817,26,0.36,Petrol,0.74,5.77,0.11,Night,27-07-2025
+VH1064,South,South Delhi,Bus,708,22,0.97,Electric,0,2.77,0,Morning,02-10-2025
+VH1065,North,South Delhi,3-Wheeler,530,29,0.9,Electric,0,7.34,0,Morning,29-09-2024
+VH1066,Central,South Delhi,Car,764,26,0.47,CNG,0.94,3.91,0.12,Morning,08-11-2025
+VH1067,South,North Delhi,Delivery Van,798,35,0.22,CNG,0.85,9.49,0.23,Afternoon,03-10-2025
+VH1068,South,East Delhi,Delivery Van,507,23,0.91,Petrol,1.2,1.04,0.39,Afternoon,15-12-2024
+VH1069,West,North East,Truck,590,10,0.89,Electric,0,1.97,0,Morning,06-11-2025
+VH1070,South,Central Delhi,Truck,1722,30,0.53,Electric,0,1.08,0,Evening,28-02-2025
+VH1071,North,South Delhi,Car,486,30,0.57,Petrol,1.55,6.05,0.33,Afternoon,02-06-2025
+VH1072,West,South West,Truck,1377,21,0.79,Petrol,1.98,6.16,0.14,Night,07-07-2024
+VH1073,Central,North East,2-Wheeler,679,60,0.43,Electric,0,2.43,0,Evening,13-05-2024
+VH1074,South,South West,Delivery Van,1173,37,0.57,Diesel,4.94,8.41,1.12,Night,17-01-2025
+VH1075,South,North Delhi,Car,87,25,0.64,CNG,0.83,1.15,0.15,Morning,16-10-2024
+VH1076,East,North East,2-Wheeler,825,39,0.59,Electric,0,4.27,0,Afternoon,24-04-2025
+VH1077,Central,Central Delhi,Delivery Van,1372,60,0.91,Petrol,0.88,0.62,0.2,Afternoon,28-02-2024
+VH1078,East,West Delhi,2-Wheeler,577,36,0.9,Diesel,4.71,9.79,0.89,Morning,27-10-2024
+VH1079,South,Central Delhi,Delivery Van,1451,41,0.67,CNG,0.64,3.94,0.06,Night,25-02-2025
+VH1080,East,South West,2-Wheeler,1320,28,0.22,CNG,0.32,4.57,0.19,Night,25-04-2025
+VH1081,East,South Delhi,Delivery Van,955,32,0.71,CNG,0.36,1.79,0.13,Evening,12-04-2024
+VH1082,Central,New Delhi,Delivery Van,1551,33,0.69,Petrol,1.7,0.79,0.13,Evening,14-07-2024
+VH1083,North,North East,Car,1749,17,0.84,Diesel,4.66,1.49,1.11,Morning,04-07-2024
+VH1084,West,East Delhi,2-Wheeler,1253,33,0.87,Diesel,2.4,6.13,0.71,Night,09-08-2024
+VH1085,South,South West,Delivery Van,157,53,0.99,Petrol,0.52,8.3,0.18,Morning,02-08-2025
+VH1086,East,South West,Truck,1465,36,0.68,Diesel,3.73,8.68,1.41,Night,01-09-2024
+VH1087,East,New Delhi,Bus,720,57,0.75,CNG,0.99,8.17,0.07,Evening,21-11-2024
+VH1088,North,North East,2-Wheeler,594,57,0.59,Petrol,1.89,7.57,0.37,Evening,03-07-2024
+VH1089,Central,New Delhi,Car,1806,44,0.4,Petrol,0.55,5.7,0.39,Afternoon,27-03-2025
+VH1090,North,North Delhi,Delivery Van,1358,46,0.43,Petrol,1.78,7.28,0.14,Afternoon,27-10-2025
+VH1091,Central,New Delhi,Delivery Van,274,15,0.78,Electric,0,6.58,0,Evening,30-07-2024
+VH1092,West,North East,Truck,906,33,0.31,Petrol,1.37,5.8,0.5,Afternoon,25-02-2024
+VH1093,East,Central Delhi,2-Wheeler,1704,12,0.58,Diesel,1.52,8.61,1.03,Evening,09-04-2025
+VH1094,South,North Delhi,Truck,703,55,0.83,Petrol,1.3,0.71,0.56,Afternoon,06-11-2024
+VH1095,East,South West,Delivery Van,1974,36,0.62,CNG,0.3,5.43,0.18,Afternoon,15-10-2025
+VH1096,Central,South Delhi,3-Wheeler,341,53,0.86,Diesel,3.01,6.38,1.57,Evening,29-05-2025
+VH1097,North,South Delhi,Truck,934,50,0.62,Diesel,3.53,3.23,0.65,Evening,29-07-2025
+VH1098,North,South Delhi,2-Wheeler,1929,34,0.34,Electric,0,6.7,0,Evening,21-08-2025
+VH1099,West,North East,Delivery Van,595,38,0.2,Electric,0,8.94,0,Morning,09-09-2025
+VH1100,East,South Delhi,Delivery Van,1862,27,0.65,Diesel,1.58,7.58,1.88,Evening,23-05-2025
+VH1101,West,North Delhi,Delivery Van,1012,55,0.37,Diesel,1.7,3.1,1.52,Evening,15-11-2024
+VH1102,South,Central Delhi,Truck,620,39,0.53,Electric,0,0.26,0,Night,15-02-2024
+VH1103,East,West Delhi,Delivery Van,1823,46,0.61,Petrol,0.52,6.99,0.41,Night,01-05-2025
+VH1104,South,South Delhi,2-Wheeler,1595,10,0.99,Petrol,1.79,5.17,0.17,Afternoon,06-02-2025
+VH1105,South,East Delhi,Delivery Van,90,38,0.76,Electric,0,6.58,0,Evening,03-11-2024
+VH1106,North,North Delhi,2-Wheeler,688,24,0.95,Petrol,1.74,3.76,0.2,Morning,20-03-2025
+VH1107,Central,West Delhi,Delivery Van,278,26,0.53,CNG,0.82,9.94,0.3,Morning,20-04-2025
+VH1108,Central,North East,Bus,641,39,0.5,CNG,0.59,8.5,0.22,Night,16-08-2024
+VH1109,West,West Delhi,2-Wheeler,1712,43,0.33,Diesel,1.39,6.54,0.68,Evening,21-02-2025
+VH1110,South,North East,2-Wheeler,977,14,0.85,Petrol,1.8,9.59,0.49,Afternoon,14-11-2024
+VH1111,South,South West,Car,699,33,0.33,CNG,0.8,5.04,0.29,Afternoon,07-05-2025
+VH1112,South,North East,Delivery Van,1574,36,0.92,CNG,0.83,1.15,0.29,Evening,25-10-2024
+VH1113,South,South West,2-Wheeler,426,13,0.78,Petrol,1.7,5.09,0.43,Morning,22-06-2024
+VH1114,East,North Delhi,3-Wheeler,722,10,0.25,Petrol,0.71,4.82,0.44,Night,22-05-2024
+VH1115,East,South Delhi,2-Wheeler,758,36,0.28,Electric,0,2.46,0,Night,26-06-2025
+VH1116,East,South West,Delivery Van,1120,60,0.41,Petrol,0.88,3.42,0.44,Morning,12-03-2024
+VH1117,East,West Delhi,2-Wheeler,1663,26,0.22,Petrol,0.88,8.69,0.32,Night,20-09-2024
+VH1118,Central,West Delhi,Truck,615,39,0.74,Electric,0,4.74,0,Afternoon,10-01-2024
+VH1119,South,South Delhi,Bus,689,50,0.82,Petrol,1.41,7.05,0.23,Night,21-08-2025
+VH1120,South,South Delhi,Delivery Van,1991,31,0.4,Electric,0,3.72,0,Afternoon,18-08-2024
+VH1121,East,New Delhi,Bus,826,25,0.64,Electric,0,1.03,0,Afternoon,19-06-2024
+VH1122,West,East Delhi,Delivery Van,864,12,0.76,CNG,0.4,9.4,0.17,Afternoon,20-10-2025
+VH1123,North,West Delhi,2-Wheeler,733,50,0.64,Diesel,2.65,5.53,1.46,Night,30-05-2024
+VH1124,West,South West,Bus,475,35,0.47,Petrol,0.6,4.59,0.47,Afternoon,06-03-2024
+VH1125,South,North Delhi,Bus,835,44,0.7,CNG,0.66,7.57,0.13,Afternoon,30-09-2025
+VH1126,Central,New Delhi,Truck,883,50,0.58,Electric,0,8.31,0,Morning,13-03-2024
+VH1127,South,South Delhi,Car,100,22,0.51,Electric,0,3.51,0,Morning,18-09-2025
+VH1128,Central,Central Delhi,3-Wheeler,614,49,0.74,Petrol,1.01,7.74,0.1,Evening,08-05-2024
+VH1129,Central,South West,Truck,461,43,0.63,Electric,0,4.97,0,Morning,14-08-2024
+VH1130,West,South West,Delivery Van,1295,58,0.31,Diesel,4.76,4.81,1.39,Afternoon,24-06-2024
+VH1131,South,Central Delhi,Bus,619,20,0.72,Diesel,3.35,0.93,1.74,Morning,05-01-2024
+VH1132,South,New Delhi,Truck,723,11,0.23,CNG,0.9,5.21,0.23,Night,22-11-2024
+VH1133,South,New Delhi,3-Wheeler,936,10,0.97,Petrol,0.61,5.83,0.43,Evening,28-08-2025
+VH1134,North,New Delhi,Truck,901,38,0.57,Diesel,1.45,2.14,0.84,Evening,07-03-2025
+VH1135,West,New Delhi,2-Wheeler,764,47,0.67,Diesel,3.44,2.66,1.09,Morning,01-07-2024
+VH1136,East,Central Delhi,Truck,1621,48,0.83,Petrol,0.91,1,0.33,Evening,25-08-2024
+VH1137,South,South West,Truck,70,55,0.25,Petrol,1.87,3.24,0.32,Afternoon,14-07-2024
+VH1138,South,North East,2-Wheeler,1177,42,0.51,Diesel,1.34,4.47,1.13,Night,25-10-2024
+VH1139,South,New Delhi,2-Wheeler,577,41,0.75,Diesel,2.09,1.65,1.03,Night,09-06-2024
+VH1140,West,North Delhi,Delivery Van,367,37,0.56,Petrol,1.79,4.28,0.23,Evening,21-06-2024
+VH1141,West,East Delhi,Car,1877,44,0.31,Electric,0,9.18,0,Afternoon,20-10-2025
+VH1142,West,South Delhi,2-Wheeler,926,28,0.52,CNG,0.36,6.72,0.1,Afternoon,16-06-2024
+VH1143,West,East Delhi,Delivery Van,1339,43,0.48,CNG,0.87,4.36,0.14,Night,26-04-2025
+VH1144,West,North East,2-Wheeler,615,42,0.23,Petrol,1.25,8.33,0.59,Evening,20-05-2025
+VH1145,South,North East,Car,1238,27,0.66,Electric,0,3.59,0,Evening,13-02-2024
+VH1146,North,Central Delhi,2-Wheeler,799,15,0.45,CNG,0.47,1.31,0.28,Morning,05-08-2025
+VH1147,South,South Delhi,Delivery Van,1418,15,0.68,Electric,0,2.19,0,Morning,13-12-2024
+VH1148,East,East Delhi,Truck,1419,20,0.73,CNG,0.35,3.76,0.12,Evening,03-09-2025
+VH1149,North,West Delhi,Bus,314,26,0.36,CNG,0.81,6.58,0.26,Morning,12-10-2024
+VH1150,Central,North East,Car,943,49,0.37,Petrol,0.92,2.66,0.5,Night,11-08-2024
+VH1151,South,North Delhi,Delivery Van,607,42,1,CNG,0.86,6,0.15,Evening,14-09-2025
+VH1152,North,North Delhi,Delivery Van,1837,56,0.45,Electric,0,2.95,0,Morning,23-06-2024
+VH1153,East,South Delhi,Truck,1960,15,0.75,Electric,0,8.13,0,Afternoon,22-04-2025
+VH1154,North,North East,Truck,395,60,0.23,Electric,0,1.9,0,Morning,17-12-2024
+VH1155,Central,East Delhi,2-Wheeler,1689,59,0.44,Electric,0,7.14,0,Morning,04-09-2025
+VH1156,South,North Delhi,Delivery Van,893,46,0.98,CNG,0.49,1.06,0.27,Evening,04-05-2025
+VH1157,North,South West,2-Wheeler,677,40,0.41,Petrol,0.87,2.35,0.4,Evening,12-10-2025
+VH1158,West,North Delhi,Delivery Van,435,53,0.53,Diesel,3.79,9.6,1.72,Night,27-09-2025
+VH1159,South,East Delhi,Car,650,46,0.88,Electric,0,1.43,0,Evening,03-05-2025
+VH1160,South,North East,2-Wheeler,1616,32,0.83,CNG,0.39,5.33,0.16,Night,02-06-2024
+VH1161,South,South West,Car,1377,28,0.89,CNG,0.81,8.25,0.27,Evening,05-03-2024
+VH1162,West,New Delhi,3-Wheeler,125,30,0.81,Electric,0,5.02,0,Afternoon,12-11-2024
+VH1163,North,West Delhi,Delivery Van,218,17,0.58,Diesel,1.55,6.05,0.97,Night,19-07-2024
+VH1164,East,West Delhi,Car,1892,43,0.66,Diesel,4.58,3.47,1.48,Evening,11-02-2025
+VH1165,South,Central Delhi,2-Wheeler,1585,45,0.75,CNG,0.96,7.93,0.23,Morning,31-08-2024
+VH1166,East,North Delhi,Car,1662,26,0.51,Petrol,1.04,0.79,0.56,Morning,14-06-2025
+VH1167,South,West Delhi,Bus,1825,11,0.78,Electric,0,2.83,0,Night,01-03-2025
+VH1168,Central,Central Delhi,Car,1585,25,0.76,CNG,0.63,9.42,0.22,Night,15-12-2024
+VH1169,East,New Delhi,Car,52,35,0.39,Electric,0,1.62,0,Evening,18-09-2025
+VH1170,Central,Central Delhi,Delivery Van,143,47,0.87,CNG,0.85,3.69,0.09,Evening,13-06-2025
+VH1171,South,North East,2-Wheeler,1820,15,0.98,CNG,0.38,5.81,0.28,Afternoon,03-02-2024
+VH1172,South,South West,3-Wheeler,378,18,0.51,Electric,0,9.15,0,Evening,09-07-2025
+VH1173,Central,West Delhi,Bus,902,35,0.34,Electric,0,3.72,0,Afternoon,25-07-2025
+VH1174,South,Central Delhi,Delivery Van,368,32,0.45,Petrol,1.87,1.1,0.3,Afternoon,30-09-2025
+VH1175,Central,North East,Delivery Van,493,39,0.77,Diesel,1.08,3.92,0.71,Morning,02-05-2025
+VH1176,South,North East,Bus,1723,46,0.76,Petrol,0.84,4.72,0.21,Morning,24-10-2024
+VH1177,North,New Delhi,Bus,294,60,0.64,Diesel,4.67,2.94,1.13,Evening,18-07-2024
+VH1178,South,South West,Car,297,22,0.29,Electric,0,4.61,0,Morning,02-08-2025
+VH1179,East,West Delhi,Delivery Van,1476,16,0.96,Diesel,3.58,1.02,1.77,Night,27-05-2024
+VH1180,West,South Delhi,3-Wheeler,1408,24,0.9,CNG,0.61,2.95,0.09,Morning,29-11-2024
+VH1181,South,New Delhi,Car,811,14,0.58,Petrol,1.63,6.55,0.55,Night,08-03-2025
+VH1182,Central,West Delhi,2-Wheeler,888,31,0.55,CNG,0.85,1.98,0.17,Afternoon,23-08-2025
+VH1183,West,North East,Car,1385,53,0.29,Petrol,0.51,3,0.55,Morning,17-03-2025
+VH1184,North,North Delhi,2-Wheeler,457,11,0.3,Diesel,4.29,2.26,1.34,Morning,23-05-2025
+VH1185,East,West Delhi,3-Wheeler,805,54,0.38,Electric,0,4.68,0,Night,17-05-2024
+VH1186,Central,South West,Car,1885,13,0.72,Petrol,0.71,2.2,0.18,Evening,22-02-2024
+VH1187,South,North East,Bus,1061,31,0.86,CNG,0.39,6.2,0.14,Afternoon,19-10-2024
+VH1188,South,South West,Bus,1068,41,0.9,Electric,0,5.91,0,Evening,05-08-2025
+VH1189,Central,South Delhi,3-Wheeler,1176,18,0.59,Petrol,1.51,5.92,0.31,Morning,22-05-2024
+VH1190,East,New Delhi,2-Wheeler,1150,53,0.94,CNG,0.78,3.05,0.07,Evening,05-03-2025
+VH1191,East,West Delhi,Car,1650,20,0.81,CNG,0.61,7.02,0.19,Night,15-07-2024
+VH1192,East,North Delhi,Car,1649,37,0.69,CNG,0.54,7.24,0.11,Afternoon,28-11-2024
+VH1193,East,West Delhi,Car,615,16,0.73,Petrol,1.46,2.5,0.32,Evening,10-01-2024
+VH1194,North,West Delhi,Truck,1493,30,0.78,Diesel,1.16,5.04,1.35,Morning,31-07-2025
+VH1195,South,East Delhi,Bus,757,30,0.36,Diesel,3.74,2.39,0.54,Night,06-02-2025
+VH1196,West,Central Delhi,Truck,1741,54,0.57,Electric,0,0.62,0,Night,15-12-2024
+VH1197,East,West Delhi,Truck,1314,53,0.55,Electric,0,3.63,0,Morning,26-09-2025
+VH1198,Central,West Delhi,3-Wheeler,1060,23,0.25,CNG,0.9,9.85,0.3,Afternoon,29-03-2024
+VH1199,Central,North East,Delivery Van,313,18,0.39,Electric,0,8.33,0,Afternoon,12-09-2024
+VH1200,South,East Delhi,Truck,953,46,0.21,Diesel,3.48,1.93,0.6,Afternoon,01-04-2025
+VH1201,West,South West,Car,1910,45,0.92,Petrol,0.86,4.7,0.49,Night,19-09-2025
+VH1202,South,South Delhi,Car,1526,28,0.44,Diesel,4.47,2.04,1.72,Morning,08-01-2025
+VH1203,West,West Delhi,3-Wheeler,145,22,0.95,Diesel,4.85,0.71,1.15,Morning,12-08-2024
+VH1204,East,Central Delhi,Delivery Van,457,49,0.47,Petrol,0.92,9.69,0.18,Afternoon,08-07-2025
+VH1205,South,Central Delhi,Delivery Van,616,44,0.51,CNG,0.95,1.77,0.27,Afternoon,10-09-2025
+VH1206,South,South Delhi,Delivery Van,218,11,0.48,CNG,0.68,9.33,0.1,Morning,11-07-2024
+VH1207,Central,South Delhi,Bus,339,59,0.67,Electric,0,6.44,0,Night,08-06-2025
+VH1208,Central,East Delhi,Car,973,55,0.3,Electric,0,5.72,0,Afternoon,08-01-2025
+VH1209,Central,South West,Car,76,45,0.8,Petrol,1.51,5.66,0.11,Evening,12-05-2024
+VH1210,West,South Delhi,2-Wheeler,1170,22,0.5,Diesel,2.84,0.51,0.96,Morning,20-03-2025
+VH1211,East,South Delhi,Bus,1817,46,0.29,Electric,0,5.48,0,Afternoon,27-10-2025
+VH1212,South,South West,3-Wheeler,1113,28,0.53,Electric,0,9.48,0,Morning,05-04-2024
+VH1213,South,West Delhi,Bus,65,59,0.25,Electric,0,3.63,0,Afternoon,10-04-2025
+VH1214,East,South Delhi,Truck,814,41,0.41,Diesel,3.68,4.12,1.19,Afternoon,01-04-2024
+VH1215,West,South West,Car,132,52,0.85,Diesel,4.17,9.89,1.85,Evening,13-05-2025
+VH1216,Central,North East,Car,515,56,0.32,Petrol,0.86,3.85,0.21,Afternoon,08-06-2024
+VH1217,Central,South Delhi,Car,1096,11,0.85,CNG,0.86,6.71,0.13,Evening,18-06-2025
+VH1218,North,New Delhi,Truck,792,27,0.82,Petrol,1.02,4.07,0.57,Afternoon,08-10-2024
+VH1219,North,West Delhi,Bus,1703,12,0.58,CNG,0.58,2.07,0.28,Morning,12-02-2024
+VH1220,Central,North Delhi,Truck,1542,22,0.62,CNG,0.22,0.32,0.1,Morning,13-08-2025
+VH1221,West,North East,Bus,1107,32,0.25,Diesel,2.21,7.74,1.81,Night,09-11-2025
+VH1222,South,West Delhi,Truck,388,40,0.86,Petrol,0.8,5.6,0.53,Night,15-08-2024
+VH1223,Central,South Delhi,3-Wheeler,1504,43,0.57,Petrol,1.35,3.24,0.13,Afternoon,19-08-2024
+VH1224,Central,New Delhi,Delivery Van,1685,20,0.2,CNG,0.7,1.2,0.27,Afternoon,02-09-2024
+VH1225,North,Central Delhi,Bus,381,11,0.75,CNG,0.39,6.55,0.16,Morning,21-03-2025
+VH1226,East,North East,Truck,716,49,0.55,Petrol,1.34,5.92,0.31,Evening,22-01-2024
+VH1227,East,South West,Car,1827,15,0.63,CNG,0.95,1.7,0.2,Morning,09-03-2024
+VH1228,North,Central Delhi,3-Wheeler,1559,20,0.27,CNG,0.28,0.43,0.19,Afternoon,25-12-2024
+VH1229,South,East Delhi,Truck,1163,24,0.59,Diesel,2.64,6.27,1.87,Afternoon,21-03-2024
+VH1230,North,West Delhi,Car,1644,35,0.5,CNG,0.57,1.22,0.12,Morning,20-06-2024
+VH1231,Central,Central Delhi,Bus,1412,48,0.29,Petrol,0.59,7.2,0.24,Morning,26-11-2024
+VH1232,Central,New Delhi,2-Wheeler,1272,29,0.63,Petrol,1.57,9.33,0.27,Evening,28-12-2024
+VH1233,East,West Delhi,Delivery Van,1821,45,0.95,Electric,0,9.9,0,Evening,10-02-2025
+VH1234,South,East Delhi,Truck,1738,46,0.52,Diesel,4.41,5.41,1.93,Morning,29-06-2025
+VH1235,East,East Delhi,3-Wheeler,435,27,0.92,Electric,0,8.4,0,Evening,16-10-2025
+VH1236,North,East Delhi,Truck,1543,57,0.75,CNG,0.53,6.5,0.23,Night,25-08-2024
+VH1237,Central,West Delhi,Truck,1089,25,0.72,Electric,0,3.29,0,Evening,27-10-2025
+VH1238,East,South Delhi,Delivery Van,1597,59,0.76,Electric,0,3.13,0,Evening,08-09-2024
+VH1239,Central,Central Delhi,Bus,829,46,0.29,CNG,0.9,5.54,0.19,Night,11-02-2024
+VH1240,East,South Delhi,3-Wheeler,1970,38,0.56,Electric,0,8.29,0,Afternoon,23-11-2024
+VH1241,Central,North East,Bus,77,28,0.72,CNG,0.24,8.53,0.29,Afternoon,19-04-2024
+VH1242,West,New Delhi,2-Wheeler,1678,27,0.41,Petrol,1.61,0.54,0.39,Afternoon,01-02-2025
+VH1243,West,North East,Truck,1870,59,0.96,Diesel,2.63,2.95,0.65,Night,28-06-2025
+VH1244,Central,Central Delhi,2-Wheeler,1227,20,0.72,CNG,0.45,8.52,0.22,Evening,23-02-2025
+VH1245,South,New Delhi,Bus,921,55,0.56,Petrol,0.87,6.53,0.42,Night,12-07-2025
+VH1246,West,West Delhi,3-Wheeler,1274,59,0.33,CNG,0.33,3.62,0.16,Evening,22-04-2025
+VH1247,West,West Delhi,Bus,1280,22,0.32,Electric,0,0.42,0,Morning,30-05-2024
+VH1248,Central,North Delhi,Delivery Van,161,56,0.47,CNG,0.57,7.92,0.26,Afternoon,04-12-2024
+VH1249,West,South West,Car,57,29,0.21,Electric,0,6.67,0,Morning,04-09-2025
+VH1250,East,New Delhi,Delivery Van,440,29,0.62,Electric,0,1.38,0,Evening,12-05-2025
+VH1251,East,East Delhi,3-Wheeler,68,17,0.67,Diesel,3.75,0.39,1.26,Afternoon,24-04-2024
+VH1252,West,New Delhi,Delivery Van,1349,11,0.54,Petrol,0.85,2.92,0.6,Afternoon,10-11-2025
+VH1253,South,West Delhi,3-Wheeler,431,34,0.27,Diesel,4.95,1.43,1.51,Afternoon,19-10-2024
+VH1254,North,New Delhi,2-Wheeler,1096,24,0.54,CNG,0.5,1.17,0.07,Night,30-08-2024
+VH1255,North,Central Delhi,Bus,1651,35,0.29,Petrol,1.65,5.74,0.34,Morning,14-09-2024
+VH1256,East,North East,2-Wheeler,213,15,0.9,Petrol,1.62,4.98,0.38,Morning,09-03-2025
+VH1257,North,New Delhi,Car,1023,23,0.56,CNG,0.52,7.42,0.11,Evening,02-02-2025
+VH1258,South,East Delhi,Car,173,21,0.45,Electric,0,7.08,0,Night,26-09-2025
+VH1259,East,New Delhi,Truck,604,46,0.99,Electric,0,5.79,0,Morning,12-09-2025
+VH1260,North,South Delhi,Bus,812,54,0.44,CNG,0.91,8.76,0.14,Morning,17-03-2025
+VH1261,East,North East,Bus,1228,26,0.48,Diesel,1.09,2.58,1.28,Night,13-10-2024
+VH1262,Central,East Delhi,2-Wheeler,1148,50,0.55,Petrol,1.79,2.53,0.4,Afternoon,22-10-2024
+VH1263,East,North East,Truck,617,33,0.23,Diesel,4.39,1.84,1.47,Afternoon,17-09-2024
+VH1264,Central,West Delhi,Delivery Van,1692,33,0.79,CNG,0.29,1.26,0.06,Afternoon,02-10-2024
+VH1265,Central,South West,Truck,367,52,0.46,Petrol,0.74,6.04,0.47,Afternoon,02-03-2024
+VH1266,North,South Delhi,Bus,156,31,0.39,Petrol,0.83,0.25,0.22,Evening,13-04-2025
+VH1267,South,West Delhi,Truck,935,28,0.32,Diesel,3.6,5.55,1.36,Evening,07-11-2024
+VH1268,Central,New Delhi,Car,649,45,0.55,Diesel,2.48,2.56,0.82,Morning,26-08-2024
+VH1269,West,South Delhi,Delivery Van,1907,58,0.73,Petrol,1.88,3.09,0.3,Night,07-07-2025
+VH1270,Central,North Delhi,2-Wheeler,579,11,0.41,Diesel,4.49,2.96,0.86,Evening,11-06-2024
+VH1271,Central,New Delhi,Truck,233,55,0.56,Diesel,1.67,5.99,0.87,Afternoon,22-03-2024
+VH1272,West,West Delhi,Delivery Van,769,36,0.54,Electric,0,3.37,0,Morning,17-02-2025
+VH1273,South,New Delhi,Car,1729,18,0.4,Diesel,3.45,7.81,0.77,Morning,11-02-2025
+VH1274,West,Central Delhi,3-Wheeler,938,56,0.59,CNG,0.22,5.29,0.27,Evening,19-09-2024
+VH1275,Central,New Delhi,3-Wheeler,1252,48,0.67,Diesel,3.24,2.69,0.61,Morning,28-05-2025
+VH1276,North,East Delhi,Car,66,16,0.26,Petrol,0.63,0.46,0.3,Morning,02-06-2024
+VH1277,North,South West,Car,1601,14,0.47,Petrol,1.08,4.83,0.43,Evening,30-01-2025
+VH1278,North,North East,3-Wheeler,1728,33,0.99,Petrol,1.38,0.67,0.57,Morning,10-04-2024
+VH1279,Central,South Delhi,Car,275,20,0.41,Petrol,1.11,1.06,0.52,Morning,04-02-2024
+VH1280,Central,North Delhi,Delivery Van,1100,52,0.24,Petrol,1.62,6.86,0.12,Evening,16-10-2024
+VH1281,West,North Delhi,2-Wheeler,358,12,0.63,Diesel,1.51,5.55,1.13,Evening,22-09-2024
+VH1282,East,North Delhi,3-Wheeler,1354,28,0.41,Electric,0,6.83,0,Morning,10-04-2024
+VH1283,North,North Delhi,Car,1004,15,0.85,CNG,0.61,8.09,0.16,Afternoon,15-12-2024
+VH1284,South,North East,Car,1149,37,0.83,Electric,0,7.58,0,Evening,20-11-2024
+VH1285,West,Central Delhi,Truck,1009,59,0.66,Electric,0,9.48,0,Night,11-03-2024
+VH1286,West,North Delhi,Delivery Van,1355,49,0.36,Petrol,1.79,9.94,0.49,Afternoon,29-05-2024
+VH1287,South,Central Delhi,Truck,951,52,0.77,CNG,1,3.03,0.15,Night,08-01-2024
+VH1288,North,South West,Bus,1731,10,0.81,Electric,0,3.08,0,Morning,09-09-2024
+VH1289,East,Central Delhi,Truck,212,32,0.43,Petrol,1.73,2.4,0.47,Night,17-07-2024
+VH1290,East,South Delhi,Truck,771,25,0.68,CNG,0.57,3.28,0.21,Evening,12-01-2024
+VH1291,Central,North East,3-Wheeler,1981,50,0.56,CNG,0.24,7.49,0.29,Morning,05-12-2024
+VH1292,North,East Delhi,2-Wheeler,1328,35,0.89,Electric,0,3.02,0,Afternoon,13-05-2025
+VH1293,West,Central Delhi,Delivery Van,967,35,0.73,Electric,0,3.83,0,Evening,30-07-2024
+VH1294,North,West Delhi,Truck,939,13,0.34,Diesel,4.39,3.25,0.9,Evening,16-03-2024
+VH1295,West,South Delhi,Delivery Van,1125,49,0.84,Electric,0,2.06,0,Night,02-07-2025
+VH1296,North,East Delhi,Car,1416,33,0.31,CNG,0.96,7.73,0.17,Night,13-10-2025
+VH1297,North,New Delhi,2-Wheeler,655,20,0.64,Diesel,4.24,9.12,1.21,Night,01-05-2024
+VH1298,East,North East,Delivery Van,649,30,0.69,Petrol,0.79,8.21,0.17,Evening,30-09-2024
+VH1299,Central,North East,Truck,1438,17,0.37,Petrol,1.41,6.85,0.25,Morning,02-03-2024
+VH1300,West,Central Delhi,Truck,1180,10,0.58,Electric,0,7.66,0,Morning,02-09-2025
+VH1301,South,South Delhi,Bus,938,42,0.37,Petrol,1.81,3.61,0.16,Evening,15-06-2024
+VH1302,North,North East,2-Wheeler,329,23,0.67,CNG,0.61,1.03,0.15,Evening,15-10-2024
+VH1303,East,South Delhi,3-Wheeler,1991,56,0.46,CNG,0.56,6.11,0.25,Afternoon,26-11-2024
+VH1304,West,West Delhi,Car,464,60,0.99,Electric,0,1.85,0,Evening,08-12-2024
+VH1305,Central,Central Delhi,3-Wheeler,1351,10,0.71,Electric,0,8.68,0,Afternoon,07-07-2024
+VH1306,East,West Delhi,2-Wheeler,1188,57,0.39,Electric,0,3.6,0,Afternoon,06-09-2025
+VH1307,Central,South Delhi,Truck,987,42,0.33,Diesel,1.45,1.84,1.91,Afternoon,25-03-2025
+VH1308,South,New Delhi,2-Wheeler,792,31,0.29,Diesel,1.78,3.2,0.67,Night,14-02-2024
+VH1309,North,South West,Truck,62,35,0.46,Diesel,1.58,3.1,1.64,Morning,04-08-2024
+VH1310,North,South Delhi,2-Wheeler,1993,51,0.81,CNG,0.84,7.54,0.17,Morning,20-08-2025
+VH1311,South,East Delhi,Car,1836,48,0.75,CNG,0.83,9.8,0.29,Night,02-02-2024
+VH1312,West,South Delhi,2-Wheeler,418,32,0.71,CNG,0.61,5.63,0.07,Afternoon,07-04-2025
+VH1313,Central,New Delhi,3-Wheeler,313,52,0.56,Diesel,3.35,5.98,1.76,Evening,22-10-2024
+VH1314,North,West Delhi,Bus,1596,31,0.6,Petrol,1.96,8.18,0.35,Night,18-05-2024
+VH1315,East,New Delhi,Delivery Van,864,27,0.48,Petrol,1.6,2.01,0.53,Evening,03-08-2024
+VH1316,North,New Delhi,Car,634,43,0.99,Petrol,0.62,3.1,0.19,Evening,08-10-2024
+VH1317,North,East Delhi,2-Wheeler,739,41,0.25,Petrol,1.48,3.59,0.11,Afternoon,28-06-2025
+VH1318,South,North East,Car,346,49,0.58,Petrol,1.44,7.06,0.14,Afternoon,12-10-2025
+VH1319,South,Central Delhi,Delivery Van,1092,25,0.21,CNG,0.41,4.71,0.16,Night,18-03-2024
+VH1320,West,North East,Car,224,49,0.81,Petrol,1.35,8.76,0.16,Afternoon,30-03-2024
+VH1321,East,Central Delhi,3-Wheeler,1885,21,0.31,CNG,0.42,7.57,0.21,Night,05-10-2024
+VH1322,South,West Delhi,2-Wheeler,357,18,0.44,CNG,0.46,6.67,0.17,Afternoon,30-09-2024
+VH1323,Central,Central Delhi,Car,84,42,0.42,Petrol,1.15,4.17,0.25,Evening,30-04-2024
+VH1324,South,West Delhi,Truck,685,54,0.44,Electric,0,7.26,0,Night,10-02-2024
+VH1325,East,North East,Car,1438,26,0.46,CNG,0.25,6.53,0.24,Night,29-06-2024
+VH1326,West,North East,2-Wheeler,1787,53,0.57,Petrol,0.52,6.55,0.2,Evening,22-05-2024
+VH1327,East,Central Delhi,Car,409,35,0.92,CNG,0.27,2.21,0.11,Morning,22-12-2024
+VH1328,South,Central Delhi,3-Wheeler,841,19,0.3,Electric,0,8.97,0,Night,21-07-2025
+VH1329,South,South Delhi,Bus,1580,28,0.72,Petrol,0.53,1.77,0.47,Morning,03-11-2024
+VH1330,West,South Delhi,Delivery Van,1805,22,0.25,Electric,0,8.31,0,Night,22-05-2025
+VH1331,East,South Delhi,Car,190,32,0.96,Petrol,1.7,0.3,0.57,Afternoon,24-05-2025
+VH1332,West,South Delhi,2-Wheeler,899,60,0.9,CNG,0.99,8.12,0.09,Night,18-12-2024
+VH1333,North,New Delhi,Bus,1177,55,0.5,CNG,0.42,8.16,0.3,Night,11-09-2025
+VH1334,East,East Delhi,2-Wheeler,241,32,0.82,Diesel,3.4,2.92,1.21,Morning,12-09-2025
+VH1335,East,North East,Delivery Van,1903,40,0.86,Diesel,2.39,6.67,0.89,Afternoon,08-03-2025
+VH1336,North,North Delhi,Car,140,24,0.35,Diesel,1.95,7.95,1.8,Morning,22-05-2024
+VH1337,East,East Delhi,Truck,1526,14,0.23,CNG,0.25,8.3,0.13,Morning,30-08-2024
+VH1338,West,North Delhi,Car,809,19,0.8,CNG,0.5,5.22,0.18,Morning,15-08-2025
+VH1339,South,North East,Bus,1133,31,0.91,CNG,0.8,5.29,0.06,Morning,14-08-2024
+VH1340,Central,North East,3-Wheeler,144,51,0.81,Diesel,1.82,2.66,0.56,Evening,10-12-2024
+VH1341,East,South West,2-Wheeler,473,42,0.73,CNG,0.62,6.96,0.13,Night,20-03-2025
+VH1342,North,North East,Truck,659,34,0.8,Diesel,4.12,2.72,1.06,Morning,07-01-2025
+VH1343,South,North East,2-Wheeler,932,33,0.95,CNG,0.99,7.51,0.1,Morning,16-04-2024
+VH1344,South,North East,3-Wheeler,403,16,0.67,Electric,0,9.47,0,Evening,27-02-2025
+VH1345,North,Central Delhi,Car,515,15,0.44,Petrol,1.86,2.4,0.57,Evening,10-07-2025
+VH1346,South,South West,3-Wheeler,1802,34,0.27,Electric,0,4.05,0,Afternoon,05-06-2024
+VH1347,South,West Delhi,Truck,1216,57,0.52,Diesel,3.32,0.45,0.63,Morning,10-06-2024
+VH1348,North,South West,Delivery Van,763,53,0.47,Diesel,4.24,7.13,0.56,Night,23-04-2025
+VH1349,West,West Delhi,Bus,386,21,0.46,Electric,0,2.67,0,Afternoon,07-03-2024
+VH1350,East,Central Delhi,Delivery Van,1065,35,0.62,CNG,0.58,7.59,0.13,Morning,16-05-2025
+VH1351,West,East Delhi,Delivery Van,1736,58,0.36,Diesel,2.31,4.65,1.02,Night,10-01-2024
+VH1352,Central,North East,3-Wheeler,943,22,0.94,Petrol,0.65,6.94,0.5,Afternoon,05-01-2025
+VH1353,North,West Delhi,Delivery Van,951,20,0.28,Diesel,1.08,7.92,1.81,Afternoon,09-04-2024
+VH1354,South,New Delhi,Bus,1047,59,0.4,Electric,0,3.72,0,Afternoon,18-10-2025
+VH1355,East,East Delhi,Bus,1271,19,0.27,Petrol,1.36,6.75,0.54,Afternoon,28-05-2025
+VH1356,South,North East,Delivery Van,1391,38,0.35,CNG,0.98,5.39,0.09,Night,03-07-2024
+VH1357,West,South Delhi,3-Wheeler,1909,50,0.42,Electric,0,5.94,0,Night,07-05-2024
+VH1358,West,South Delhi,Bus,1106,45,0.81,Petrol,1.71,9.87,0.13,Afternoon,13-10-2024
+VH1359,West,North East,Delivery Van,1625,46,0.73,Petrol,0.98,6.66,0.41,Night,02-11-2025
+VH1360,Central,North East,2-Wheeler,1658,44,0.58,CNG,0.84,2.21,0.21,Night,22-01-2025
+VH1361,Central,South West,2-Wheeler,1731,30,0.99,CNG,0.63,9.11,0.05,Evening,13-10-2024
+VH1362,South,Central Delhi,Delivery Van,1777,55,0.46,CNG,0.73,3.02,0.23,Morning,29-07-2025
+VH1363,West,West Delhi,Delivery Van,882,33,0.69,Petrol,1.8,8.22,0.29,Morning,25-06-2024
+VH1364,North,New Delhi,3-Wheeler,172,38,0.94,CNG,0.83,6.16,0.23,Night,06-08-2024
+VH1365,West,North East,Car,930,15,0.8,Electric,0,0.77,0,Morning,26-12-2024
+VH1366,West,Central Delhi,Delivery Van,1935,53,0.56,Diesel,3.68,6.58,1.16,Night,27-08-2024
+VH1367,Central,North Delhi,Bus,634,59,0.8,CNG,0.98,7.56,0.12,Afternoon,07-02-2024
+VH1368,North,West Delhi,2-Wheeler,1816,53,0.79,CNG,0.83,1.08,0.17,Afternoon,22-11-2024
+VH1369,West,North Delhi,3-Wheeler,124,10,0.54,Petrol,0.94,8.99,0.23,Afternoon,04-06-2025
+VH1370,South,West Delhi,Bus,795,31,0.6,Electric,0,8.98,0,Morning,13-08-2025
+VH1371,South,North Delhi,Car,1032,46,0.3,CNG,0.24,9.81,0.21,Evening,05-04-2025
+VH1372,South,North East,Delivery Van,1984,31,0.29,CNG,0.21,8.68,0.14,Morning,15-06-2025
+VH1373,North,East Delhi,3-Wheeler,1557,49,0.68,CNG,0.47,3.7,0.08,Night,24-01-2024
+VH1374,East,North Delhi,2-Wheeler,1702,13,0.7,CNG,0.73,0.64,0.1,Morning,14-07-2025
+VH1375,Central,New Delhi,3-Wheeler,90,43,0.85,Electric,0,6.1,0,Morning,24-10-2025
+VH1376,West,West Delhi,Car,1997,15,0.22,Electric,0,5.73,0,Evening,11-11-2024
+VH1377,East,New Delhi,2-Wheeler,1121,56,0.49,Petrol,1.61,5.09,0.33,Morning,26-05-2024
+VH1378,Central,South Delhi,Truck,1282,60,0.78,Diesel,1.41,0.48,1.32,Afternoon,26-01-2025
+VH1379,South,South Delhi,2-Wheeler,400,31,0.65,CNG,0.32,3.68,0.27,Night,10-11-2025
+VH1380,East,North Delhi,2-Wheeler,1541,59,0.22,CNG,0.59,7.41,0.23,Night,08-04-2024
+VH1381,East,New Delhi,Truck,1466,29,0.59,Diesel,3.36,7.78,1.11,Afternoon,04-08-2024
+VH1382,North,East Delhi,3-Wheeler,628,25,0.2,Petrol,1.83,2.73,0.4,Night,18-11-2024
+VH1383,East,Central Delhi,Car,1679,38,0.93,Diesel,4.26,5.04,0.75,Afternoon,04-11-2025
+VH1384,East,North Delhi,3-Wheeler,622,24,0.72,Diesel,3.3,8.73,1.74,Morning,04-07-2024
+VH1385,East,North East,Truck,315,19,0.37,Diesel,1.98,0.34,1.83,Evening,21-10-2024
+VH1386,East,South West,2-Wheeler,1990,15,0.42,Electric,0,5.05,0,Afternoon,27-01-2025
+VH1387,North,South West,Delivery Van,601,24,0.58,Diesel,1.87,9.27,1.8,Afternoon,18-10-2025
+VH1388,West,South West,2-Wheeler,343,41,0.68,Electric,0,7.3,0,Morning,20-02-2024
+VH1389,West,North Delhi,Delivery Van,451,13,0.69,Petrol,0.69,8.58,0.54,Evening,03-02-2024
+VH1390,South,South Delhi,Delivery Van,1686,25,0.84,Petrol,1.48,6.87,0.44,Afternoon,17-04-2025
+VH1391,Central,South West,Truck,1339,12,0.83,Diesel,2.01,2.23,1.14,Evening,09-10-2024
+VH1392,North,North Delhi,3-Wheeler,1836,32,0.76,Petrol,1.32,3.12,0.36,Morning,22-02-2025
+VH1393,South,East Delhi,Truck,551,21,0.69,CNG,0.93,7.79,0.28,Evening,19-05-2024
+VH1394,West,North East,Truck,717,25,0.73,Diesel,1.43,3.22,1.92,Night,16-02-2024
+VH1395,Central,Central Delhi,3-Wheeler,1957,36,0.45,Electric,0,9.18,0,Afternoon,10-11-2025
+VH1396,Central,East Delhi,Delivery Van,587,47,0.46,Petrol,1.62,7.59,0.55,Morning,30-04-2024
+VH1397,North,West Delhi,Delivery Van,1040,58,0.82,CNG,0.33,2.4,0.06,Night,18-09-2024
+VH1398,South,South Delhi,2-Wheeler,88,28,0.4,Diesel,4.01,1.68,1.5,Afternoon,01-07-2024
+VH1399,North,New Delhi,Delivery Van,1826,58,0.82,Petrol,1.02,1.77,0.15,Morning,17-08-2025
+VH1400,North,North Delhi,Bus,1933,54,0.33,Diesel,2.23,8.39,1.06,Night,22-07-2024
+VH1401,South,North East,2-Wheeler,1906,49,0.42,Diesel,4.17,2.31,0.64,Evening,05-02-2024
+VH1402,Central,North Delhi,Truck,368,40,0.27,Petrol,1.5,8.76,0.5,Evening,06-10-2025
+VH1403,East,West Delhi,Delivery Van,1701,54,0.53,Petrol,1.41,3.37,0.28,Evening,10-01-2025
+VH1404,Central,South West,Car,289,18,0.74,Electric,0,2.61,0,Afternoon,03-03-2025
+VH1405,North,South Delhi,2-Wheeler,1952,34,0.24,CNG,0.75,5.8,0.15,Afternoon,06-05-2025
+VH1406,South,East Delhi,Delivery Van,412,41,0.42,CNG,0.4,2.13,0.18,Morning,31-05-2024
+VH1407,Central,South West,Delivery Van,1149,53,0.74,Petrol,1.83,4.59,0.49,Evening,10-08-2025
+VH1408,South,West Delhi,Delivery Van,1475,54,0.6,CNG,0.52,1.87,0.17,Evening,11-07-2024
+VH1409,East,North Delhi,Truck,1623,48,0.33,CNG,0.74,6.54,0.27,Evening,05-03-2025
+VH1410,West,Central Delhi,2-Wheeler,1753,50,0.76,CNG,0.4,4.01,0.12,Afternoon,09-01-2025
+VH1411,South,North Delhi,Delivery Van,981,17,0.81,CNG,0.78,2.23,0.22,Night,18-06-2024
+VH1412,North,North East,Bus,1254,41,0.92,Diesel,3.09,3.41,1.13,Afternoon,10-06-2025
+VH1413,South,South West,Bus,1941,15,0.76,CNG,0.71,4.76,0.22,Morning,26-03-2025
+VH1414,East,North Delhi,Bus,1843,54,0.89,Petrol,1.14,0.75,0.56,Afternoon,31-10-2024
+VH1415,East,South Delhi,3-Wheeler,1350,29,0.36,CNG,0.89,9.27,0.24,Morning,09-05-2024
+VH1416,East,South West,3-Wheeler,77,13,0.76,Electric,0,1.03,0,Evening,12-05-2025
+VH1417,North,South West,Car,1510,44,0.41,Petrol,0.92,6.04,0.26,Morning,27-07-2024
+VH1418,North,Central Delhi,Car,1199,23,0.34,Electric,0,4.09,0,Evening,26-03-2025
+VH1419,Central,North East,Bus,677,37,0.72,Diesel,3.96,5.63,1.27,Evening,09-07-2025
+VH1420,West,South West,Truck,202,34,0.8,Diesel,1.41,4.93,0.99,Evening,23-12-2024
+VH1421,Central,Central Delhi,Car,929,31,0.7,CNG,0.74,1.49,0.19,Morning,13-03-2024
+VH1422,West,Central Delhi,2-Wheeler,1342,23,0.95,Diesel,3.74,6.06,0.82,Evening,02-08-2024
+VH1423,West,Central Delhi,Delivery Van,1686,51,0.45,Electric,0,6.54,0,Night,31-05-2025
+VH1424,North,North East,3-Wheeler,1002,52,0.93,CNG,0.61,6.29,0.29,Night,27-12-2024
+VH1425,Central,South West,Bus,993,35,0.77,Diesel,3.9,1.51,1.76,Morning,06-11-2024
+VH1426,West,Central Delhi,Bus,1371,26,0.78,Electric,0,6.83,0,Evening,05-03-2025
+VH1427,North,Central Delhi,Truck,1060,17,0.8,Diesel,1.14,2.75,1.52,Night,19-05-2024
+VH1428,North,South Delhi,2-Wheeler,427,48,0.64,Diesel,1.95,6.84,0.6,Night,16-01-2024
+VH1429,East,North Delhi,Bus,1719,36,0.61,Petrol,1.19,2.53,0.46,Night,25-10-2025
+VH1430,Central,Central Delhi,Bus,1164,24,0.6,Electric,0,8.49,0,Evening,16-03-2024
+VH1431,South,West Delhi,Truck,1494,39,0.4,CNG,0.72,5.36,0.22,Afternoon,01-03-2024
+VH1432,North,South West,3-Wheeler,1488,43,0.36,CNG,0.98,8.24,0.08,Evening,23-09-2024
+VH1433,West,Central Delhi,Car,1886,16,0.69,Petrol,0.66,6.59,0.52,Morning,02-10-2024
+VH1434,North,North Delhi,Bus,1021,41,0.47,Diesel,1.8,3.96,0.61,Morning,09-09-2025
+VH1435,West,North East,3-Wheeler,1286,13,0.39,Petrol,1.49,6.76,0.24,Evening,27-11-2024
+VH1436,East,New Delhi,Bus,1908,47,0.87,CNG,0.77,2.23,0.08,Afternoon,10-10-2025
+VH1437,West,North East,2-Wheeler,764,57,0.89,Electric,0,8.07,0,Afternoon,03-07-2025
+VH1438,North,North Delhi,2-Wheeler,1378,34,0.6,Petrol,1.37,1.52,0.28,Morning,17-10-2024
+VH1439,West,North East,Bus,1947,22,0.32,Electric,0,8.29,0,Morning,15-09-2025
+VH1440,North,South West,Delivery Van,931,17,0.64,Electric,0,0.66,0,Night,04-12-2024
+VH1441,East,West Delhi,2-Wheeler,114,44,0.23,Electric,0,6.45,0,Afternoon,05-04-2025
+VH1442,Central,Central Delhi,Truck,897,25,0.59,Diesel,2.27,0.55,0.6,Night,07-03-2024
+VH1443,South,West Delhi,Delivery Van,200,54,0.83,CNG,0.82,9.19,0.11,Night,16-03-2024
+VH1444,West,North East,Truck,937,25,0.61,CNG,0.36,6.56,0.1,Afternoon,17-05-2024
+VH1445,East,North East,Car,1368,25,0.79,CNG,0.53,2.5,0.17,Morning,31-01-2024
+VH1446,North,South West,Car,962,34,0.93,Petrol,1.22,3.48,0.14,Afternoon,10-09-2025
+VH1447,East,South Delhi,Truck,1256,58,0.84,Electric,0,3.43,0,Evening,27-02-2024
+VH1448,West,North Delhi,Delivery Van,1497,35,0.34,CNG,0.85,0.67,0.11,Afternoon,25-05-2025
+VH1449,East,West Delhi,Bus,908,31,0.62,CNG,0.47,5.54,0.27,Night,03-05-2025
+VH1450,North,New Delhi,Delivery Van,226,46,0.57,Electric,0,9.55,0,Evening,03-12-2024
+VH1451,North,North East,Delivery Van,1651,26,0.64,Electric,0,9.77,0,Afternoon,25-08-2025
+VH1452,East,Central Delhi,Bus,729,26,0.99,Petrol,1.31,4.28,0.58,Morning,03-12-2024
+VH1453,Central,Central Delhi,Car,727,47,0.52,CNG,0.3,8.65,0.23,Evening,05-06-2024
+VH1454,Central,New Delhi,3-Wheeler,1706,54,0.25,Petrol,1.26,3.11,0.3,Night,04-01-2024
+VH1455,South,North East,Truck,746,40,0.81,CNG,0.99,8.99,0.2,Night,04-03-2025
+VH1456,South,North East,3-Wheeler,2000,43,0.95,Electric,0,2.57,0,Afternoon,30-07-2025
+VH1457,Central,North East,Bus,438,26,0.82,Petrol,0.91,6.66,0.46,Morning,30-12-2024
+VH1458,Central,East Delhi,Bus,176,10,1,Electric,0,8.04,0,Morning,11-08-2025
+VH1459,Central,North East,Car,1286,32,0.32,CNG,0.65,1.84,0.25,Evening,10-10-2024
+VH1460,West,South Delhi,Delivery Van,995,51,0.85,Electric,0,2.19,0,Night,16-03-2025
+VH1461,East,West Delhi,3-Wheeler,1344,28,0.78,CNG,0.64,7.37,0.12,Night,31-05-2024
+VH1462,South,Central Delhi,2-Wheeler,1336,12,0.21,Electric,0,8.91,0,Evening,01-08-2024
+VH1463,North,Central Delhi,2-Wheeler,278,55,0.79,Petrol,1.59,5.56,0.38,Evening,31-10-2024
+VH1464,South,South West,Truck,977,52,0.69,Petrol,1.91,9.62,0.33,Night,02-06-2025
+VH1465,Central,South Delhi,Bus,641,47,0.68,CNG,0.37,5.99,0.07,Afternoon,01-10-2024
+VH1466,East,South Delhi,2-Wheeler,964,21,0.92,Electric,0,1.1,0,Afternoon,16-07-2025
+VH1467,Central,East Delhi,Truck,1973,11,0.35,Petrol,1.22,6.84,0.28,Morning,27-02-2025
+VH1468,South,North East,Car,1744,16,0.37,Petrol,1.57,5.78,0.45,Afternoon,31-03-2024
+VH1469,South,North East,3-Wheeler,1573,12,0.78,CNG,0.27,1.94,0.05,Night,05-04-2024
+VH1470,South,South Delhi,Delivery Van,1177,56,0.56,CNG,0.95,4.25,0.12,Evening,19-01-2024
+VH1471,East,South West,Bus,64,36,0.88,Petrol,0.88,9.79,0.28,Afternoon,01-05-2024
+VH1472,Central,Central Delhi,Car,1857,38,0.72,Electric,0,9.89,0,Evening,17-03-2024
+VH1473,East,South West,Bus,1239,32,0.95,Electric,0,1.9,0,Evening,03-01-2024
+VH1474,West,North Delhi,Bus,836,34,0.22,Diesel,2.73,5.24,1.82,Night,31-10-2025
+VH1475,South,New Delhi,Bus,462,43,0.26,Petrol,1.83,1.58,0.29,Morning,12-09-2024
+VH1476,Central,West Delhi,Delivery Van,214,51,0.56,CNG,0.88,2.85,0.1,Evening,27-03-2024
+VH1477,North,Central Delhi,3-Wheeler,1334,41,0.69,CNG,0.29,7.18,0.19,Morning,19-01-2025
+VH1478,East,South Delhi,3-Wheeler,255,33,0.29,Electric,0,5.61,0,Evening,02-08-2025
+VH1479,South,South Delhi,Delivery Van,1953,39,0.96,CNG,0.85,0.88,0.12,Night,03-01-2024
+VH1480,East,New Delhi,Bus,561,32,0.9,CNG,0.64,2.11,0.28,Evening,12-03-2025
+VH1481,East,South Delhi,2-Wheeler,313,15,0.52,CNG,0.28,8.15,0.06,Evening,16-06-2025
+VH1482,North,Central Delhi,Car,867,28,0.66,Petrol,0.6,9.77,0.37,Evening,27-08-2025
+VH1483,South,Central Delhi,Delivery Van,681,27,0.86,CNG,0.31,8.68,0.26,Afternoon,10-05-2024
+VH1484,South,South Delhi,Truck,1714,29,0.61,Diesel,4.74,9.3,1.52,Evening,06-08-2024
+VH1485,East,East Delhi,Truck,582,60,0.75,Electric,0,8.67,0,Afternoon,11-02-2025
+VH1486,Central,New Delhi,Bus,356,15,0.23,Petrol,0.58,9.07,0.37,Evening,04-11-2024
+VH1487,North,Central Delhi,Delivery Van,754,27,0.78,Petrol,0.52,7.73,0.26,Evening,10-12-2024
+VH1488,North,South Delhi,3-Wheeler,1726,13,0.63,Electric,0,9.23,0,Night,26-12-2024
+VH1489,East,Central Delhi,Car,1769,16,0.97,Electric,0,7.12,0,Afternoon,04-05-2024
+VH1490,Central,West Delhi,Car,1643,31,0.97,Petrol,1.04,1.84,0.25,Night,13-04-2024
+VH1491,South,South West,3-Wheeler,1733,15,0.28,CNG,0.92,1.9,0.21,Afternoon,20-07-2024
+VH1492,East,West Delhi,3-Wheeler,851,45,0.91,Diesel,3.46,9.19,1.58,Afternoon,31-08-2024
+VH1493,West,West Delhi,Truck,1319,40,0.6,Diesel,1.2,4.63,1.81,Evening,06-01-2025
+VH1494,Central,New Delhi,Truck,1327,15,0.76,Diesel,3.93,3.69,0.77,Evening,27-07-2024
+VH1495,North,East Delhi,Delivery Van,808,27,0.56,Petrol,1.21,9.74,0.27,Afternoon,23-07-2025
+VH1496,Central,West Delhi,Truck,83,34,0.2,Petrol,1.37,9.79,0.16,Afternoon,16-05-2024
+VH1497,North,New Delhi,Delivery Van,866,25,0.89,Electric,0,7.94,0,Night,08-03-2025
+VH1498,West,South West,Bus,391,35,0.65,Electric,0,2.31,0,Afternoon,03-09-2024
+VH1499,North,South Delhi,Truck,1514,57,0.95,Petrol,0.81,3.76,0.14,Morning,24-10-2025
+VH1500,West,West Delhi,3-Wheeler,1140,44,0.46,Petrol,1.53,1.51,0.49,Night,30-08-2025
+VH1501,East,Central Delhi,Truck,349,56,0.66,Petrol,1.84,8.16,0.24,Evening,10-03-2024
+VH1502,South,Central Delhi,2-Wheeler,217,60,0.24,Petrol,0.99,6.71,0.35,Morning,20-01-2025
+VH1503,West,East Delhi,Delivery Van,1359,17,0.91,CNG,0.35,0.79,0.19,Night,07-04-2025
+VH1504,West,North East,3-Wheeler,848,34,0.52,Electric,0,9.48,0,Evening,27-02-2024
+VH1505,South,North Delhi,3-Wheeler,1855,16,0.31,Diesel,1.94,7.1,1.19,Morning,02-01-2024
+VH1506,West,South Delhi,2-Wheeler,329,24,0.4,CNG,0.7,3.52,0.23,Night,04-02-2024
+VH1507,North,North East,Truck,1229,36,0.95,Electric,0,3.69,0,Afternoon,13-09-2025
+VH1508,Central,New Delhi,Car,1540,18,0.67,CNG,0.39,3.97,0.19,Afternoon,30-07-2024
+VH1509,West,East Delhi,Bus,567,38,0.33,CNG,0.23,8.15,0.23,Evening,16-03-2024
+VH1510,East,North Delhi,2-Wheeler,1705,59,0.84,CNG,0.25,0.96,0.11,Morning,08-05-2024
+VH1511,East,East Delhi,Car,1100,54,0.52,Diesel,3.67,0.66,1.39,Morning,17-06-2025
+VH1512,West,North Delhi,Car,625,15,0.21,Petrol,1.79,5.35,0.55,Evening,08-01-2025
+VH1513,East,North Delhi,Truck,412,27,0.5,CNG,0.38,7.9,0.21,Evening,30-10-2025
+VH1514,North,Central Delhi,Truck,1081,10,0.61,Diesel,3.61,7.05,1.69,Morning,22-07-2025
+VH1515,North,West Delhi,2-Wheeler,1341,18,0.71,Petrol,1.21,1.92,0.19,Evening,08-07-2025
+VH1516,East,North East,Car,1519,47,0.41,Petrol,0.68,2.22,0.59,Night,27-02-2024
+VH1517,South,South Delhi,Bus,1431,49,0.95,CNG,0.62,5.79,0.22,Evening,21-01-2024
+VH1518,West,West Delhi,Car,807,50,0.8,Petrol,1.46,4.71,0.29,Evening,01-06-2024
+VH1519,South,South Delhi,3-Wheeler,484,41,0.55,Petrol,1.32,8.15,0.36,Evening,13-09-2024
+VH1520,South,North Delhi,3-Wheeler,790,35,0.94,Electric,0,5.5,0,Afternoon,18-02-2024
+VH1521,West,West Delhi,3-Wheeler,1006,53,0.26,CNG,0.32,6.66,0.12,Evening,25-04-2024
+VH1522,North,West Delhi,Truck,1421,59,0.63,Petrol,0.87,5.01,0.51,Afternoon,15-10-2024
+VH1523,West,New Delhi,Delivery Van,157,44,0.8,Diesel,4.31,8.96,1.21,Afternoon,01-02-2024
+VH1524,East,North Delhi,Bus,1180,11,0.98,Electric,0,9.74,0,Afternoon,16-07-2025
+VH1525,Central,West Delhi,3-Wheeler,1917,10,0.69,Diesel,4.33,8.56,1.01,Morning,02-05-2024
+VH1526,West,Central Delhi,2-Wheeler,1623,22,0.47,Petrol,1.94,3.5,0.25,Morning,11-07-2024
+VH1527,West,South Delhi,Truck,242,31,0.5,Electric,0,1.83,0,Morning,29-02-2024
+VH1528,West,East Delhi,Car,707,35,0.65,Diesel,1.87,2.68,1.84,Evening,05-10-2024
+VH1529,West,East Delhi,Bus,826,47,0.83,Diesel,1.05,2.58,1.66,Evening,02-01-2025
+VH1530,North,North Delhi,Truck,329,24,0.57,Electric,0,8.21,0,Night,18-07-2024
+VH1531,South,East Delhi,Car,1128,24,0.53,Petrol,1.85,3.63,0.45,Night,01-06-2025
+VH1532,Central,South West,3-Wheeler,1805,57,0.9,Petrol,0.87,0.46,0.37,Morning,07-04-2024
+VH1533,East,East Delhi,Car,1390,47,0.76,Diesel,3.09,9.97,0.99,Evening,25-01-2024
+VH1534,East,East Delhi,Delivery Van,1979,41,0.42,Petrol,0.52,7.76,0.44,Afternoon,20-06-2025
+VH1535,East,South Delhi,Truck,460,43,0.57,CNG,0.36,6.76,0.26,Afternoon,22-01-2025
+VH1536,North,East Delhi,Truck,505,53,0.65,Diesel,1.54,0.98,1.14,Morning,04-09-2024
+VH1537,West,Central Delhi,Car,244,55,0.58,Diesel,3.62,7.11,1.45,Afternoon,24-07-2024
+VH1538,South,New Delhi,Delivery Van,1948,13,0.58,Electric,0,6.21,0,Morning,24-02-2024
+VH1539,Central,South Delhi,Bus,630,51,0.31,Petrol,1.19,0.26,0.24,Evening,03-01-2025
+VH1540,North,West Delhi,3-Wheeler,1723,18,0.52,CNG,0.29,0.25,0.07,Afternoon,03-05-2024
+VH1541,South,Central Delhi,Truck,758,58,0.6,Electric,0,2.3,0,Morning,25-04-2024
+VH1542,East,South West,Bus,1400,42,0.47,CNG,0.52,4.78,0.12,Night,10-02-2025
+VH1543,North,South Delhi,3-Wheeler,1527,36,0.89,Electric,0,3.31,0,Afternoon,27-06-2025
+VH1544,Central,New Delhi,Truck,1149,60,0.2,Petrol,0.52,7.68,0.48,Evening,10-08-2025
+VH1545,East,North East,Car,393,20,0.83,CNG,0.59,5.4,0.07,Afternoon,19-07-2025
+VH1546,East,East Delhi,3-Wheeler,97,52,0.75,Petrol,1.51,9.71,0.57,Afternoon,18-06-2025
+VH1547,Central,South West,3-Wheeler,648,22,0.64,Electric,0,1.33,0,Evening,20-09-2025
+VH1548,Central,West Delhi,Truck,823,30,0.2,Electric,0,6.32,0,Night,15-01-2025
+VH1549,Central,South West,Bus,1899,55,0.62,CNG,1,8.8,0.21,Night,17-11-2024
+VH1550,South,North East,3-Wheeler,120,50,0.43,Electric,0,8.43,0,Morning,22-01-2024
+VH1551,West,Central Delhi,3-Wheeler,567,39,0.21,Electric,0,5.71,0,Evening,04-11-2024
+VH1552,Central,East Delhi,Car,1536,40,0.51,Electric,0,0.77,0,Night,26-05-2024
+VH1553,East,South West,Delivery Van,1376,57,0.87,Petrol,1.08,1.96,0.54,Morning,19-08-2025
+VH1554,South,North East,Car,1518,36,0.53,Electric,0,1.04,0,Night,09-06-2024
+VH1555,West,North Delhi,Delivery Van,944,38,0.55,Petrol,1.31,4.14,0.47,Night,15-06-2025
+VH1556,Central,New Delhi,Bus,1984,34,0.4,CNG,0.47,3.97,0.15,Evening,11-09-2024
+VH1557,West,West Delhi,Bus,1087,52,0.84,Electric,0,2.33,0,Evening,29-10-2025
+VH1558,West,North Delhi,Car,919,26,0.46,Electric,0,5.03,0,Night,20-05-2025
+VH1559,North,Central Delhi,Truck,1598,16,0.63,Electric,0,6.28,0,Night,08-05-2024
+VH1560,North,South Delhi,Truck,699,22,0.51,Electric,0,4.89,0,Afternoon,14-04-2024
+VH1561,Central,South West,Delivery Van,730,15,0.45,Electric,0,6.7,0,Afternoon,02-04-2025
+VH1562,East,North East,Bus,1732,50,0.84,Petrol,1.98,4.07,0.37,Afternoon,30-10-2025
+VH1563,East,East Delhi,Delivery Van,1496,42,0.24,Diesel,3.35,2.69,1.02,Afternoon,03-06-2025
+VH1564,West,West Delhi,Car,365,10,0.53,Petrol,1.16,2.25,0.29,Evening,28-01-2024
+VH1565,South,South Delhi,3-Wheeler,1811,46,0.58,Petrol,1.1,1.1,0.33,Evening,14-10-2024
+VH1566,South,East Delhi,Truck,296,22,0.51,Diesel,4.79,8.27,1.54,Night,16-04-2024
+VH1567,South,South West,Delivery Van,1112,57,0.59,Petrol,1.58,1.27,0.59,Evening,16-06-2025
+VH1568,East,East Delhi,Truck,1773,12,0.31,Petrol,1.95,5.58,0.15,Morning,08-07-2025
+VH1569,West,East Delhi,2-Wheeler,1363,45,0.49,Petrol,1.1,8,0.12,Morning,27-09-2025
+VH1570,South,West Delhi,Car,85,11,0.43,Petrol,1.36,4.81,0.42,Evening,02-08-2024
+VH1571,East,South West,3-Wheeler,1322,53,0.48,CNG,0.97,9.29,0.13,Evening,08-08-2024
+VH1572,East,North East,3-Wheeler,1615,10,0.25,Petrol,0.6,3.66,0.48,Evening,18-07-2024
+VH1573,West,South West,Car,978,17,0.45,Electric,0,0.7,0,Night,12-04-2025
+VH1574,South,East Delhi,Delivery Van,431,20,0.45,Petrol,0.5,5.01,0.3,Evening,13-01-2025
+VH1575,East,South Delhi,Delivery Van,612,55,0.6,Electric,0,3.11,0,Afternoon,19-10-2024
+VH1576,West,New Delhi,Car,118,60,0.37,Petrol,1.87,5.37,0.22,Afternoon,09-02-2024
+VH1577,East,South Delhi,Truck,945,28,0.97,Petrol,1.42,0.97,0.18,Night,04-11-2025
+VH1578,West,East Delhi,3-Wheeler,1747,15,0.92,Diesel,4.07,7.09,0.84,Afternoon,13-01-2025
+VH1579,East,New Delhi,Bus,1718,25,0.61,CNG,0.38,1.94,0.06,Afternoon,27-05-2025
+VH1580,East,Central Delhi,3-Wheeler,893,54,0.54,CNG,0.46,0.58,0.12,Night,23-02-2025
+VH1581,East,New Delhi,Truck,91,28,0.84,Diesel,2.93,5.12,1.28,Night,04-01-2025
+VH1582,West,South Delhi,Delivery Van,965,29,0.7,Diesel,1.75,3.85,1.3,Evening,28-10-2025
+VH1583,Central,New Delhi,2-Wheeler,1824,18,0.25,Petrol,0.8,8.93,0.42,Night,17-09-2025
+VH1584,East,East Delhi,2-Wheeler,1653,46,0.41,Petrol,0.66,1.75,0.6,Evening,15-10-2025
+VH1585,West,South Delhi,3-Wheeler,1518,37,0.73,Petrol,1.88,7.12,0.36,Evening,27-12-2024
+VH1586,East,North East,Car,1527,38,0.51,Diesel,3.28,4.47,0.56,Evening,27-05-2024
+VH1587,East,East Delhi,3-Wheeler,1930,47,0.61,Diesel,3.7,0.37,1.22,Afternoon,01-09-2024
+VH1588,South,North East,3-Wheeler,405,36,0.88,Electric,0,1.32,0,Night,13-07-2024
+VH1589,South,East Delhi,Bus,481,52,0.53,Petrol,0.77,4.71,0.57,Evening,26-08-2025
+VH1590,East,Central Delhi,Truck,161,30,0.54,Petrol,1.16,7.32,0.46,Morning,19-07-2025
+VH1591,North,East Delhi,Car,1250,28,0.44,Electric,0,6.69,0,Afternoon,06-08-2025
+VH1592,Central,North East,2-Wheeler,1444,13,0.59,Diesel,4.52,0.72,0.87,Morning,19-02-2025
+VH1593,East,North Delhi,3-Wheeler,165,59,0.31,Electric,0,5.34,0,Night,06-02-2025
+VH1594,North,South Delhi,Bus,214,41,0.93,CNG,0.39,2.24,0.05,Afternoon,04-09-2025
+VH1595,West,North Delhi,Bus,183,18,0.5,CNG,0.92,3.76,0.17,Evening,09-03-2025
+VH1596,Central,South Delhi,Bus,1924,42,0.67,CNG,0.78,4.41,0.28,Night,12-10-2025
+VH1597,North,New Delhi,Delivery Van,778,23,0.23,CNG,0.29,1.18,0.1,Morning,02-09-2025
+VH1598,East,South Delhi,Car,882,40,0.42,Petrol,1.36,7.31,0.31,Morning,24-06-2025
+VH1599,Central,Central Delhi,3-Wheeler,411,38,0.51,Diesel,1.84,3.63,0.97,Evening,13-07-2024
+VH1600,South,West Delhi,Bus,1432,13,0.55,CNG,0.21,1.25,0.18,Evening,09-10-2024
+VH1601,West,East Delhi,Car,255,37,0.99,Electric,0,8.47,0,Evening,11-04-2025
+VH1602,Central,South Delhi,Bus,724,52,0.33,Diesel,1.01,9.4,0.57,Night,27-04-2024
+VH1603,North,North East,3-Wheeler,1571,46,0.98,Petrol,0.74,3.29,0.38,Morning,27-06-2025
+VH1604,East,Central Delhi,Truck,1593,39,0.75,CNG,0.82,9.38,0.14,Afternoon,02-07-2024
+VH1605,North,West Delhi,Car,1741,16,0.46,Petrol,0.59,7.53,0.42,Afternoon,12-05-2025
+VH1606,North,Central Delhi,3-Wheeler,1209,60,0.8,CNG,0.35,3.74,0.18,Afternoon,21-01-2024
+VH1607,South,North Delhi,2-Wheeler,424,53,0.26,Electric,0,2.85,0,Afternoon,14-03-2025
+VH1608,Central,Central Delhi,Delivery Van,1080,48,0.36,Diesel,2.32,2.53,1.73,Night,31-01-2024
+VH1609,South,East Delhi,Delivery Van,587,28,0.8,Petrol,1.78,6.24,0.56,Morning,29-09-2025
+VH1610,Central,North East,Delivery Van,397,60,0.67,Electric,0,4.27,0,Afternoon,14-04-2024
+VH1611,Central,West Delhi,2-Wheeler,796,24,0.32,Petrol,1.66,2.39,0.45,Morning,03-07-2024
+VH1612,East,South Delhi,Delivery Van,165,42,0.87,Electric,0,1.77,0,Afternoon,17-01-2024
+VH1613,South,Central Delhi,Delivery Van,411,33,0.86,Petrol,1.21,8.38,0.48,Night,05-05-2024
+VH1614,North,North East,Car,1720,36,0.99,CNG,0.67,3.34,0.12,Afternoon,26-10-2024
+VH1615,Central,North East,3-Wheeler,1539,33,0.67,Diesel,3.41,5.32,0.66,Afternoon,23-08-2024
+VH1616,South,East Delhi,2-Wheeler,1651,31,0.68,Electric,0,0.62,0,Afternoon,19-06-2025
+VH1617,North,Central Delhi,Truck,1368,17,0.85,CNG,0.29,3.61,0.2,Evening,28-11-2024
+VH1618,South,West Delhi,2-Wheeler,1556,30,0.36,Petrol,0.76,5.43,0.53,Night,15-01-2024
+VH1619,East,New Delhi,Truck,739,38,0.77,Electric,0,1.15,0,Evening,28-07-2024
+VH1620,South,New Delhi,2-Wheeler,139,11,0.22,CNG,0.3,2.64,0.29,Evening,07-02-2024
+VH1621,Central,North East,2-Wheeler,608,27,0.75,CNG,0.79,0.49,0.05,Morning,07-08-2025
+VH1622,North,North Delhi,2-Wheeler,1042,17,0.62,Petrol,1.54,7.21,0.51,Afternoon,26-04-2025
+VH1623,East,Central Delhi,Truck,1066,11,0.56,Diesel,2.09,3.13,0.66,Morning,03-07-2025
+VH1624,Central,East Delhi,Bus,751,34,0.98,Electric,0,9.38,0,Evening,21-02-2024
+VH1625,East,West Delhi,Bus,670,33,0.48,Electric,0,1.42,0,Afternoon,15-11-2024
+VH1626,North,New Delhi,2-Wheeler,460,42,0.56,Petrol,1.77,1.58,0.27,Night,02-07-2024
+VH1627,North,North East,Delivery Van,134,27,0.67,Electric,0,1.64,0,Evening,06-08-2024
+VH1628,North,East Delhi,2-Wheeler,381,43,0.38,Electric,0,3.9,0,Morning,08-10-2024
+VH1629,South,Central Delhi,3-Wheeler,602,40,0.28,Petrol,1.93,3.22,0.15,Afternoon,04-09-2025
+VH1630,South,East Delhi,Delivery Van,1886,49,0.58,CNG,0.57,2.55,0.06,Evening,26-09-2024
+VH1631,East,North East,2-Wheeler,372,50,0.95,CNG,0.32,0.72,0.19,Evening,12-07-2024
+VH1632,Central,New Delhi,Truck,1949,49,0.3,Petrol,0.68,2.15,0.32,Evening,26-10-2024
+VH1633,Central,South Delhi,Delivery Van,1994,54,0.39,CNG,0.81,8.85,0.12,Afternoon,25-09-2025
+VH1634,South,East Delhi,3-Wheeler,1466,24,0.35,CNG,0.99,5.8,0.25,Evening,11-09-2025
+VH1635,South,South Delhi,Car,1413,60,0.41,Electric,0,1.5,0,Afternoon,31-12-2024
+VH1636,North,West Delhi,Car,283,57,0.94,Diesel,3.77,8.58,1.74,Night,30-04-2024
+VH1637,West,North East,Bus,654,18,0.42,Electric,0,1.26,0,Evening,01-03-2025
+VH1638,Central,North Delhi,Car,1764,55,0.92,Diesel,3.45,5.27,1.81,Night,22-01-2024
+VH1639,West,New Delhi,Car,947,14,0.77,Diesel,4.8,3.42,1.43,Afternoon,24-10-2024
+VH1640,West,North East,2-Wheeler,155,41,0.27,Diesel,3.36,0.95,1.1,Morning,20-05-2025
+VH1641,West,South Delhi,Bus,1674,42,0.47,Petrol,1.67,2.75,0.45,Morning,16-02-2024
+VH1642,South,North Delhi,Delivery Van,1203,43,0.99,Petrol,0.84,0.34,0.12,Night,18-08-2025
+VH1643,Central,South West,3-Wheeler,539,17,0.28,CNG,0.38,4.44,0.13,Morning,16-09-2024
+VH1644,West,North East,Truck,1659,34,0.3,Petrol,0.77,6.6,0.41,Night,17-03-2024
+VH1645,Central,New Delhi,Car,794,28,0.53,Diesel,1.87,1.99,1.39,Afternoon,18-07-2025
+VH1646,South,Central Delhi,2-Wheeler,1277,13,0.32,Electric,0,1.79,0,Morning,08-01-2025
+VH1647,West,North East,2-Wheeler,1160,46,0.41,CNG,0.48,5.64,0.27,Evening,28-10-2025
+VH1648,West,North Delhi,Truck,289,46,0.71,Petrol,0.6,2.97,0.49,Evening,18-07-2025
+VH1649,South,Central Delhi,3-Wheeler,854,17,0.92,Diesel,3.73,4.51,1.85,Evening,10-05-2024
+VH1650,West,New Delhi,Delivery Van,92,33,0.77,CNG,0.92,8.76,0.14,Afternoon,12-02-2025
+VH1651,North,North East,Truck,303,23,0.36,Petrol,1.6,6.09,0.39,Morning,26-04-2024
+VH1652,East,North East,Delivery Van,1040,14,0.29,Electric,0,8.65,0,Night,26-03-2025
+VH1653,Central,North East,3-Wheeler,1668,12,0.58,Diesel,2.88,9.02,1.87,Evening,02-11-2024
+VH1654,North,West Delhi,Car,706,47,0.69,Diesel,3.03,4.15,1.29,Evening,23-01-2025
+VH1655,West,South Delhi,2-Wheeler,522,24,0.27,Diesel,3.2,4.21,1.64,Morning,27-12-2024
+VH1656,South,West Delhi,3-Wheeler,1261,52,0.35,Electric,0,2.75,0,Afternoon,19-08-2025
+VH1657,North,North East,2-Wheeler,997,17,0.63,Electric,0,0.89,0,Evening,27-08-2025
+VH1658,North,West Delhi,Delivery Van,340,27,0.4,Petrol,0.82,3.88,0.33,Evening,26-10-2024
+VH1659,East,West Delhi,Truck,1606,37,0.95,Petrol,1.34,5.14,0.37,Evening,05-09-2025
+VH1660,West,South Delhi,Car,748,39,0.75,Diesel,1.22,9.74,1.67,Evening,17-07-2024
+VH1661,West,West Delhi,3-Wheeler,1325,60,0.75,Electric,0,7.93,0,Night,20-09-2025
+VH1662,Central,New Delhi,Truck,195,28,1,Petrol,1.48,7.37,0.18,Evening,03-01-2024
+VH1663,South,East Delhi,3-Wheeler,850,53,0.34,Diesel,4.46,0.57,0.5,Night,11-02-2024
+VH1664,West,Central Delhi,3-Wheeler,1539,30,0.34,CNG,0.25,6.85,0.1,Evening,17-09-2025
+VH1665,South,West Delhi,2-Wheeler,916,12,0.31,Petrol,1.99,9.23,0.15,Afternoon,18-10-2024
+VH1666,East,West Delhi,Delivery Van,740,28,0.93,Diesel,1.82,2.15,1.67,Night,05-12-2024
+VH1667,West,New Delhi,Delivery Van,100,43,0.52,Diesel,1.45,0.47,1.83,Night,30-01-2025
+VH1668,West,West Delhi,Truck,1190,11,0.47,Petrol,1.1,9.97,0.46,Evening,26-08-2024
+VH1669,East,North East,Delivery Van,1869,55,0.72,Diesel,3.02,1.71,0.6,Evening,25-04-2025
+VH1670,West,South Delhi,Bus,660,15,0.87,CNG,0.28,5.91,0.16,Afternoon,28-04-2025
+VH1671,North,West Delhi,2-Wheeler,1499,31,0.33,CNG,0.97,3.45,0.27,Morning,12-08-2025
+VH1672,Central,West Delhi,3-Wheeler,499,50,0.48,CNG,0.8,0.62,0.24,Night,11-10-2025
+VH1673,Central,South West,2-Wheeler,1457,28,0.47,Diesel,1.5,7.28,0.55,Night,07-07-2024
+VH1674,North,North Delhi,3-Wheeler,285,12,0.56,Electric,0,3.45,0,Night,08-08-2024
+VH1675,East,South Delhi,2-Wheeler,1146,26,0.95,Petrol,0.9,1.37,0.33,Night,09-07-2025
+VH1676,South,North Delhi,Truck,1752,60,0.83,Electric,0,8.41,0,Afternoon,03-06-2025
+VH1677,North,South West,3-Wheeler,189,17,0.94,Petrol,1.29,1.33,0.42,Evening,11-11-2024
+VH1678,North,North Delhi,Truck,1750,52,0.5,Electric,0,7.6,0,Morning,18-05-2024
+VH1679,West,South West,Delivery Van,395,13,0.27,Petrol,1.3,8.63,0.48,Night,03-09-2025
+VH1680,West,North Delhi,3-Wheeler,848,20,0.76,Petrol,1.89,1.17,0.17,Night,21-05-2025
+VH1681,South,New Delhi,3-Wheeler,1823,17,0.42,Petrol,0.73,1.5,0.11,Afternoon,02-02-2024
+VH1682,North,Central Delhi,Car,134,33,0.56,Diesel,3.36,1.01,1.29,Night,15-04-2024
+VH1683,South,West Delhi,Truck,927,42,0.58,Electric,0,4.35,0,Morning,02-06-2025
+VH1684,North,South West,2-Wheeler,1402,24,0.97,Diesel,4.14,6.88,0.56,Night,01-02-2025
+VH1685,Central,East Delhi,Bus,411,55,0.26,Electric,0,0.86,0,Afternoon,10-11-2024
+VH1686,Central,Central Delhi,2-Wheeler,900,16,0.21,Petrol,0.61,1.58,0.28,Morning,15-01-2025
+VH1687,West,West Delhi,3-Wheeler,1424,50,0.49,CNG,0.61,8.85,0.25,Evening,10-12-2024
+VH1688,Central,South Delhi,2-Wheeler,583,16,0.83,Petrol,0.83,7.11,0.12,Morning,18-04-2024
+VH1689,West,New Delhi,Car,1055,29,0.79,Petrol,1.82,1.02,0.4,Afternoon,05-09-2025
+VH1690,North,West Delhi,Truck,1002,10,0.95,Electric,0,3.74,0,Morning,04-05-2025
+VH1691,East,East Delhi,Delivery Van,1572,51,0.96,Electric,0,6.16,0,Afternoon,05-06-2025
+VH1692,East,South Delhi,2-Wheeler,543,11,0.63,Electric,0,0.26,0,Afternoon,02-04-2024
+VH1693,North,South West,Bus,1344,23,0.54,Diesel,4.03,6.84,0.52,Morning,10-07-2024
+VH1694,East,South West,Car,103,47,0.63,Petrol,0.74,4.56,0.25,Afternoon,14-12-2024
+VH1695,Central,South West,Truck,130,50,0.47,Electric,0,8.66,0,Morning,28-06-2025
+VH1696,West,North Delhi,Bus,1381,21,0.39,CNG,0.31,9.76,0.26,Night,24-11-2024
+VH1697,North,South West,3-Wheeler,722,58,0.66,Petrol,0.56,5.99,0.33,Night,03-06-2025
+VH1698,Central,East Delhi,Bus,1913,30,0.56,Electric,0,1.18,0,Morning,16-06-2024
+VH1699,East,North East,Truck,1534,36,0.83,Electric,0,0.65,0,Morning,25-08-2025
+VH1700,South,South Delhi,Car,1671,26,0.56,Diesel,1.43,1.32,1.58,Morning,10-07-2025
+VH1701,West,South Delhi,2-Wheeler,275,42,0.49,Petrol,1.79,6.87,0.47,Night,18-03-2025
+VH1702,North,Central Delhi,Car,1958,34,0.55,Diesel,4.79,8.39,1.59,Evening,05-01-2024
+VH1703,South,West Delhi,Bus,1119,54,0.25,CNG,0.41,1.59,0.07,Morning,27-03-2024
+VH1704,South,North East,Truck,1238,31,0.34,Petrol,1.97,2.71,0.3,Morning,05-02-2024
+VH1705,West,New Delhi,3-Wheeler,771,23,0.36,Diesel,1.96,5.29,1.73,Night,10-01-2025
+VH1706,Central,Central Delhi,Truck,937,35,0.6,Diesel,3.96,9.03,0.98,Morning,28-06-2025
+VH1707,South,South West,2-Wheeler,1317,56,0.92,Diesel,3.29,4.84,1.82,Night,01-11-2025
+VH1708,West,New Delhi,3-Wheeler,177,19,0.6,Electric,0,2.54,0,Night,29-04-2024
+VH1709,Central,Central Delhi,Car,394,35,0.29,Diesel,2.3,6.81,1.7,Afternoon,30-06-2025
+VH1710,West,North East,Car,130,32,0.55,Petrol,0.92,7.22,0.11,Night,25-07-2025
+VH1711,West,North East,2-Wheeler,1811,28,0.25,Electric,0,6.66,0,Night,31-07-2025
+VH1712,North,South Delhi,2-Wheeler,867,34,0.47,Diesel,1.46,6.06,1.99,Evening,09-10-2025
+VH1713,Central,Central Delhi,2-Wheeler,710,27,0.62,CNG,0.57,9.51,0.24,Night,27-04-2024
+VH1714,East,South Delhi,3-Wheeler,1740,49,0.89,Electric,0,9.62,0,Afternoon,20-06-2024
+VH1715,South,North East,3-Wheeler,78,10,0.86,Diesel,1.3,5.09,1.85,Evening,10-06-2024
+VH1716,Central,Central Delhi,2-Wheeler,1151,53,0.28,Diesel,2.7,4.14,1.46,Afternoon,26-01-2025
+VH1717,West,North East,Bus,417,55,0.78,Electric,0,0.64,0,Night,04-02-2025
+VH1718,Central,West Delhi,Car,1194,32,0.92,CNG,0.72,4.41,0.29,Morning,22-11-2024
+VH1719,West,Central Delhi,2-Wheeler,764,40,0.95,Electric,0,6.74,0,Evening,01-02-2025
+VH1720,West,New Delhi,2-Wheeler,111,60,0.43,Diesel,4.2,9.14,1.27,Night,04-08-2024
+VH1721,East,North Delhi,3-Wheeler,1947,28,0.75,Petrol,0.81,4.13,0.13,Night,20-02-2025
+VH1722,West,New Delhi,2-Wheeler,652,42,0.39,CNG,0.47,1.9,0.28,Morning,28-01-2025
+VH1723,North,East Delhi,3-Wheeler,73,29,0.5,CNG,0.85,3.49,0.22,Morning,09-01-2024
+VH1724,West,Central Delhi,Bus,832,39,0.89,Diesel,4.51,6.53,1.66,Evening,01-01-2025
+VH1725,South,New Delhi,Delivery Van,122,14,0.82,Petrol,1.4,3.55,0.48,Afternoon,18-11-2024
+VH1726,Central,West Delhi,3-Wheeler,1376,12,0.61,Petrol,1,6.97,0.36,Morning,02-12-2024
+VH1727,East,South West,Truck,1335,58,0.7,CNG,0.73,0.56,0.29,Afternoon,24-10-2024
+VH1728,South,Central Delhi,3-Wheeler,83,27,0.64,Petrol,0.64,2.95,0.3,Afternoon,13-03-2025
+VH1729,East,New Delhi,Delivery Van,1650,55,0.43,Electric,0,5.36,0,Evening,10-08-2024
+VH1730,East,Central Delhi,Car,952,39,0.39,Diesel,1.85,1.38,0.7,Morning,07-06-2025
+VH1731,Central,East Delhi,2-Wheeler,1304,43,0.86,Petrol,0.64,1.8,0.37,Evening,13-01-2025
+VH1732,Central,West Delhi,3-Wheeler,1721,23,0.74,Diesel,3.18,7.51,1.52,Evening,09-05-2025
+VH1733,North,North East,Bus,1955,38,0.38,Electric,0,8.82,0,Night,15-03-2024
+VH1734,North,South Delhi,2-Wheeler,1220,12,0.81,Electric,0,5.85,0,Night,14-06-2024
+VH1735,Central,Central Delhi,Bus,356,20,0.59,CNG,0.67,2.92,0.15,Evening,22-12-2024
+VH1736,West,West Delhi,Truck,54,38,0.49,Diesel,3.18,4.97,1.39,Evening,13-07-2024
+VH1737,North,Central Delhi,Truck,1235,20,0.23,CNG,0.37,3.81,0.27,Evening,18-10-2025
+VH1738,South,North East,Bus,1136,25,0.87,Electric,0,3.3,0,Afternoon,05-11-2024
+VH1739,North,North East,Car,705,15,0.78,Diesel,3.98,9.74,0.83,Evening,14-12-2024
+VH1740,South,West Delhi,Bus,764,18,0.47,CNG,0.91,6.9,0.16,Night,30-04-2025
+VH1741,West,North Delhi,3-Wheeler,1523,16,0.86,Petrol,0.83,3.19,0.13,Evening,02-10-2025
+VH1742,North,South Delhi,Bus,1736,28,0.8,CNG,0.45,2.44,0.1,Night,04-06-2025
+VH1743,East,South Delhi,Truck,934,23,0.51,CNG,0.81,6.35,0.2,Morning,12-01-2025
+VH1744,East,Central Delhi,Delivery Van,162,41,0.78,Diesel,2.46,9.66,1.16,Evening,02-08-2024
+VH1745,North,East Delhi,3-Wheeler,263,18,0.79,Diesel,2.83,9.48,0.57,Morning,28-08-2025
+VH1746,South,South West,Car,824,37,0.86,Petrol,1.64,2.01,0.59,Morning,28-12-2024
+VH1747,East,East Delhi,2-Wheeler,992,28,0.76,Electric,0,2.95,0,Evening,29-06-2024
+VH1748,Central,South Delhi,Truck,918,36,0.82,CNG,0.88,0.81,0.07,Morning,18-09-2024
+VH1749,South,New Delhi,3-Wheeler,286,18,0.93,Diesel,2.43,3.07,0.75,Night,02-03-2024
+VH1750,West,South Delhi,3-Wheeler,1572,48,0.53,Petrol,0.77,8.85,0.25,Night,20-02-2025
+VH1751,West,New Delhi,Truck,694,51,0.91,CNG,0.54,4.45,0.16,Evening,23-06-2025
+VH1752,East,North Delhi,3-Wheeler,942,17,0.44,Electric,0,6.69,0,Night,28-08-2025
+VH1753,East,South Delhi,Delivery Van,308,54,0.28,CNG,0.53,1.8,0.11,Afternoon,04-04-2024
+VH1754,South,North East,Delivery Van,1131,10,0.6,Electric,0,3.94,0,Night,02-09-2025
+VH1755,East,North East,Car,94,13,0.96,Diesel,2.09,6.18,0.65,Morning,13-04-2025
+VH1756,West,North East,Car,684,28,0.68,Diesel,1.29,6.8,1.66,Morning,22-08-2024
+VH1757,North,East Delhi,3-Wheeler,1245,16,0.66,Electric,0,3.95,0,Night,28-01-2025
+VH1758,North,West Delhi,Bus,1253,28,0.57,CNG,0.81,2.91,0.28,Afternoon,11-04-2025
+VH1759,South,New Delhi,Delivery Van,221,32,0.81,Diesel,4.61,1.42,1.45,Night,01-07-2025
+VH1760,South,East Delhi,Truck,559,34,0.23,Petrol,1.44,2.05,0.44,Afternoon,19-11-2024
+VH1761,West,West Delhi,Car,1260,53,0.36,CNG,0.8,0.31,0.06,Afternoon,21-05-2025
+VH1762,North,Central Delhi,Car,383,40,0.63,Petrol,0.51,4.07,0.32,Afternoon,05-01-2025
+VH1763,North,New Delhi,2-Wheeler,601,52,0.65,Petrol,1.96,0.37,0.49,Night,15-02-2025
+VH1764,West,South West,Truck,229,49,0.86,Electric,0,1.3,0,Night,23-10-2024
+VH1765,North,Central Delhi,2-Wheeler,1549,49,0.92,Electric,0,2.18,0,Evening,21-03-2024
+VH1766,North,South West,Delivery Van,1798,60,0.58,Diesel,4.76,3.75,1.49,Night,26-11-2024
+VH1767,Central,North East,Delivery Van,1286,46,0.45,Petrol,0.56,1.68,0.12,Morning,26-06-2025
+VH1768,North,South Delhi,Delivery Van,1952,19,0.71,Diesel,1.1,9.14,1.39,Morning,25-09-2024
+VH1769,East,Central Delhi,Truck,514,52,0.21,Diesel,2.39,9.82,1.45,Evening,15-12-2024
+VH1770,North,South Delhi,Truck,1101,59,0.43,Petrol,0.97,2.86,0.45,Night,18-08-2025
+VH1771,Central,North Delhi,Car,1193,55,0.34,Diesel,4.49,4.44,1.44,Night,28-04-2025
+VH1772,East,East Delhi,Truck,569,59,0.72,Electric,0,0.71,0,Evening,27-10-2024
+VH1773,Central,South West,3-Wheeler,1895,13,0.6,Petrol,1.92,6.02,0.23,Morning,08-03-2024
+VH1774,South,North East,Truck,1223,15,0.45,CNG,0.99,6.51,0.06,Night,29-07-2024
+VH1775,South,South Delhi,3-Wheeler,1435,54,0.83,Electric,0,9.49,0,Afternoon,29-09-2025
+VH1776,West,North East,Truck,66,33,0.74,Petrol,1.72,5.12,0.51,Night,05-11-2025
+VH1777,North,East Delhi,Car,1884,52,0.53,Petrol,1.07,0.87,0.45,Night,09-02-2025
+VH1778,South,New Delhi,Car,149,57,0.33,Petrol,0.73,6.51,0.15,Afternoon,15-04-2025
+VH1779,West,New Delhi,Delivery Van,263,15,0.91,Diesel,2.09,2.57,1.39,Evening,28-09-2025
+VH1780,North,North Delhi,Truck,581,56,0.34,CNG,0.97,3.66,0.27,Morning,26-10-2024
+VH1781,North,New Delhi,Car,927,58,0.89,Electric,0,0.26,0,Afternoon,24-10-2024
+VH1782,North,North East,3-Wheeler,220,54,0.66,Petrol,1.7,9.26,0.2,Evening,05-11-2024
+VH1783,Central,South West,Car,1622,19,0.77,Petrol,1.82,8.93,0.56,Morning,15-10-2025
+VH1784,East,North Delhi,Truck,617,44,0.83,Electric,0,4.46,0,Evening,21-08-2025
+VH1785,Central,North Delhi,Bus,614,19,0.29,Electric,0,0.23,0,Afternoon,14-10-2025
+VH1786,Central,South West,2-Wheeler,1145,39,0.6,Electric,0,4.36,0,Night,09-04-2025
+VH1787,Central,New Delhi,Delivery Van,89,30,0.22,Petrol,1.33,2.68,0.23,Evening,27-07-2025
+VH1788,South,North East,Truck,1143,23,0.21,Diesel,2.74,2.1,0.79,Afternoon,02-06-2025
+VH1789,West,Central Delhi,Bus,1578,17,0.6,Diesel,3.26,9.84,1.26,Afternoon,01-11-2025
+VH1790,North,North East,2-Wheeler,903,33,0.41,CNG,0.66,9.21,0.09,Evening,16-10-2025
+VH1791,West,Central Delhi,Car,1974,39,0.61,CNG,0.38,2.22,0.15,Morning,09-07-2025
+VH1792,South,New Delhi,Delivery Van,319,45,0.44,Petrol,1.72,0.97,0.28,Morning,26-06-2024
+VH1793,East,East Delhi,3-Wheeler,1033,40,0.24,Diesel,2.45,4.19,0.51,Afternoon,13-10-2025
+VH1794,South,South Delhi,Truck,461,28,0.85,CNG,0.87,8.28,0.06,Evening,14-07-2025
+VH1795,East,East Delhi,Bus,1865,19,0.9,CNG,0.78,4.53,0.24,Afternoon,03-02-2024
+VH1796,South,New Delhi,2-Wheeler,1379,23,0.93,CNG,0.96,6.72,0.14,Afternoon,24-05-2025
+VH1797,South,North Delhi,Bus,1640,37,0.73,Petrol,1.28,8.65,0.51,Afternoon,07-07-2024
+VH1798,South,North Delhi,3-Wheeler,679,12,0.41,CNG,0.7,6.62,0.11,Morning,01-10-2025
+VH1799,Central,North East,Car,915,36,0.44,Diesel,2.26,8.72,1.02,Morning,26-10-2024
+VH1800,North,North Delhi,Truck,627,57,0.46,CNG,0.43,3.58,0.26,Night,16-11-2024
+VH1801,East,Central Delhi,3-Wheeler,734,13,0.86,CNG,0.63,9.17,0.18,Night,06-08-2024
+VH1802,South,North East,Delivery Van,103,42,0.78,Diesel,4.88,7.35,1.31,Afternoon,17-01-2024
+VH1803,East,North East,Delivery Van,269,39,0.98,Electric,0,7.58,0,Evening,26-08-2024
+VH1804,South,New Delhi,Bus,1036,15,0.56,Petrol,1.19,4.93,0.39,Night,29-03-2025
+VH1805,East,West Delhi,Car,1067,32,0.63,CNG,0.57,0.8,0.18,Morning,17-01-2024
+VH1806,Central,North Delhi,Bus,513,46,0.22,Petrol,1.65,2.19,0.44,Morning,30-05-2024
+VH1807,South,Central Delhi,Car,53,22,0.45,Petrol,0.96,7.5,0.33,Morning,01-05-2025
+VH1808,Central,East Delhi,3-Wheeler,989,29,0.23,Diesel,4.83,4.83,1.09,Evening,30-11-2024
+VH1809,Central,Central Delhi,3-Wheeler,1575,59,0.24,Petrol,1.77,2.53,0.12,Afternoon,23-01-2025
+VH1810,Central,Central Delhi,Bus,1610,42,0.88,Electric,0,8.31,0,Night,19-12-2024
+VH1811,East,North East,Truck,898,10,0.9,CNG,0.49,5.02,0.09,Night,18-02-2024
+VH1812,Central,Central Delhi,Delivery Van,345,50,0.29,Petrol,1.35,8.1,0.33,Afternoon,18-09-2024
+VH1813,North,Central Delhi,Delivery Van,209,43,0.41,Diesel,2.62,3.03,1.18,Night,30-08-2024
+VH1814,East,New Delhi,Delivery Van,847,57,0.9,Petrol,1.59,6.25,0.24,Afternoon,29-08-2025
+VH1815,South,West Delhi,Truck,1579,39,0.75,CNG,0.64,0.23,0.15,Night,16-07-2024
+VH1816,Central,North Delhi,3-Wheeler,794,18,1,Petrol,0.85,7.84,0.24,Evening,29-01-2024
+VH1817,South,South West,Truck,1552,44,0.46,Diesel,2.92,4.25,1.12,Night,02-04-2024
+VH1818,East,South West,Truck,1210,19,0.94,Electric,0,6.68,0,Afternoon,07-04-2024
+VH1819,West,North Delhi,Delivery Van,823,48,0.36,CNG,0.61,7.83,0.22,Afternoon,12-01-2025
+VH1820,North,North Delhi,Delivery Van,1856,31,0.21,Electric,0,3.8,0,Night,25-11-2024
+VH1821,Central,South West,Car,521,50,0.23,Diesel,4.28,0.76,1.79,Afternoon,17-10-2024
+VH1822,West,East Delhi,Delivery Van,884,21,0.79,Petrol,1.98,2.25,0.5,Afternoon,27-05-2024
+VH1823,North,Central Delhi,Car,1452,23,0.35,CNG,0.72,6.03,0.27,Night,24-09-2024
+VH1824,South,New Delhi,2-Wheeler,438,24,0.77,Electric,0,3.55,0,Morning,26-06-2025
+VH1825,South,East Delhi,Delivery Van,1232,53,0.26,CNG,0.77,4.4,0.13,Evening,04-09-2025
+VH1826,East,North Delhi,Delivery Van,1790,34,0.82,Electric,0,6.76,0,Evening,13-10-2025
+VH1827,East,Central Delhi,2-Wheeler,350,18,0.5,Petrol,1.68,3.45,0.39,Evening,11-05-2024
+VH1828,East,New Delhi,2-Wheeler,660,54,0.52,Petrol,0.52,6.65,0.43,Evening,26-04-2025
+VH1829,Central,Central Delhi,Bus,1795,37,0.63,Electric,0,3.46,0,Evening,20-08-2025
+VH1830,Central,New Delhi,Bus,70,21,0.45,Electric,0,1.23,0,Morning,27-08-2025
+VH1831,South,West Delhi,Delivery Van,1823,49,0.55,Diesel,3.23,3.02,0.92,Afternoon,16-04-2024
+VH1832,North,East Delhi,3-Wheeler,640,40,0.85,Diesel,1.88,3.03,0.64,Night,18-04-2024
+VH1833,West,South Delhi,Delivery Van,864,21,0.36,Diesel,1.36,8.94,1.44,Evening,26-04-2025
+VH1834,West,West Delhi,Delivery Van,887,31,0.96,Petrol,1.46,6.66,0.57,Morning,10-12-2024
+VH1835,East,South West,Bus,1450,23,0.48,Petrol,1.64,1.68,0.58,Night,22-09-2024
+VH1836,Central,East Delhi,3-Wheeler,906,59,0.61,CNG,0.99,5.24,0.19,Night,21-04-2025
+VH1837,North,West Delhi,Car,1006,51,0.41,Electric,0,1.23,0,Evening,07-11-2025
+VH1838,South,Central Delhi,3-Wheeler,887,46,0.43,CNG,0.56,1.12,0.3,Afternoon,04-05-2025
+VH1839,South,North Delhi,Bus,522,50,0.37,Petrol,1.13,6.02,0.26,Night,24-01-2025
+VH1840,North,New Delhi,2-Wheeler,169,23,0.77,CNG,0.78,3.09,0.09,Afternoon,27-12-2024
+VH1841,West,South Delhi,Bus,1621,50,0.7,Electric,0,1.05,0,Afternoon,15-01-2024
+VH1842,East,North Delhi,Bus,1430,32,0.82,Electric,0,3.89,0,Evening,06-05-2024
+VH1843,South,South Delhi,Car,446,49,0.29,Electric,0,8.88,0,Evening,26-02-2024
+VH1844,South,South Delhi,Truck,1023,50,0.98,CNG,0.61,6.4,0.13,Morning,27-02-2024
+VH1845,North,East Delhi,Truck,873,60,1,Petrol,1.95,4.74,0.4,Morning,25-04-2025
+VH1846,East,West Delhi,Bus,1392,11,0.76,Diesel,1.66,5.41,0.57,Afternoon,05-03-2024
+VH1847,East,East Delhi,Bus,1355,48,0.34,Diesel,2.16,1.04,1.28,Afternoon,06-08-2025
+VH1848,Central,West Delhi,Bus,932,16,0.96,Diesel,2.75,3.26,0.73,Morning,01-06-2024
+VH1849,North,South Delhi,2-Wheeler,762,15,0.22,Electric,0,4.62,0,Afternoon,24-08-2025
+VH1850,Central,East Delhi,3-Wheeler,617,59,0.4,Diesel,3.6,0.53,1.91,Night,08-04-2024
+VH1851,West,Central Delhi,Delivery Van,289,15,0.88,Electric,0,5.71,0,Afternoon,09-06-2024
+VH1852,East,North Delhi,3-Wheeler,524,19,0.63,Electric,0,7.36,0,Evening,19-03-2024
+VH1853,North,South West,Delivery Van,1254,58,0.77,Petrol,0.68,6.78,0.56,Night,28-04-2024
+VH1854,North,North East,Bus,779,40,0.57,Electric,0,6.75,0,Night,13-04-2024
+VH1855,West,East Delhi,Truck,167,54,0.9,Diesel,3.08,4.8,1.56,Morning,10-09-2024
+VH1856,Central,South West,Car,664,43,0.34,Diesel,2.56,3.57,1.62,Evening,25-07-2024
+VH1857,Central,North East,Truck,1079,18,0.25,Petrol,0.54,1.42,0.54,Morning,30-07-2025
+VH1858,North,New Delhi,Bus,251,42,0.81,CNG,0.56,7.96,0.07,Night,17-03-2025
+VH1859,West,West Delhi,Delivery Van,697,15,0.38,Diesel,2.04,6.86,0.82,Afternoon,26-09-2025
+VH1860,West,Central Delhi,Car,576,36,0.76,Petrol,0.59,7.89,0.34,Night,02-01-2025
+VH1861,East,South Delhi,3-Wheeler,1471,58,0.38,Diesel,2.01,10,1.51,Night,20-09-2024
+VH1862,Central,East Delhi,Car,842,23,0.46,Petrol,0.57,6.69,0.27,Evening,07-10-2024
+VH1863,North,North Delhi,Delivery Van,362,20,0.42,Petrol,1.84,4.51,0.34,Evening,22-07-2024
+VH1864,North,Central Delhi,Delivery Van,552,39,0.92,Diesel,2.12,1.06,1.89,Evening,27-09-2025
+VH1865,South,East Delhi,Delivery Van,1407,29,0.32,Diesel,4.39,7.37,0.62,Evening,08-12-2024
+VH1866,East,South Delhi,Bus,272,55,0.29,Electric,0,1.11,0,Evening,23-05-2025
+VH1867,Central,East Delhi,Truck,1019,28,0.34,CNG,0.74,5.41,0.16,Night,22-08-2025
+VH1868,South,West Delhi,3-Wheeler,192,32,0.56,Electric,0,6.9,0,Night,13-05-2024
+VH1869,West,New Delhi,Delivery Van,281,28,0.95,Petrol,1.94,9.13,0.12,Evening,18-11-2024
+VH1870,South,New Delhi,Car,1374,48,0.68,Petrol,1.99,9.24,0.49,Morning,10-03-2024
+VH1871,North,New Delhi,Truck,1242,12,0.23,Petrol,1.54,8.4,0.39,Afternoon,16-11-2024
+VH1872,Central,East Delhi,Bus,1178,10,0.27,CNG,0.54,9.9,0.17,Night,06-01-2025
+VH1873,East,North East,Truck,1257,17,0.96,Diesel,3.88,3.07,1.35,Afternoon,22-01-2025
+VH1874,Central,Central Delhi,3-Wheeler,1558,16,0.52,Electric,0,4.01,0,Evening,08-03-2024
+VH1875,Central,West Delhi,Car,388,48,0.57,Diesel,2.63,7.22,1.67,Evening,10-04-2025
+VH1876,East,South Delhi,Truck,882,18,0.87,CNG,0.62,9.32,0.19,Morning,05-06-2024
+VH1877,North,North Delhi,3-Wheeler,1706,60,0.57,Diesel,2.42,5.11,0.55,Night,20-08-2025
+VH1878,East,North East,Car,1715,37,0.4,Petrol,1.3,6.27,0.19,Afternoon,14-08-2024
+VH1879,West,New Delhi,Delivery Van,1946,36,0.62,Diesel,2.28,8.12,0.9,Night,20-12-2024
+VH1880,South,North Delhi,Delivery Van,792,54,0.76,Electric,0,5.16,0,Night,21-10-2024
+VH1881,East,New Delhi,Car,1433,20,0.34,CNG,0.23,5.24,0.3,Afternoon,19-01-2024
+VH1882,East,South Delhi,Car,865,20,0.61,Electric,0,5.92,0,Evening,04-10-2024
+VH1883,North,West Delhi,Delivery Van,1837,40,0.35,Electric,0,2.28,0,Night,12-12-2024
+VH1884,Central,South Delhi,3-Wheeler,1760,37,0.3,Electric,0,0.63,0,Evening,09-01-2025
+VH1885,West,West Delhi,3-Wheeler,694,37,0.82,Electric,0,3.19,0,Morning,20-11-2024
+VH1886,West,South West,3-Wheeler,542,45,0.57,CNG,0.3,4.55,0.18,Evening,15-01-2024
+VH1887,West,South West,Car,747,13,0.96,Petrol,1.91,6.11,0.34,Night,05-02-2025
+VH1888,North,Central Delhi,3-Wheeler,435,10,0.71,Petrol,1.57,5.87,0.32,Morning,12-02-2024
+VH1889,East,South West,Delivery Van,1627,16,0.42,CNG,0.2,9.99,0.06,Night,06-01-2024
+VH1890,Central,North East,Truck,1245,44,0.48,Petrol,1.83,6.76,0.57,Night,01-08-2024
+VH1891,North,South West,Truck,1374,23,0.77,Petrol,1.82,3.41,0.17,Evening,21-04-2025
+VH1892,East,North Delhi,Car,816,23,0.5,CNG,0.73,4.68,0.18,Morning,10-11-2025
+VH1893,North,New Delhi,Truck,368,18,0.92,CNG,0.59,0.5,0.11,Evening,08-01-2025
+VH1894,South,New Delhi,2-Wheeler,1335,42,0.34,Diesel,1.17,9.35,1.65,Evening,31-10-2024
+VH1895,East,New Delhi,Delivery Van,987,34,0.67,Petrol,0.82,4.77,0.37,Night,24-01-2025
+VH1896,North,West Delhi,Truck,839,43,0.66,Electric,0,4.33,0,Evening,19-09-2024
+VH1897,West,South Delhi,3-Wheeler,200,55,0.25,Electric,0,4.48,0,Evening,12-03-2025
+VH1898,North,South West,Delivery Van,1015,25,0.45,Electric,0,2.83,0,Evening,26-03-2024
+VH1899,Central,Central Delhi,Delivery Van,1275,42,0.57,CNG,0.49,7.65,0.06,Evening,24-07-2025
+VH1900,West,Central Delhi,3-Wheeler,1471,14,0.77,Electric,0,3.88,0,Morning,24-02-2025
+VH1901,North,West Delhi,Truck,1032,60,0.95,CNG,0.42,1.64,0.13,Afternoon,29-02-2024
+VH1902,Central,New Delhi,Bus,962,37,0.93,Petrol,1.44,1.82,0.28,Night,21-06-2025
+VH1903,North,North Delhi,3-Wheeler,524,33,0.87,CNG,0.23,5.12,0.13,Morning,13-11-2024
+VH1904,North,South Delhi,Delivery Van,292,18,0.21,Petrol,0.97,8.45,0.48,Afternoon,07-02-2025
+VH1905,West,South Delhi,Bus,1838,21,0.35,Petrol,0.77,2.46,0.37,Afternoon,25-01-2025
+VH1906,North,West Delhi,Bus,651,59,0.37,CNG,0.69,2.94,0.06,Night,16-03-2024
+VH1907,East,New Delhi,2-Wheeler,1060,34,0.76,Petrol,1.96,5.46,0.16,Morning,07-01-2024
+VH1908,West,North Delhi,Car,337,34,0.79,Petrol,1.67,9.36,0.42,Evening,28-04-2025
+VH1909,West,East Delhi,Car,1227,23,0.6,Electric,0,2.79,0,Evening,06-01-2024
+VH1910,Central,Central Delhi,Bus,636,40,0.75,Diesel,4.91,0.23,1.54,Evening,25-09-2024
+VH1911,South,North East,Bus,1973,38,0.98,Petrol,1.88,6.09,0.34,Morning,17-11-2024
+VH1912,South,South West,Bus,1733,45,0.7,Diesel,3.29,0.25,0.77,Morning,21-11-2024
+VH1913,South,Central Delhi,Truck,519,28,0.77,Petrol,0.93,2.51,0.29,Evening,01-04-2024
+VH1914,North,South Delhi,2-Wheeler,63,26,0.77,Electric,0,7.78,0,Evening,17-04-2025
+VH1915,North,North East,2-Wheeler,1124,60,0.55,Petrol,0.83,5.82,0.48,Night,09-01-2025
+VH1916,Central,West Delhi,Delivery Van,1899,34,0.22,Electric,0,3.41,0,Night,28-07-2025
+VH1917,West,New Delhi,Truck,1207,33,0.41,CNG,0.58,8.04,0.24,Morning,03-04-2025
+VH1918,East,New Delhi,3-Wheeler,1540,60,0.5,Diesel,1.29,8.61,1.67,Afternoon,10-10-2024
+VH1919,North,North Delhi,Delivery Van,1577,19,0.67,Electric,0,3.09,0,Morning,16-09-2024
+VH1920,South,North Delhi,Car,979,35,0.26,CNG,0.91,8.82,0.21,Evening,18-06-2025
+VH1921,South,New Delhi,Truck,1366,11,0.53,CNG,0.77,5.79,0.13,Evening,14-03-2025
+VH1922,South,Central Delhi,3-Wheeler,143,28,0.25,Diesel,1.05,4.31,1.33,Afternoon,08-08-2024
+VH1923,West,West Delhi,3-Wheeler,709,46,0.5,Diesel,3.42,9.05,1.04,Evening,13-02-2025
+VH1924,North,East Delhi,Delivery Van,1633,16,0.84,CNG,0.91,0.66,0.15,Morning,30-08-2024
+VH1925,South,Central Delhi,3-Wheeler,1895,33,0.63,Diesel,1.61,6.11,1.12,Afternoon,16-06-2025
+VH1926,South,South West,Delivery Van,1544,16,0.65,Petrol,1.97,4.95,0.1,Afternoon,14-05-2024
+VH1927,North,West Delhi,Bus,1305,58,0.38,Diesel,2.64,3.06,0.58,Evening,13-04-2025
+VH1928,South,Central Delhi,3-Wheeler,1008,30,0.52,Diesel,2.84,5.48,0.66,Night,20-02-2024
+VH1929,West,New Delhi,Bus,549,45,0.54,Petrol,1.68,7.87,0.13,Afternoon,13-08-2024
+VH1930,South,South West,Car,248,11,0.44,CNG,0.39,1.05,0.2,Afternoon,03-02-2025
+VH1931,East,New Delhi,2-Wheeler,1447,19,0.3,Petrol,0.91,0.73,0.12,Night,26-03-2025
+VH1932,East,North Delhi,Car,1103,36,0.62,CNG,0.56,3.17,0.14,Evening,17-10-2024
+VH1933,North,Central Delhi,Truck,1814,37,0.61,Petrol,1.91,2.84,0.13,Afternoon,26-12-2024
+VH1934,West,South West,Delivery Van,726,16,0.48,Electric,0,7.56,0,Evening,26-09-2024
+VH1935,East,South Delhi,2-Wheeler,1448,58,0.22,Electric,0,9.59,0,Evening,21-01-2025
+VH1936,West,North Delhi,Truck,458,52,0.59,CNG,0.97,4.09,0.1,Morning,07-06-2025
+VH1937,North,North East,Delivery Van,1272,43,0.74,CNG,0.76,2.94,0.12,Morning,23-03-2025
+VH1938,East,North East,Bus,114,20,0.29,Diesel,4.41,2.23,0.87,Night,23-05-2025
+VH1939,Central,North Delhi,3-Wheeler,1630,15,0.6,Diesel,1.39,1.99,1.27,Afternoon,21-11-2024
+VH1940,Central,New Delhi,Delivery Van,798,55,0.92,Electric,0,5.67,0,Night,23-06-2025
+VH1941,West,New Delhi,Truck,1819,21,0.97,Electric,0,5.61,0,Morning,01-02-2025
+VH1942,South,South Delhi,Truck,1486,44,0.24,Electric,0,8.83,0,Night,10-03-2024
+VH1943,South,East Delhi,Delivery Van,91,41,0.72,Petrol,1.05,8.44,0.28,Morning,02-05-2025
+VH1944,East,South Delhi,Car,256,42,0.41,Diesel,4.5,1.3,1.02,Night,08-03-2024
+VH1945,West,North East,2-Wheeler,756,37,0.9,Electric,0,9.45,0,Evening,20-03-2024
+VH1946,North,Central Delhi,Truck,1891,15,0.85,Petrol,1.34,1.33,0.53,Night,03-01-2025
+VH1947,Central,South Delhi,2-Wheeler,883,15,0.49,Electric,0,9.61,0,Night,14-01-2025
+VH1948,East,South West,Car,720,11,0.24,CNG,0.48,6.6,0.11,Afternoon,14-05-2025
+VH1949,South,East Delhi,Truck,458,40,0.53,Electric,0,0.34,0,Morning,14-09-2024
+VH1950,East,North East,Bus,996,26,0.92,Diesel,2.65,5.34,1.02,Evening,11-11-2024
+VH1951,East,North East,Truck,279,43,0.63,Electric,0,2.01,0,Night,01-08-2025
+VH1952,South,East Delhi,3-Wheeler,549,33,0.83,Diesel,3.75,3.47,0.73,Evening,18-01-2024
+VH1953,Central,North East,3-Wheeler,908,51,0.84,CNG,0.24,8.69,0.27,Evening,06-06-2024
+VH1954,North,South West,2-Wheeler,336,13,0.88,Petrol,1.41,6.48,0.48,Morning,23-07-2025
+VH1955,East,North Delhi,Bus,672,40,0.31,Diesel,1.52,3,1.76,Morning,06-03-2024
+VH1956,North,South Delhi,2-Wheeler,868,48,0.55,Electric,0,5.63,0,Night,27-04-2024
+VH1957,Central,South West,Truck,1291,31,0.77,CNG,0.63,4.44,0.28,Afternoon,15-03-2025
+VH1958,East,East Delhi,Truck,1444,24,0.21,Petrol,0.62,6.08,0.42,Night,08-06-2025
+VH1959,Central,North Delhi,2-Wheeler,892,25,0.23,Electric,0,5.48,0,Evening,12-11-2024
+VH1960,South,South West,Car,573,41,0.26,Diesel,3.91,7.55,0.52,Morning,26-01-2025
+VH1961,West,South West,Truck,1147,57,0.8,Petrol,1.85,6.29,0.13,Night,06-07-2025
+VH1962,South,South Delhi,Bus,1630,37,0.42,Diesel,1.07,9.99,0.57,Night,01-05-2025
+VH1963,Central,West Delhi,Truck,261,41,0.83,Diesel,1.06,9.89,1.12,Evening,27-10-2024
+VH1964,Central,South West,3-Wheeler,1933,15,0.74,Diesel,2.33,2.72,1.54,Evening,24-05-2025
+VH1965,South,South Delhi,3-Wheeler,1757,26,0.81,CNG,0.76,7.6,0.09,Evening,27-10-2024
+VH1966,South,North Delhi,3-Wheeler,717,37,0.84,Electric,0,3.67,0,Afternoon,10-06-2024
+VH1967,North,New Delhi,2-Wheeler,193,22,0.38,Petrol,1.21,3.86,0.55,Morning,15-05-2025
+VH1968,North,South Delhi,2-Wheeler,155,27,0.39,CNG,0.9,7.94,0.06,Evening,19-05-2025
+VH1969,South,West Delhi,Car,946,38,0.41,Diesel,3.62,1.49,1.01,Morning,14-07-2024
+VH1970,West,South Delhi,Car,1635,40,0.63,Electric,0,3.61,0,Night,25-07-2025
+VH1971,West,North Delhi,2-Wheeler,66,24,0.44,Diesel,3.89,6.95,1.96,Evening,26-06-2025
+VH1972,East,North Delhi,2-Wheeler,169,20,0.66,CNG,0.78,5.69,0.29,Night,06-08-2025
+VH1973,North,South Delhi,Truck,685,10,0.51,Petrol,0.55,6.81,0.47,Night,02-10-2025
+VH1974,East,North East,2-Wheeler,329,32,0.87,Diesel,2.75,2.37,0.64,Night,03-02-2025
+VH1975,Central,North Delhi,Delivery Van,679,39,0.43,Diesel,1.58,5.5,1.43,Night,16-05-2024
+VH1976,East,South Delhi,3-Wheeler,74,21,0.7,Petrol,0.56,1.04,0.27,Night,14-06-2024
+VH1977,East,South Delhi,Truck,1414,28,0.23,Diesel,2.75,6.69,1.99,Morning,02-01-2025
+VH1978,Central,South West,Delivery Van,693,55,0.72,CNG,0.62,7.1,0.16,Evening,20-06-2025
+VH1979,West,New Delhi,3-Wheeler,1183,34,0.84,Petrol,1.62,8.08,0.25,Afternoon,04-09-2024
+VH1980,Central,East Delhi,Bus,1543,16,0.49,Petrol,0.76,4.15,0.44,Night,11-11-2024
+VH1981,North,North East,Car,1807,11,0.4,CNG,0.7,5.88,0.15,Night,02-07-2024
+VH1982,South,North East,Delivery Van,1422,13,0.25,CNG,0.89,2.65,0.18,Evening,16-03-2025
+VH1983,Central,South West,Truck,1217,16,0.47,CNG,0.76,7.08,0.2,Evening,11-06-2024
+VH1984,West,Central Delhi,Delivery Van,626,20,0.77,Electric,0,9.72,0,Night,09-11-2024
+VH1985,North,North East,Car,288,54,0.69,CNG,0.8,7.96,0.09,Afternoon,31-08-2024
+VH1986,West,East Delhi,Delivery Van,127,57,0.82,Petrol,0.77,9.84,0.33,Morning,23-10-2025
+VH1987,Central,South Delhi,Truck,315,27,0.35,Petrol,1.19,7.21,0.33,Afternoon,22-05-2025
+VH1988,South,North East,Bus,713,27,0.33,CNG,0.27,7.32,0.13,Afternoon,24-07-2025
+VH1989,East,North Delhi,2-Wheeler,764,57,0.68,Electric,0,8.87,0,Evening,08-01-2025
+VH1990,West,North Delhi,Truck,125,24,0.32,Diesel,3.61,0.92,1.7,Afternoon,10-11-2024
+VH1991,West,New Delhi,Truck,180,21,0.56,Diesel,3.53,6.63,1.35,Night,12-09-2025
+VH1992,Central,North Delhi,2-Wheeler,1354,29,0.85,CNG,0.69,5.37,0.1,Evening,24-10-2025
+VH1993,East,East Delhi,Car,1038,47,0.5,Diesel,2.61,2.31,0.6,Afternoon,08-10-2025
+VH1994,West,New Delhi,Delivery Van,1443,57,0.87,Electric,0,4.55,0,Afternoon,19-12-2024
+VH1995,West,South West,Car,542,24,0.8,Petrol,0.71,2.73,0.2,Afternoon,23-03-2025
+VH1996,East,West Delhi,Car,1479,41,0.73,Petrol,1.92,1.36,0.52,Evening,29-03-2025
+VH1997,East,East Delhi,Delivery Van,1928,54,0.4,CNG,0.43,1.47,0.3,Afternoon,25-07-2025
+VH1998,South,South West,2-Wheeler,455,36,0.92,CNG,0.35,8.27,0.15,Evening,07-04-2025
+VH1999,Central,New Delhi,Car,1042,48,0.84,Diesel,1.48,8.6,1.55,Night,10-12-2024
+VH2000,West,West Delhi,Truck,949,30,0.61,CNG,0.53,8.2,0.1,Night,30-06-2025

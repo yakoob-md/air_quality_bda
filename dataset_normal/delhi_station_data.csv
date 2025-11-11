@@ -1,0 +1,184 @@
+country,state,city,region,station,last_update,latitude,longitude,pollutant_id,pollutant_min,pollutant_max,pollutant_avg
+India,Delhi,Delhi,North Delhi,"Ashok Vihar, Delhi - DPCC",10-11-2025 14:00,28.695381,77.181665,SO2,12,26,18
+India,Delhi,Delhi,North West Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,NH3,5,7,6
+India,Delhi,Delhi,North West Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,CO,42,90,64
+India,Delhi,Delhi,North Delhi,"Burari Crossing, Delhi - IMD",10-11-2025 14:00,28.7256504,77.2011573,CO,30,104,77
+India,Delhi,Delhi,South East Delhi,"CRRI Mathura Road, Delhi - IMD",10-11-2025 14:00,28.5512005,77.2735737,PM10,187,426,288
+India,Delhi,Delhi,South East Delhi,"CRRI Mathura Road, Delhi - IMD",10-11-2025 14:00,28.5512005,77.2735737,OZONE,12,45,19
+India,Delhi,Delhi,Central Delhi,"Chandni Chowk, Delhi - IITM",10-11-2025 14:00,28.656756,77.227234,PM2.5,168,448,345
+India,Delhi,Delhi,North Delhi,"Alipur, Delhi - DPCC",10-11-2025 14:00,28.815329,77.15301,PM2.5,150,500,364
+India,Delhi,Delhi,East Delhi,"Anand Vihar, Delhi - DPCC",10-11-2025 14:00,28.647622,77.315809,PM10,157,463,352
+India,Delhi,Delhi,North Delhi,"Ashok Vihar, Delhi - DPCC",10-11-2025 14:00,28.695381,77.181665,PM10,157,455,295
+India,Delhi,Delhi,North West Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,SO2,29,32,30
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,PM2.5,213,473,365
+India,Delhi,Delhi,South West Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,NH3,11,15,13
+India,Delhi,Delhi,East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,NO2,52,56,54
+India,Delhi,Delhi,West Delhi,"Shadipur, Delhi - CPCB",10-11-2025 14:00,28.6514781,77.1473105,PM10,200,450,324
+India,Delhi,Delhi,South Delhi,"Sirifort, Delhi - CPCB",10-11-2025 14:00,28.5504249,77.2159377,NO2,35,51,43
+India,Delhi,Delhi,East Delhi,"Sonia Vihar, Delhi - DPCC",10-11-2025 14:00,28.710508,77.249485,PM2.5,143,500,373
+India,Delhi,Delhi,East Delhi,"Sonia Vihar, Delhi - DPCC",10-11-2025 14:00,28.710508,77.249485,SO2,9,44,20
+India,Delhi,Delhi,South Delhi,"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,PM2.5,170,426,314
+India,Delhi,Delhi,South Delhi,"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,NO2,36,69,43
+India,Delhi,Delhi,South Delhi,"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,SO2,1,8,5
+India,Delhi,Delhi,South Delhi,"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,OZONE,1,75,14
+India,Delhi,Delhi,East Delhi,"Vivek Vihar, Delhi - DPCC",10-11-2025 14:00,28.672342,77.31526,PM10,158,446,302
+India,Delhi,Delhi,North West Delhi,"Narela, Delhi - DPCC",10-11-2025 14:00,28.822836,77.101981,PM2.5,192,500,372
+India,Delhi,Delhi,North West Delhi,"Narela, Delhi - DPCC",10-11-2025 14:00,28.822836,77.101981,PM10,150,458,316
+India,Delhi,Delhi,South Delhi,"Nehru Nagar, Delhi - DPCC",10-11-2025 14:00,28.56789,77.250515,PM10,172,455,322
+India,Delhi,Delhi,South Delhi,"Nehru Nagar, Delhi - DPCC",10-11-2025 14:00,28.56789,77.250515,NH3,7,14,10
+India,Delhi,Delhi,South Delhi,"Nehru Nagar, Delhi - DPCC",10-11-2025 14:00,28.56789,77.250515,SO2,14,40,24
+India,Delhi,Delhi,South Delhi,"Nehru Nagar, Delhi - DPCC",10-11-2025 14:00,28.56789,77.250515,CO,96,135,104
+India,Delhi,Delhi,North Delhi,"North Campus, DU, Delhi - IMD",10-11-2025 14:00,28.6573814,77.1585447,OZONE,11,173,173
+India,Delhi,Delhi,South East Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,SO2,18,28,24
+India,Delhi,Delhi,Central Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",10-11-2025 14:00,28.611281,77.237738,OZONE,2,97,11
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,PM2.5,163,461,340
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,PM10,128,408,247
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,CO,54,110,93
+India,Delhi,Delhi,West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,NO2,100,174,118
+India,Delhi,Delhi,South West Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,OZONE,8,53,12
+India,Delhi,Delhi,North West Delhi,"Wazirpur, Delhi - DPCC",10-11-2025 14:00,28.699793,77.165453,PM10,239,491,400
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,OZONE,9,72,24
+India,Delhi,Delhi,South West Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,PM10,205,419,330
+India,Delhi,Delhi,South West Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,OZONE,1,62,9
+India,Delhi,Delhi,East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,SO2,17,36,27
+India,Delhi,Delhi,East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,OZONE,2,53,13
+India,Delhi,Delhi,North Delhi,"Alipur, Delhi - DPCC",10-11-2025 14:00,28.815329,77.15301,PM10,145,491,346
+India,Delhi,Delhi,South West Delhi,"Najafgarh, Delhi - DPCC",10-11-2025 14:00,28.570173,76.933762,CO,46,82,74
+India,Delhi,Delhi,North West Delhi,"Narela, Delhi - DPCC",10-11-2025 14:00,28.822836,77.101981,NO2,29,61,38
+India,Delhi,Delhi,North West Delhi,"Narela, Delhi - DPCC",10-11-2025 14:00,28.822836,77.101981,CO,51,99,78
+India,Delhi,Delhi,North Delhi,"North Campus, DU, Delhi - IMD",10-11-2025 14:00,28.6573814,77.1585447,NO2,5,7,7
+India,Delhi,Delhi,South East Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,PM2.5,200,462,349
+India,Delhi,Delhi,South East Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,NO2,117,181,128
+India,Delhi,Delhi,South East Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,CO,52,101,77
+India,Delhi,Delhi,South East Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,OZONE,9,95,25
+India,Delhi,Delhi,East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,PM10,157,441,342
+India,Delhi,Delhi,East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,NO2,111,194,124
+India,Delhi,Delhi,East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,NH3,8,11,10
+India,Delhi,Delhi,East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,SO2,4,10,7
+India,Delhi,Delhi,Central Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,PM10,138,415,299
+India,Delhi,Delhi,Central Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,CO,72,109,89
+India,Delhi,Delhi,North Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,NH3,5,7,7
+India,Delhi,Delhi,North Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,CO,105,126,116
+India,Delhi,Delhi,North Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,OZONE,1,65,16
+India,Delhi,Delhi,South Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,PM10,160,438,309
+India,Delhi,Delhi,South Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,NO2,85,160,110
+India,Delhi,Delhi,South Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,SO2,16,35,24
+India,Delhi,Delhi,East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,OZONE,5,129,17
+India,Delhi,Delhi,West Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,SO2,9,23,13
+India,Delhi,Delhi,West Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,OZONE,1,30,2
+India,Delhi,Delhi,South Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,NH3,4,5,4
+India,Delhi,Delhi,North West Delhi,"Rohini, Delhi - DPCC",10-11-2025 14:00,28.732528,77.11992,NO2,25,62,32
+India,Delhi,Delhi,North West Delhi,"Rohini, Delhi - DPCC",10-11-2025 14:00,28.732528,77.11992,SO2,3,22,8
+India,Delhi,Delhi,Central Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",10-11-2025 14:00,28.611281,77.237738,NH3,14,18,16
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,NH3,16,26,21
+India,Delhi,Delhi,South West Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,PM10,153,177,166
+India,Delhi,Delhi,South West Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,SO2,10,10,10
+India,Delhi,Delhi,North West Delhi,"Wazirpur, Delhi - DPCC",10-11-2025 14:00,28.699793,77.165453,CO,80,110,97
+India,Delhi,Delhi,North West Delhi,"Wazirpur, Delhi - DPCC",10-11-2025 14:00,28.699793,77.165453,OZONE,15,192,38
+India,Delhi,Delhi,North West Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,OZONE,7,13,8
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,NO2,90,120,95
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,SO2,22,34,28
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,CO,27,64,53
+India,Delhi,Delhi,South West Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,NO2,86,166,105
+India,Delhi,Delhi,South West Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,SO2,3,21,14
+India,Delhi,Delhi,South West Delhi,"IGI Airport (T3), Delhi - IMD",10-11-2025 14:00,28.5627763,77.1180053,NO2,122,252,170
+India,Delhi,Delhi,East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,PM2.5,95,299,162
+India,Delhi,Delhi,East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,PM10,134,353,232
+India,Delhi,Delhi,North West Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,OZONE,11,120,24
+India,Delhi,Delhi,Central Delhi,"Chandni Chowk, Delhi - IITM",10-11-2025 14:00,28.656756,77.227234,NO2,36,59,42
+India,Delhi,Delhi,West Delhi,"Najafgarh, Delhi - DPCC",10-11-2025 14:00,28.570173,76.933762,NO2,121,148,132
+India,Delhi,Delhi,South West Delhi,"Najafgarh, Delhi - DPCC",10-11-2025 14:00,28.570173,76.933762,SO2,10,30,18
+India,Delhi,Delhi,South West Delhi,"Narela, Delhi - DPCC",10-11-2025 14:00,28.822836,77.101981,SO2,16,44,27
+India,Delhi,Delhi,North West Delhi,"Nehru Nagar, Delhi - DPCC",10-11-2025 14:00,28.56789,77.250515,OZONE,3,117,14
+India,Delhi,Delhi,South Delhi,"North Campus, DU, Delhi - IMD",10-11-2025 14:00,28.6573814,77.1585447,PM2.5,177,477,348
+India,Delhi,Delhi,North Delhi,"North Campus, DU, Delhi - IMD",10-11-2025 14:00,28.6573814,77.1585447,PM10,147,500,304
+India,Delhi,Delhi,North Delhi,"North Campus, DU, Delhi - IMD",10-11-2025 14:00,28.6573814,77.1585447,CO,29,127,91
+India,Delhi,Delhi,North Delhi,"Okhla Phase-2, Delhi - DPCC",10-11-2025 14:00,28.530785,77.271255,PM10,163,425,285
+India,Delhi,Delhi,South East Delhi,"Patparganj, Delhi - DPCC",10-11-2025 14:00,28.623763,77.287209,PM2.5,160,498,372
+India,Delhi,Delhi,East Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,NO2,39,146,73
+India,Delhi,Delhi,Central Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,NH3,3,5,4
+India,Delhi,Delhi,Central Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,PM10,218,500,385
+India,Delhi,Delhi,North Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,NH3,4,5,5
+India,Delhi,Delhi,South Delhi,"Lodhi Road, Delhi - IITM",10-11-2025 14:00,28.588333,77.221667,PM10,120,300,196
+India,Delhi,Delhi,South Delhi,"Lodhi Road, Delhi - IITM",10-11-2025 14:00,28.588333,77.221667,NO2,42,46,45
+India,Delhi,Delhi,South Delhi,"Lodhi Road, Delhi - IITM",10-11-2025 14:00,28.588333,77.221667,SO2,4,26,12
+India,Delhi,Delhi,South Delhi,"Lodhi Road, Delhi - IMD",10-11-2025 14:00,28.5918245,77.2273074,PM2.5,176,423,311
+India,Delhi,Delhi,South Delhi,"Lodhi Road, Delhi - IMD",10-11-2025 14:00,28.5918245,77.2273074,PM10,131,404,226
+India,Delhi,Delhi,Central Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",10-11-2025 14:00,28.611281,77.237738,PM10,134,432,266
+India,Delhi,Delhi,Central Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",10-11-2025 14:00,28.611281,77.237738,NO2,86,152,102
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,NO2,30,64,45
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,SO2,16,46,30
+India,Delhi,Delhi,Central Delhi,"Mandir Marg, Delhi - DPCC",10-11-2025 14:00,28.636429,77.201067,OZONE,6,97,18
+India,Delhi,Delhi,West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,PM2.5,267,500,376
+India,Delhi,Delhi,West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,NH3,9,18,13
+India,Delhi,Delhi,West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,SO2,4,38,20
+India,Delhi,Delhi,South West Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,PM2.5,70,332,210
+India,Delhi,Delhi,South West Delhi,"Vivek Vihar, Delhi - DPCC",10-11-2025 14:00,28.672342,77.31526,CO,80,123,98
+India,Delhi,Delhi,North East Delhi,"Vivek Vihar, Delhi - DPCC",10-11-2025 14:00,28.672342,77.31526,OZONE,2,59,18
+India,Delhi,Delhi,East Delhi,"Wazirpur, Delhi - DPCC",10-11-2025 14:00,28.699793,77.165453,PM2.5,237,500,399
+India,Delhi,Delhi,East Delhi,"Wazirpur, Delhi - DPCC",10-11-2025 14:00,28.699793,77.165453,NO2,75,138,89
+India,Delhi,Delhi,North Delhi,"Ashok Vihar, Delhi - DPCC",10-11-2025 14:00,28.695381,77.181665,OZONE,2,95,28
+India,Delhi,Delhi,North Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,PM2.5,315,500,411
+India,Delhi,Delhi,West Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,NO2,28,79,43
+India,Delhi,Delhi,West Delhi,"Bawana, Delhi - DPCC",10-11-2025 14:00,28.7762,77.051074,SO2,13,91,26
+India,Delhi,Delhi,West Delhi,"Burari Crossing, Delhi - IMD",10-11-2025 14:00,28.7256504,77.2011573,NO2,74,162,105
+India,Delhi,Delhi,West Delhi,"CRRI Mathura Road, Delhi - IMD",10-11-2025 14:00,28.5512005,77.2735737,CO,35,66,53
+India,Delhi,Delhi,East Delhi,"Chandni Chowk, Delhi - IITM",10-11-2025 14:00,28.656756,77.227234,OZONE,1,52,13
+India,Delhi,Delhi,East Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,PM2.5,70,331,236
+India,Delhi,Delhi,East Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,NO2,40,50,46
+India,Delhi,Delhi,South East Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,NH3,9,12,11
+India,Delhi,Delhi,South East Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,CO,28,72,64
+India,Delhi,Delhi,South East Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,PM10,171,430,318
+India,Delhi,Delhi,South Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,CO,72,124,80
+India,Delhi,Delhi,South Delhi,"IGI Airport (T3), Delhi - IMD",10-11-2025 14:00,28.5627763,77.1180053,PM2.5,201,377,306
+India,Delhi,Delhi,South Delhi,"IGI Airport (T3), Delhi - IMD",10-11-2025 14:00,28.5627763,77.1180053,PM10,159,413,291
+India,Delhi,Delhi,East Delhi,"IGI Airport (T3), Delhi - IMD",10-11-2025 14:00,28.5627763,77.1180053,OZONE,2,5,3
+India,Delhi,Delhi,South Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,CO,61,86,79
+India,Delhi,Delhi,South Delhi,"Punjabi Bagh, Delhi - DPCC",10-11-2025 14:00,28.674045,77.131023,SO2,7,34,18
+India,Delhi,Delhi,East Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,PM2.5,293,457,346
+India,Delhi,Delhi,North Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,NO2,66,193,112
+India,Delhi,Delhi,North Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,NH3,2,15,10
+India,Delhi,Delhi,South East Delhi,"Pusa, Delhi - IMD",10-11-2025 14:00,28.63611,77.173332,PM2.5,201,431,332
+India,Delhi,Delhi,Central Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,PM2.5,283,438,365
+India,Delhi,Delhi,West Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,PM10,156,425,298
+India,Delhi,Delhi,South Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,NO2,74,153,101
+India,Delhi,Delhi,South West Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,OZONE,6,103,17
+India,Delhi,Delhi,South West Delhi,"Shadipur, Delhi - CPCB",10-11-2025 14:00,28.6514781,77.1473105,PM2.5,192,324,285
+India,Delhi,Delhi,South West Delhi,"Shadipur, Delhi - CPCB",10-11-2025 14:00,28.6514781,77.1473105,SO2,2,18,8
+India,Delhi,Delhi,South West Delhi,"Shadipur, Delhi - CPCB",10-11-2025 14:00,28.6514781,77.1473105,CO,57,111,73
+India,Delhi,Delhi,East Delhi,"Sirifort, Delhi - CPCB",10-11-2025 14:00,28.5504249,77.2159377,PM2.5,280,446,359
+India,Delhi,Delhi,East Delhi,"Sirifort, Delhi - CPCB",10-11-2025 14:00,28.5504249,77.2159377,NH3,8,9,9
+India,Delhi,Delhi,Bihar (Muzaffarpur),"Sirifort, Delhi - CPCB",10-11-2025 14:00,28.5504249,77.2159377,OZONE,8,12,8
+India,Delhi,Delhi,Bihar (Patna),"Sonia Vihar, Delhi - DPCC",10-11-2025 14:00,28.710508,77.249485,OZONE,4,183,25
+India,Delhi,Delhi,Bihar (Patna),"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,PM10,131,410,216
+India,Delhi,Delhi,North Delhi,"Sri Aurobindo Marg, Delhi - DPCC",10-11-2025 14:00,28.531346,77.190156,CO,36,73,67
+India,Delhi,Delhi,South West Delhi,"Vivek Vihar, Delhi - DPCC",10-11-2025 14:00,28.672342,77.31526,PM2.5,230,477,352
+India,Delhi,Delhi,North West Delhi,"Burari Crossing, Delhi - IMD",10-11-2025 14:00,28.7256504,77.2011573,PM10,190,463,337
+India,Delhi,Delhi,North West Delhi,"Burari Crossing, Delhi - IMD",10-11-2025 14:00,28.7256504,77.2011573,OZONE,13,75,26
+India,Delhi,Delhi,North Delhi,"CRRI Mathura Road, Delhi - IMD",10-11-2025 14:00,28.5512005,77.2735737,PM2.5,301,478,365
+India,Delhi,Delhi,South East Delhi,"Chandni Chowk, Delhi - IITM",10-11-2025 14:00,28.656756,77.227234,SO2,NA,NA,NA
+India,Delhi,Delhi,South Delhi,"DTU, Delhi - CPCB",10-11-2025 14:00,28.7500499,77.1112615,PM10,134,433,293
+India,Delhi,Delhi,South Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",10-11-2025 14:00,28.498571,77.26484,NH3,8,10,8
+India,Delhi,Delhi,South Delhi,"Dwarka-Sector 8, Delhi - DPCC ",10-11-2025 14:00,28.5710274,77.0719006,PM2.5,230,426,363
+India,Delhi,Delhi,South East Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",10-11-2025 14:00,28.6811736,77.3025234,NH3,5,6,5
+India,Delhi,Delhi,East Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,PM2.5,206,470,369
+India,Delhi,Delhi,East Delhi,"ITO, Delhi - CPCB",10-11-2025 14:00,28.628624,77.24106,OZONE,4,22,8
+India,Delhi,Delhi,East Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,NO2,102,158,111
+India,Delhi,Delhi,East Delhi,"Jahangirpuri, Delhi - DPCC",10-11-2025 14:00,28.73282,77.170633,SO2,32,104,55
+India,Delhi,Delhi,Central Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,PM2.5,193,449,337
+India,Delhi,Delhi,Central Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,CO,56,111,88
+India,Delhi,Delhi,North Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",10-11-2025 14:00,28.58028,77.233829,OZONE,1,120,14
+India,Delhi,Delhi,North Delhi,"Punjabi Bagh, Delhi - DPCC",10-11-2025 14:00,28.674045,77.131023,PM10,162,452,323
+India,Delhi,Delhi,North Delhi,"Punjabi Bagh, Delhi - DPCC",10-11-2025 14:00,28.674045,77.131023,NH3,4,5,4
+India,Delhi,Delhi,South Delhi,"Punjabi Bagh, Delhi - DPCC",10-11-2025 14:00,28.674045,77.131023,OZONE,5,83,22
+India,Delhi,Delhi,South Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,PM10,204,490,272
+India,Delhi,Delhi,South Delhi,"Pusa, Delhi - DPCC",10-11-2025 14:00,28.639652,77.146275,CO,75,106,86
+India,Delhi,Delhi,East Delhi,"Pusa, Delhi - IMD",10-11-2025 14:00,28.63611,77.173332,CO,18,108,49
+India,Delhi,Delhi,West Delhi,"R K Puram, Delhi - DPCC",10-11-2025 14:00,28.563262,77.186937,CO,42,103,85
+India,Delhi,Delhi,West Delhi,"Rohini, Delhi - DPCC",10-11-2025 14:00,28.732528,77.11992,PM10,211,480,362
+India,Delhi,Delhi,South Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",10-11-2025 14:00,28.611281,77.237738,SO2,23,48,32
+India,Delhi,Delhi,North West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,PM10,135,410,285
+India,Delhi,Delhi,North West Delhi,"Mundka, Delhi - DPCC",10-11-2025 14:00,28.684678,77.076574,CO,12,65,57
+India,Delhi,Delhi,Central Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,NO2,66,109,77
+India,Delhi,Delhi,Central Delhi,"NSIT Dwarka, Delhi - CPCB",10-11-2025 14:00,28.60909,77.0325413,NH3,5,9,7
+India,Delhi,Delhi,South West Delhi,"Najafgarh, Delhi - DPCC",10-11-2025 14:00,28.570173,76.933762,PM2.5,270,409,344

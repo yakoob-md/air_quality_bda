@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6ca1435400489c15dbb3bd26116647aa {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/3.5.5/d3.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6ca1435400489c15dbb3bd26116647aa" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6ca1435400489c15dbb3bd26116647aa = L.map(
+                "map_6ca1435400489c15dbb3bd26116647aa",
+                {
+                    center: [28.63634012413793, 77.17685169310344],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_131b7242a4d18a05fbcc1e02dfede3ea = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_131b7242a4d18a05fbcc1e02dfede3ea.addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+            var circle_marker_fb73e5fc1c767b6921346bee0da9b297 = L.circleMarker(
+                [28.656756, 77.227234],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c80723ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.10948905109489, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_370c5e64eeb9c1f6328f004aa656b0ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6228037e2311ede9c17a7f06d394198 = $(`<div id="html_b6228037e2311ede9c17a7f06d394198" style="width: 100.0%; height: 100.0%;">Chandni Chowk, Delhi - IITM pm2_5: 345.0</div>`)[0];
+                popup_370c5e64eeb9c1f6328f004aa656b0ae.setContent(html_b6228037e2311ede9c17a7f06d394198);
+            
+        
+
+        circle_marker_fb73e5fc1c767b6921346bee0da9b297.bindPopup(popup_370c5e64eeb9c1f6328f004aa656b0ae)
+        ;
+
+        
+    
+    
+            var circle_marker_e2c7768f37fb3b18aa9006b74c426c1c = L.circleMarker(
+                [28.815329, 77.15301],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b80026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.94160583941606, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_78cc435aa3db57143f766dafd84fee9e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb2c78221b0fb318fd5286f7f98f568c = $(`<div id="html_bb2c78221b0fb318fd5286f7f98f568c" style="width: 100.0%; height: 100.0%;">Alipur, Delhi - DPCC pm2_5: 364.0</div>`)[0];
+                popup_78cc435aa3db57143f766dafd84fee9e.setContent(html_bb2c78221b0fb318fd5286f7f98f568c);
+            
+        
+
+        circle_marker_e2c7768f37fb3b18aa9006b74c426c1c.bindPopup(popup_78cc435aa3db57143f766dafd84fee9e)
+        ;
+
+        
+    
+    
+            var circle_marker_9aa41708acbf952c0829e109c783f260 = L.circleMarker(
+                [28.498571, 77.26484],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b70026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.985401459854016, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_737835df49ad4cc1a25bb8dc2ede78f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2eb050ed0fb4a944f9093fe170b4d644 = $(`<div id="html_2eb050ed0fb4a944f9093fe170b4d644" style="width: 100.0%; height: 100.0%;">Dr. Karni Singh Shooting Range, Delhi - DPCC pm2_5: 365.0</div>`)[0];
+                popup_737835df49ad4cc1a25bb8dc2ede78f8.setContent(html_2eb050ed0fb4a944f9093fe170b4d644);
+            
+        
+
+        circle_marker_9aa41708acbf952c0829e109c783f260.bindPopup(popup_737835df49ad4cc1a25bb8dc2ede78f8)
+        ;
+
+        
+    
+    
+            var circle_marker_e461379a6bd988a17e6702c57e450f80 = L.circleMarker(
+                [28.710508, 77.249485],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ad0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.335766423357665, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_3659c49a36593879433c09adc9e59f0a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5aeab7829afdf84b12df06ace2ae2cf4 = $(`<div id="html_5aeab7829afdf84b12df06ace2ae2cf4" style="width: 100.0%; height: 100.0%;">Sonia Vihar, Delhi - DPCC pm2_5: 373.0</div>`)[0];
+                popup_3659c49a36593879433c09adc9e59f0a.setContent(html_5aeab7829afdf84b12df06ace2ae2cf4);
+            
+        
+
+        circle_marker_e461379a6bd988a17e6702c57e450f80.bindPopup(popup_3659c49a36593879433c09adc9e59f0a)
+        ;
+
+        
+    
+    
+            var circle_marker_72010b616ed7e3f08a0093ca8ce0fd3e = L.circleMarker(
+                [28.531346, 77.190156],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#df171dff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.751824817518248, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_a9fb2f5a5be76c0ea8b1f6fb3356e05c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53e62dbc9aa29fb1f18fd94d28487833 = $(`<div id="html_53e62dbc9aa29fb1f18fd94d28487833" style="width: 100.0%; height: 100.0%;">Sri Aurobindo Marg, Delhi - DPCC pm2_5: 314.0</div>`)[0];
+                popup_a9fb2f5a5be76c0ea8b1f6fb3356e05c.setContent(html_53e62dbc9aa29fb1f18fd94d28487833);
+            
+        
+
+        circle_marker_72010b616ed7e3f08a0093ca8ce0fd3e.bindPopup(popup_a9fb2f5a5be76c0ea8b1f6fb3356e05c)
+        ;
+
+        
+    
+    
+            var circle_marker_15ece41e80e59aacb0c71b73797399a5 = L.circleMarker(
+                [28.822836, 77.101981],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.291970802919707, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_670fedf11e79c1e8ee4c45b6c9cfa7db = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32e4354bddbbb4a1a8a324abebc4b3b1 = $(`<div id="html_32e4354bddbbb4a1a8a324abebc4b3b1" style="width: 100.0%; height: 100.0%;">Narela, Delhi - DPCC pm2_5: 372.0</div>`)[0];
+                popup_670fedf11e79c1e8ee4c45b6c9cfa7db.setContent(html_32e4354bddbbb4a1a8a324abebc4b3b1);
+            
+        
+
+        circle_marker_15ece41e80e59aacb0c71b73797399a5.bindPopup(popup_670fedf11e79c1e8ee4c45b6c9cfa7db)
+        ;
+
+        
+    
+    
+            var circle_marker_11c3439af260cf34c02a2b0cf15a5e70 = L.circleMarker(
+                [28.636429, 77.201067],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#cc0922ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.89051094890511, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_e68c09383bc75b8857c7c03c74fd028f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d7afff8a4b252d5a95c09d01a6cbfd3 = $(`<div id="html_5d7afff8a4b252d5a95c09d01a6cbfd3" style="width: 100.0%; height: 100.0%;">Mandir Marg, Delhi - DPCC pm2_5: 340.0</div>`)[0];
+                popup_e68c09383bc75b8857c7c03c74fd028f.setContent(html_5d7afff8a4b252d5a95c09d01a6cbfd3);
+            
+        
+
+        circle_marker_11c3439af260cf34c02a2b0cf15a5e70.bindPopup(popup_e68c09383bc75b8857c7c03c74fd028f)
+        ;
+
+        
+    
+    
+            var circle_marker_6264eac8a1fce75bf2be55a866ac6f3c = L.circleMarker(
+                [28.530785, 77.271255],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c50524ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.284671532846716, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_bc2860188a408ee941756b9aad8f3506 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e75f8726c1922708b36edd572f11c874 = $(`<div id="html_e75f8726c1922708b36edd572f11c874" style="width: 100.0%; height: 100.0%;">Okhla Phase-2, Delhi - DPCC pm2_5: 349.0</div>`)[0];
+                popup_bc2860188a408ee941756b9aad8f3506.setContent(html_e75f8726c1922708b36edd572f11c874);
+            
+        
+
+        circle_marker_6264eac8a1fce75bf2be55a866ac6f3c.bindPopup(popup_bc2860188a408ee941756b9aad8f3506)
+        ;
+
+        
+    
+    
+            var circle_marker_3164c497138a8acf435507abd1727ffb = L.circleMarker(
+                [28.6811736, 77.3025234],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fead49ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.094890510948906, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_1bb7ddf9b09eced216c159bbc6d93c77 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0867a4e3ba1c15c56565bce967066157 = $(`<div id="html_0867a4e3ba1c15c56565bce967066157" style="width: 100.0%; height: 100.0%;">IHBAS, Dilshad Garden, Delhi - CPCB pm2_5: 162.0</div>`)[0];
+                popup_1bb7ddf9b09eced216c159bbc6d93c77.setContent(html_0867a4e3ba1c15c56565bce967066157);
+            
+        
+
+        circle_marker_3164c497138a8acf435507abd1727ffb.bindPopup(popup_1bb7ddf9b09eced216c159bbc6d93c77)
+        ;
+
+        
+    
+    
+            var circle_marker_ba5d592f983c70095f23d5333fbea18e = L.circleMarker(
+                [28.6573814, 77.1585447],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c60523ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.24087591240876, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_e6862133a3e1b11d22a6a4d37dc65a03 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8698752fe825354ad7b2f0caf44ee59e = $(`<div id="html_8698752fe825354ad7b2f0caf44ee59e" style="width: 100.0%; height: 100.0%;">North Campus, DU, Delhi - IMD pm2_5: 348.0</div>`)[0];
+                popup_e6862133a3e1b11d22a6a4d37dc65a03.setContent(html_8698752fe825354ad7b2f0caf44ee59e);
+            
+        
+
+        circle_marker_ba5d592f983c70095f23d5333fbea18e.bindPopup(popup_e6862133a3e1b11d22a6a4d37dc65a03)
+        ;
+
+        
+    
+    
+            var circle_marker_e00c994db5d1ed4b87aa5663eb60315f = L.circleMarker(
+                [28.623763, 77.287209],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ae0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.291970802919707, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_85695ec23902d3caac42df660c7fdfd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d63ec01e4147e9e118cacfd74318c22e = $(`<div id="html_d63ec01e4147e9e118cacfd74318c22e" style="width: 100.0%; height: 100.0%;">Patparganj, Delhi - DPCC pm2_5: 372.0</div>`)[0];
+                popup_85695ec23902d3caac42df660c7fdfd6.setContent(html_d63ec01e4147e9e118cacfd74318c22e);
+            
+        
+
+        circle_marker_e00c994db5d1ed4b87aa5663eb60315f.bindPopup(popup_85695ec23902d3caac42df660c7fdfd6)
+        ;
+
+        
+    
+    
+            var circle_marker_d5f9e61811e21aae75fa1814c712c694 = L.circleMarker(
+                [28.5918245, 77.2273074],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e1181cff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.620437956204379, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_11c7b2d3f35b70a9d2f675b7a8b4bab8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_078547f6ff6d45c0c92f40037fdd085d = $(`<div id="html_078547f6ff6d45c0c92f40037fdd085d" style="width: 100.0%; height: 100.0%;">Lodhi Road, Delhi - IMD pm2_5: 311.0</div>`)[0];
+                popup_11c7b2d3f35b70a9d2f675b7a8b4bab8.setContent(html_078547f6ff6d45c0c92f40037fdd085d);
+            
+        
+
+        circle_marker_d5f9e61811e21aae75fa1814c712c694.bindPopup(popup_11c7b2d3f35b70a9d2f675b7a8b4bab8)
+        ;
+
+        
+    
+    
+            var circle_marker_1469cae7568e90c0f524afccf78991e2 = L.circleMarker(
+                [28.684678, 77.076574],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#aa0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.467153284671532, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_f34bc4cc3ccfc454c6dbda3dd534f82f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e401986c1fde7f47add24f3531da9b2f = $(`<div id="html_e401986c1fde7f47add24f3531da9b2f" style="width: 100.0%; height: 100.0%;">Mundka, Delhi - DPCC pm2_5: 376.0</div>`)[0];
+                popup_f34bc4cc3ccfc454c6dbda3dd534f82f.setContent(html_e401986c1fde7f47add24f3531da9b2f);
+            
+        
+
+        circle_marker_1469cae7568e90c0f524afccf78991e2.bindPopup(popup_f34bc4cc3ccfc454c6dbda3dd534f82f)
+        ;
+
+        
+    
+    
+            var circle_marker_ed3b4f8bc307d60c89970fd982712d61 = L.circleMarker(
+                [28.60909, 77.0325413],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd883aff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.197080291970803, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_e5ae3950db301f70b63ffa56fa05536a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_867187f7a5c6f2e675a8432b9feaa3b4 = $(`<div id="html_867187f7a5c6f2e675a8432b9feaa3b4" style="width: 100.0%; height: 100.0%;">NSIT Dwarka, Delhi - CPCB pm2_5: 210.0</div>`)[0];
+                popup_e5ae3950db301f70b63ffa56fa05536a.setContent(html_867187f7a5c6f2e675a8432b9feaa3b4);
+            
+        
+
+        circle_marker_ed3b4f8bc307d60c89970fd982712d61.bindPopup(popup_e5ae3950db301f70b63ffa56fa05536a)
+        ;
+
+        
+    
+    
+            var circle_marker_3459eac6ab284e9493f50fab19597940 = L.circleMarker(
+                [28.699793, 77.165453],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#8e0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.474452554744527, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_391d3a0243d9ecee8d5306ea43d78482 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d46efcd77a51a9c5321dc5e679c58a6a = $(`<div id="html_d46efcd77a51a9c5321dc5e679c58a6a" style="width: 100.0%; height: 100.0%;">Wazirpur, Delhi - DPCC pm2_5: 399.0</div>`)[0];
+                popup_391d3a0243d9ecee8d5306ea43d78482.setContent(html_d46efcd77a51a9c5321dc5e679c58a6a);
+            
+        
+
+        circle_marker_3459eac6ab284e9493f50fab19597940.bindPopup(popup_391d3a0243d9ecee8d5306ea43d78482)
+        ;
+
+        
+    
+    
+            var circle_marker_2d2faa24dc87818093018f51bff39f58 = L.circleMarker(
+                [28.7762, 77.051074],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#800026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_b2edf57fa533132ec34c2aa47e644b2c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8967fa04d7ae61a8a439fcc71890abf5 = $(`<div id="html_8967fa04d7ae61a8a439fcc71890abf5" style="width: 100.0%; height: 100.0%;">Bawana, Delhi - DPCC pm2_5: 411.0</div>`)[0];
+                popup_b2edf57fa533132ec34c2aa47e644b2c.setContent(html_8967fa04d7ae61a8a439fcc71890abf5);
+            
+        
+
+        circle_marker_2d2faa24dc87818093018f51bff39f58.bindPopup(popup_b2edf57fa533132ec34c2aa47e644b2c)
+        ;
+
+        
+    
+    
+            var circle_marker_ed39c668dfc80105bc7ecc9f36d6e72e = L.circleMarker(
+                [28.7500499, 77.1112615],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#fd6831ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.335766423357663, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_11902ce0b940b1a14f5f7d12a6595826 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dcd2bbfb8e09232c0a5ee3f70ad896f0 = $(`<div id="html_dcd2bbfb8e09232c0a5ee3f70ad896f0" style="width: 100.0%; height: 100.0%;">DTU, Delhi - CPCB pm2_5: 236.0</div>`)[0];
+                popup_11902ce0b940b1a14f5f7d12a6595826.setContent(html_dcd2bbfb8e09232c0a5ee3f70ad896f0);
+            
+        
+
+        circle_marker_ed39c668dfc80105bc7ecc9f36d6e72e.bindPopup(popup_11902ce0b940b1a14f5f7d12a6595826)
+        ;
+
+        
+    
+    
+            var circle_marker_1075e3dc7a73c1a57c7391e62988417e = L.circleMarker(
+                [28.5627763, 77.1180053],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#e41c1cff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.401459854014599, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_e7c3297045c1dd20729764d494de5e3d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_35436a26477e6a9c270bd4f43c17c370 = $(`<div id="html_35436a26477e6a9c270bd4f43c17c370" style="width: 100.0%; height: 100.0%;">IGI Airport (T3), Delhi - IMD pm2_5: 306.0</div>`)[0];
+                popup_e7c3297045c1dd20729764d494de5e3d.setContent(html_35436a26477e6a9c270bd4f43c17c370);
+            
+        
+
+        circle_marker_1075e3dc7a73c1a57c7391e62988417e.bindPopup(popup_e7c3297045c1dd20729764d494de5e3d)
+        ;
+
+        
+    
+    
+            var circle_marker_098147cbcc44bf003f4891861e7fbf26 = L.circleMarker(
+                [28.639652, 77.146275],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c70623ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.153284671532846, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_3ccfd35e8aebcda24a49370988ca980d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd60654cec72ee9bf4b8e98763b39bcf = $(`<div id="html_bd60654cec72ee9bf4b8e98763b39bcf" style="width: 100.0%; height: 100.0%;">Pusa, Delhi - DPCC pm2_5: 346.0</div>`)[0];
+                popup_3ccfd35e8aebcda24a49370988ca980d.setContent(html_bd60654cec72ee9bf4b8e98763b39bcf);
+            
+        
+
+        circle_marker_098147cbcc44bf003f4891861e7fbf26.bindPopup(popup_3ccfd35e8aebcda24a49370988ca980d)
+        ;
+
+        
+    
+    
+            var circle_marker_eab7bdee3edaacdd7a18eb2c8c2d3012 = L.circleMarker(
+                [28.63611, 77.173332],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d20e20ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.54014598540146, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_01670ad7ecd5467d4549877d3771b416 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf9545e2596fc68e7f4e3cb597bf7e57 = $(`<div id="html_bf9545e2596fc68e7f4e3cb597bf7e57" style="width: 100.0%; height: 100.0%;">Pusa, Delhi - IMD pm2_5: 332.0</div>`)[0];
+                popup_01670ad7ecd5467d4549877d3771b416.setContent(html_bf9545e2596fc68e7f4e3cb597bf7e57);
+            
+        
+
+        circle_marker_eab7bdee3edaacdd7a18eb2c8c2d3012.bindPopup(popup_01670ad7ecd5467d4549877d3771b416)
+        ;
+
+        
+    
+    
+            var circle_marker_fdc8a7dee445b954f532612176079704 = L.circleMarker(
+                [28.563262, 77.186937],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b70026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.985401459854016, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_65e8ec4bb33986d8b347c4773646538d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25e6350aff987fea58de607629bb1a1a = $(`<div id="html_25e6350aff987fea58de607629bb1a1a" style="width: 100.0%; height: 100.0%;">R K Puram, Delhi - DPCC pm2_5: 365.0</div>`)[0];
+                popup_65e8ec4bb33986d8b347c4773646538d.setContent(html_25e6350aff987fea58de607629bb1a1a);
+            
+        
+
+        circle_marker_fdc8a7dee445b954f532612176079704.bindPopup(popup_65e8ec4bb33986d8b347c4773646538d)
+        ;
+
+        
+    
+    
+            var circle_marker_63ca713e0e0fd56594f22271cc9d439d = L.circleMarker(
+                [28.6514781, 77.1473105],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ef3122ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.481751824817518, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_55f9a7c15e58ddd9497deb49b03672ed = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2cd898194f984e5351f0ff1cef7af903 = $(`<div id="html_2cd898194f984e5351f0ff1cef7af903" style="width: 100.0%; height: 100.0%;">Shadipur, Delhi - CPCB pm2_5: 285.0</div>`)[0];
+                popup_55f9a7c15e58ddd9497deb49b03672ed.setContent(html_2cd898194f984e5351f0ff1cef7af903);
+            
+        
+
+        circle_marker_63ca713e0e0fd56594f22271cc9d439d.bindPopup(popup_55f9a7c15e58ddd9497deb49b03672ed)
+        ;
+
+        
+    
+    
+            var circle_marker_ce3647a1abcf6a42ebd92f5c92c29e42 = L.circleMarker(
+                [28.5504249, 77.2159377],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#be0026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.722627737226277, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_f8011e9ea867c0884450bf1b73432301 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a58575d1f07e692fa1ba842306cd6b3f = $(`<div id="html_a58575d1f07e692fa1ba842306cd6b3f" style="width: 100.0%; height: 100.0%;">Sirifort, Delhi - CPCB pm2_5: 359.0</div>`)[0];
+                popup_f8011e9ea867c0884450bf1b73432301.setContent(html_a58575d1f07e692fa1ba842306cd6b3f);
+            
+        
+
+        circle_marker_ce3647a1abcf6a42ebd92f5c92c29e42.bindPopup(popup_f8011e9ea867c0884450bf1b73432301)
+        ;
+
+        
+    
+    
+            var circle_marker_c0792e58bcfd951637762b366fbb4af4 = L.circleMarker(
+                [28.672342, 77.31526],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c30324ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.416058394160583, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_7659d1c8ee1cd9bd99e216a683cdc830 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c39dd9e7fd61a0bb8aca86ce6f92b099 = $(`<div id="html_c39dd9e7fd61a0bb8aca86ce6f92b099" style="width: 100.0%; height: 100.0%;">Vivek Vihar, Delhi - DPCC pm2_5: 352.0</div>`)[0];
+                popup_7659d1c8ee1cd9bd99e216a683cdc830.setContent(html_c39dd9e7fd61a0bb8aca86ce6f92b099);
+            
+        
+
+        circle_marker_c0792e58bcfd951637762b366fbb4af4.bindPopup(popup_7659d1c8ee1cd9bd99e216a683cdc830)
+        ;
+
+        
+    
+    
+            var circle_marker_e3ddddbec85767ec12d0cf897d5b14a3 = L.circleMarker(
+                [28.5512005, 77.2735737],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b70026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.985401459854016, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_c8b277e2b16cef6a2f8e72eea00579ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7b9fb3b541cc804fa6da59c7392d2573 = $(`<div id="html_7b9fb3b541cc804fa6da59c7392d2573" style="width: 100.0%; height: 100.0%;">CRRI Mathura Road, Delhi - IMD pm2_5: 365.0</div>`)[0];
+                popup_c8b277e2b16cef6a2f8e72eea00579ac.setContent(html_7b9fb3b541cc804fa6da59c7392d2573);
+            
+        
+
+        circle_marker_e3ddddbec85767ec12d0cf897d5b14a3.bindPopup(popup_c8b277e2b16cef6a2f8e72eea00579ac)
+        ;
+
+        
+    
+    
+            var circle_marker_6bd8e36ef4e48092678c77b42822288e = L.circleMarker(
+                [28.5710274, 77.0719006],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b90026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.897810218978103, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_b800828045291d06f0a993b1bc1f7d72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08e8f3f926c78541a2c3ce8cfcc800e3 = $(`<div id="html_08e8f3f926c78541a2c3ce8cfcc800e3" style="width: 100.0%; height: 100.0%;">Dwarka-Sector 8, Delhi - DPCC  pm2_5: 363.0</div>`)[0];
+                popup_b800828045291d06f0a993b1bc1f7d72.setContent(html_08e8f3f926c78541a2c3ce8cfcc800e3);
+            
+        
+
+        circle_marker_6bd8e36ef4e48092678c77b42822288e.bindPopup(popup_b800828045291d06f0a993b1bc1f7d72)
+        ;
+
+        
+    
+    
+            var circle_marker_94319b9ce05fd2c9abf1127d7c7e76b6 = L.circleMarker(
+                [28.628624, 77.24106],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#b20026ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 16.16058394160584, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_425d20a9c58e5b069233a7775d85e4b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a62740b22d097088fe2c983937a826d = $(`<div id="html_0a62740b22d097088fe2c983937a826d" style="width: 100.0%; height: 100.0%;">ITO, Delhi - CPCB pm2_5: 369.0</div>`)[0];
+                popup_425d20a9c58e5b069233a7775d85e4b8.setContent(html_0a62740b22d097088fe2c983937a826d);
+            
+        
+
+        circle_marker_94319b9ce05fd2c9abf1127d7c7e76b6.bindPopup(popup_425d20a9c58e5b069233a7775d85e4b8)
+        ;
+
+        
+    
+    
+            var circle_marker_291073c10a76e833fd4874d07b8feccc = L.circleMarker(
+                [28.58028, 77.233829],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ce0b21ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.75912408759124, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_e8657d9521ce2c6efdefd98c6f698ba0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e1725fbaabe9105a048762b42dcd964 = $(`<div id="html_3e1725fbaabe9105a048762b42dcd964" style="width: 100.0%; height: 100.0%;">Jawaharlal Nehru Stadium, Delhi - DPCC pm2_5: 337.0</div>`)[0];
+                popup_e8657d9521ce2c6efdefd98c6f698ba0.setContent(html_3e1725fbaabe9105a048762b42dcd964);
+            
+        
+
+        circle_marker_291073c10a76e833fd4874d07b8feccc.bindPopup(popup_e8657d9521ce2c6efdefd98c6f698ba0)
+        ;
+
+        
+    
+    
+            var circle_marker_276868e8d68551d2918ab57667698a4f = L.circleMarker(
+                [28.570173, 76.933762],
+                {"bubblingMouseEvents": true, "color": null, "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#c90723ff", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.065693430656934, "stroke": true, "weight": 3}
+            ).addTo(map_6ca1435400489c15dbb3bd26116647aa);
+        
+    
+        var popup_8ec589fc43093d160d5e6f2952956d5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8ee1cf067c3a1fce2a1d4650e80902d = $(`<div id="html_b8ee1cf067c3a1fce2a1d4650e80902d" style="width: 100.0%; height: 100.0%;">Najafgarh, Delhi - DPCC pm2_5: 344.0</div>`)[0];
+                popup_8ec589fc43093d160d5e6f2952956d5f.setContent(html_b8ee1cf067c3a1fce2a1d4650e80902d);
+            
+        
+
+        circle_marker_276868e8d68551d2918ab57667698a4f.bindPopup(popup_8ec589fc43093d160d5e6f2952956d5f)
+        ;
+
+        
+    
+    
+    var color_map_4f5635bdd23ba6c88bdcf2144bb1ad21 = {};
+
+    
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.color = d3.scale.threshold()
+              .domain([0.0, 0.8236472945891784, 1.6472945891783568, 2.470941883767535, 3.2945891783567136, 4.118236472945892, 4.94188376753507, 5.765531062124248, 6.589178356713427, 7.412825651302605, 8.236472945891784, 9.060120240480963, 9.88376753507014, 10.707414829659319, 11.531062124248496, 12.354709418837675, 13.178356713426854, 14.002004008016032, 14.82565130260521, 15.649298597194388, 16.472945891783567, 17.296593186372746, 18.120240480961925, 18.9438877755511, 19.76753507014028, 20.59118236472946, 21.414829659318638, 22.238476953907817, 23.062124248496993, 23.88577154308617, 24.70941883767535, 25.53306613226453, 26.35671342685371, 27.180360721442884, 28.004008016032063, 28.827655310621243, 29.65130260521042, 30.4749498997996, 31.298597194388776, 32.122244488977955, 32.945891783567134, 33.76953907815631, 34.59318637274549, 35.41683366733467, 36.24048096192385, 37.06412825651302, 37.8877755511022, 38.71142284569138, 39.53507014028056, 40.35871743486974, 41.18236472945892, 42.0060120240481, 42.829659318637276, 43.653306613226455, 44.476953907815634, 45.300601202404806, 46.124248496993985, 46.947895791583164, 47.77154308617234, 48.59519038076152, 49.4188376753507, 50.24248496993988, 51.06613226452906, 51.88977955911824, 52.71342685370742, 53.53707414829659, 54.36072144288577, 55.18436873747495, 56.00801603206413, 56.831663326653306, 57.655310621242485, 58.478957915831664, 59.30260521042084, 60.12625250501002, 60.9498997995992, 61.77354709418837, 62.59719438877755, 63.42084168336673, 64.24448897795591, 65.06813627254509, 65.89178356713427, 66.71543086172345, 67.53907815631263, 68.3627254509018, 69.18637274549098, 70.01002004008016, 70.83366733466934, 71.65731462925852, 72.4809619238477, 73.30460921843688, 74.12825651302605, 74.95190380761522, 75.7755511022044, 76.59919839679358, 77.42284569138276, 78.24649298597194, 79.07014028056112, 79.8937875751503, 80.71743486973948, 81.54108216432866, 82.36472945891784, 83.18837675350701, 84.0120240480962, 84.83567134268537, 85.65931863727455, 86.48296593186373, 87.30661322645291, 88.13026052104209, 88.95390781563127, 89.77755511022045, 90.60120240480961, 91.42484969939879, 92.24849699398797, 93.07214428857715, 93.89579158316633, 94.71943887775551, 95.54308617234469, 96.36673346693387, 97.19038076152304, 98.01402805611222, 98.8376753507014, 99.66132264529058, 100.48496993987976, 101.30861723446894, 102.13226452905812, 102.9559118236473, 103.77955911823648, 104.60320641282566, 105.42685370741484, 106.25050100200401, 107.07414829659318, 107.89779559118236, 108.72144288577154, 109.54509018036072, 110.3687374749499, 111.19238476953907, 112.01603206412825, 112.83967935871743, 113.66332665330661, 114.48697394789579, 115.31062124248497, 116.13426853707415, 116.95791583166333, 117.78156312625251, 118.60521042084169, 119.42885771543087, 120.25250501002004, 121.07615230460922, 121.8997995991984, 122.72344689378758, 123.54709418837675, 124.37074148296593, 125.1943887775551, 126.01803607214428, 126.84168336673346, 127.66533066132264, 128.48897795591182, 129.31262525050101, 130.13627254509018, 130.95991983967937, 131.78356713426854, 132.6072144288577, 133.4308617234469, 134.25450901803606, 135.07815631262525, 135.90180360721442, 136.7254509018036, 137.54909819639278, 138.37274549098197, 139.19639278557113, 140.02004008016033, 140.8436873747495, 141.6673346693387, 142.49098196392785, 143.31462925851704, 144.1382765531062, 144.9619238476954, 145.78557114228457, 146.60921843687376, 147.43286573146293, 148.2565130260521, 149.08016032064128, 149.90380761523045, 150.72745490981964, 151.5511022044088, 152.374749498998, 153.19839679358716, 154.02204408817636, 154.84569138276552, 155.66933867735472, 156.49298597194388, 157.31663326653307, 158.14028056112224, 158.96392785571143, 159.7875751503006, 160.6112224448898, 161.43486973947896, 162.25851703406815, 163.0821643286573, 163.9058116232465, 164.72945891783567, 165.55310621242484, 166.37675350701403, 167.2004008016032, 168.0240480961924, 168.84769539078155, 169.67134268537075, 170.4949899799599, 171.3186372745491, 172.14228456913827, 172.96593186372746, 173.78957915831663, 174.61322645290582, 175.43687374749499, 176.26052104208418, 177.08416833667334, 177.90781563126254, 178.7314629258517, 179.5551102204409, 180.37875751503006, 181.20240480961922, 182.02605210420842, 182.84969939879758, 183.67334669338678, 184.49699398797594, 185.32064128256513, 186.1442885771543, 186.9679358717435, 187.79158316633266, 188.61523046092185, 189.43887775551102, 190.2625250501002, 191.08617234468937, 191.90981963927857, 192.73346693386773, 193.55711422845692, 194.3807615230461, 195.20440881763528, 196.02805611222445, 196.85170340681364, 197.6753507014028, 198.49899799599197, 199.32264529058116, 200.14629258517033, 200.96993987975952, 201.7935871743487, 202.61723446893788, 203.44088176352705, 204.26452905811624, 205.0881763527054, 205.9118236472946, 206.73547094188376, 207.55911823647295, 208.38276553106212, 209.2064128256513, 210.03006012024048, 210.85370741482967, 211.67735470941884, 212.50100200400803, 213.3246492985972, 214.14829659318636, 214.97194388777555, 215.79559118236472, 216.6192384769539, 217.44288577154308, 218.26653306613227, 219.09018036072143, 219.91382765531063, 220.7374749498998, 221.56112224448898, 222.38476953907815, 223.20841683366734, 224.0320641282565, 224.8557114228457, 225.67935871743487, 226.50300601202406, 227.32665330661322, 228.15030060120242, 228.97394789579158, 229.79759519038078, 230.62124248496994, 231.4448897795591, 232.2685370741483, 233.09218436873746, 233.91583166332666, 234.73947895791582, 235.56312625250501, 236.38677354709418, 237.21042084168337, 238.03406813627254, 238.85771543086173, 239.6813627254509, 240.5050100200401, 241.32865731462925, 242.15230460921845, 242.9759519038076, 243.7995991983968, 244.62324649298597, 245.44689378757516, 246.27054108216433, 247.0941883767535, 247.9178356713427, 248.74148296593185, 249.56513026052104, 250.3887775551102, 251.2124248496994, 252.03607214428857, 252.85971943887776, 253.68336673346693, 254.50701402805612, 255.33066132264528, 256.15430861723445, 256.97795591182364, 257.80160320641284, 258.62525050100203, 259.44889779559117, 260.27254509018036, 261.09619238476955, 261.91983967935874, 262.7434869739479, 263.5671342685371, 264.39078156312627, 265.2144288577154, 266.0380761523046, 266.8617234468938, 267.685370741483, 268.5090180360721, 269.3326653306613, 270.1563126252505, 270.9799599198397, 271.80360721442884, 272.62725450901803, 273.4509018036072, 274.2745490981964, 275.09819639278555, 275.92184368737475, 276.74549098196394, 277.56913827655313, 278.39278557114227, 279.21643286573146, 280.04008016032066, 280.8637274549098, 281.687374749499, 282.5110220440882, 283.3346693386774, 284.1583166332665, 284.9819639278557, 285.8056112224449, 286.6292585170341, 287.4529058116232, 288.2765531062124, 289.1002004008016, 289.9238476953908, 290.74749498997994, 291.57114228456913, 292.3947895791583, 293.2184368737475, 294.04208416833666, 294.86573146292585, 295.68937875751504, 296.5130260521042, 297.3366733466934, 298.16032064128257, 298.98396793587176, 299.8076152304609, 300.6312625250501, 301.4549098196393, 302.2785571142285, 303.1022044088176, 303.9258517034068, 304.749498997996, 305.5731462925852, 306.39679358717433, 307.2204408817635, 308.0440881763527, 308.8677354709419, 309.69138276553105, 310.51503006012024, 311.33867735470943, 312.1623246492986, 312.98597194388776, 313.80961923847696, 314.63326653306615, 315.4569138276553, 316.2805611222445, 317.10420841683367, 317.92785571142286, 318.751503006012, 319.5751503006012, 320.3987975951904, 321.2224448897796, 322.0460921843687, 322.8697394789579, 323.6933867735471, 324.5170340681363, 325.34068136272543, 326.1643286573146, 326.9879759519038, 327.811623246493, 328.63527054108215, 329.45891783567134, 330.28256513026054, 331.1062124248497, 331.92985971943887, 332.75350701402806, 333.57715430861725, 334.4008016032064, 335.2244488977956, 336.0480961923848, 336.87174348697397, 337.6953907815631, 338.5190380761523, 339.3426853707415, 340.1663326653307, 340.9899799599198, 341.813627254509, 342.6372745490982, 343.4609218436874, 344.28456913827654, 345.10821643286573, 345.9318637274549, 346.75551102204406, 347.57915831663325, 348.40280561122245, 349.22645290581164, 350.0501002004008, 350.87374749498997, 351.69739478957916, 352.52104208416836, 353.3446893787575, 354.1683366733467, 354.9919839679359, 355.8156312625251, 356.6392785571142, 357.4629258517034, 358.2865731462926, 359.1102204408818, 359.9338677354709, 360.7575150300601, 361.5811623246493, 362.40480961923845, 363.22845691382764, 364.05210420841684, 364.87575150300603, 365.69939879759517, 366.52304609218436, 367.34669338677355, 368.17034068136275, 368.9939879759519, 369.8176352705411, 370.64128256513027, 371.46492985971946, 372.2885771543086, 373.1122244488978, 373.935871743487, 374.7595190380762, 375.5831663326653, 376.4068136272545, 377.2304609218437, 378.0541082164329, 378.87775551102203, 379.7014028056112, 380.5250501002004, 381.34869739478955, 382.17234468937875, 382.99599198396794, 383.81963927855713, 384.64328657314627, 385.46693386773546, 386.29058116232466, 387.11422845691385, 387.937875751503, 388.7615230460922, 389.5851703406814, 390.40881763527057, 391.2324649298597, 392.0561122244489, 392.8797595190381, 393.7034068136273, 394.5270541082164, 395.3507014028056, 396.1743486973948, 396.99799599198394, 397.82164328657313, 398.6452905811623, 399.4689378757515, 400.29258517034066, 401.11623246492985, 401.93987975951904, 402.76352705410824, 403.5871743486974, 404.41082164328657, 405.23446893787576, 406.05811623246495, 406.8817635270541, 407.7054108216433, 408.5290581162325, 409.35270541082167, 410.1763527054108, 411.0])
+              .range(['#ffffccff', '#ffffccff', '#ffffcbff', '#ffffcaff', '#fffec9ff', '#fffec9ff', '#fffec8ff', '#fffdc7ff', '#fffdc7ff', '#fffdc6ff', '#fffdc5ff', '#fffcc5ff', '#fffcc4ff', '#fffcc3ff', '#fffbc2ff', '#fffbc2ff', '#fffbc1ff', '#fffbc0ff', '#fffac0ff', '#fffabfff', '#fffabeff', '#fff9bdff', '#fff9bdff', '#fff9bcff', '#fff9bbff', '#fff8bbff', '#fff8baff', '#fff8b9ff', '#fff7b8ff', '#fff7b8ff', '#fff7b7ff', '#fff7b6ff', '#fff6b6ff', '#fff6b5ff', '#fff6b4ff', '#fff5b4ff', '#fff5b3ff', '#fff5b2ff', '#fff4b1ff', '#fff4b1ff', '#fff4b0ff', '#fff4afff', '#fff3afff', '#fff3aeff', '#fff3adff', '#fff2acff', '#fff2acff', '#fff2abff', '#fff2aaff', '#fff1aaff', '#fff1a9ff', '#fff1a8ff', '#fff0a7ff', '#fff0a7ff', '#fff0a6ff', '#fff0a5ff', '#ffefa5ff', '#ffefa4ff', '#ffefa3ff', '#ffeea3ff', '#ffeea2ff', '#ffeea1ff', '#ffeea0ff', '#ffeda0ff', '#ffed9fff', '#ffed9eff', '#ffec9eff', '#ffec9dff', '#ffec9cff', '#ffeb9cff', '#ffeb9bff', '#ffeb9aff', '#ffea9aff', '#ffea99ff', '#ffea98ff', '#ffe998ff', '#ffe997ff', '#ffe996ff', '#ffe896ff', '#ffe895ff', '#ffe894ff', '#ffe794ff', '#ffe793ff', '#ffe792ff', '#ffe692ff', '#ffe691ff', '#ffe690ff', '#ffe68fff', '#ffe58fff', '#ffe58eff', '#ffe58dff', '#ffe48dff', '#ffe48cff', '#ffe48bff', '#ffe38bff', '#ffe38aff', '#ffe389ff', '#ffe289ff', '#ffe288ff', '#ffe287ff', '#ffe187ff', '#ffe186ff', '#ffe185ff', '#ffe085ff', '#ffe084ff', '#ffe083ff', '#ffdf83ff', '#ffdf82ff', '#ffdf81ff', '#ffde81ff', '#ffde80ff', '#ffde7fff', '#ffdd7fff', '#ffdd7eff', '#ffdd7dff', '#ffdc7dff', '#ffdc7cff', '#ffdc7bff', '#ffdc7bff', '#ffdb7aff', '#ffdb79ff', '#ffdb78ff', '#ffda78ff', '#ffda77ff', '#ffda76ff', '#fed976ff', '#fed975ff', '#fed874ff', '#fed774ff', '#fed773ff', '#fed672ff', '#fed572ff', '#fed571ff', '#fed470ff', '#fed470ff', '#fed36fff', '#fed26eff', '#fed26eff', '#fed16dff', '#fed06cff', '#fed06cff', '#fecf6bff', '#fecf6aff', '#fece6aff', '#fecd69ff', '#fecd68ff', '#fecc68ff', '#fecb67ff', '#fecb66ff', '#feca66ff', '#feca65ff', '#fec964ff', '#fec864ff', '#fec863ff', '#fec762ff', '#fec662ff', '#fec661ff', '#fec560ff', '#fec45fff', '#fec45fff', '#fec35eff', '#fec35dff', '#fec25dff', '#fec15cff', '#fec15bff', '#fec05bff', '#febf5aff', '#febf59ff', '#febe59ff', '#febe58ff', '#febd57ff', '#febc57ff', '#febc56ff', '#febb55ff', '#feba55ff', '#feba54ff', '#feb953ff', '#feb953ff', '#feb852ff', '#feb751ff', '#feb751ff', '#feb650ff', '#feb54fff', '#feb54fff', '#feb44eff', '#feb44dff', '#feb34dff', '#feb24cff', '#feb24cff', '#feb14bff', '#feb04bff', '#feb04bff', '#feaf4bff', '#feaf4aff', '#feae4aff', '#feae4aff', '#fead4aff', '#feac49ff', '#feac49ff', '#feab49ff', '#feab48ff', '#feaa48ff', '#fea948ff', '#fea948ff', '#fea847ff', '#fea847ff', '#fea747ff', '#fea647ff', '#fea646ff', '#fea546ff', '#fea546ff', '#fea446ff', '#fea345ff', '#fea345ff', '#fea245ff', '#fea245ff', '#fea144ff', '#fea044ff', '#fea044ff', '#fe9f44ff', '#fe9f43ff', '#fe9e43ff', '#fe9d43ff', '#fe9d43ff', '#fe9c42ff', '#fe9c42ff', '#fe9b42ff', '#fe9a42ff', '#fe9a41ff', '#fe9941ff', '#fe9941ff', '#fe9840ff', '#fe9740ff', '#fe9740ff', '#fe9640ff', '#fe963fff', '#fe953fff', '#fe943fff', '#fe943fff', '#fe933eff', '#fe933eff', '#fe923eff', '#fe923eff', '#fe913dff', '#fe903dff', '#fe903dff', '#fe8f3dff', '#fe8f3cff', '#fe8e3cff', '#fe8d3cff', '#fd8d3cff', '#fd8c3bff', '#fd8b3bff', '#fd8a3bff', '#fd883aff', '#fd873aff', '#fd863aff', '#fd853aff', '#fd8439ff', '#fd8339ff', '#fd8239ff', '#fd8138ff', '#fd8038ff', '#fd7f38ff', '#fd7e38ff', '#fd7d37ff', '#fd7c37ff', '#fd7b37ff', '#fd7a36ff', '#fd7936ff', '#fd7836ff', '#fd7736ff', '#fd7635ff', '#fd7535ff', '#fd7435ff', '#fd7334ff', '#fd7234ff', '#fd7134ff', '#fd7033ff', '#fd6f33ff', '#fd6e33ff', '#fd6d33ff', '#fd6c32ff', '#fd6b32ff', '#fd6a32ff', '#fd6931ff', '#fd6831ff', '#fd6731ff', '#fd6631ff', '#fd6530ff', '#fd6430ff', '#fd6330ff', '#fd622fff', '#fd612fff', '#fd602fff', '#fd5f2fff', '#fd5e2eff', '#fd5d2eff', '#fd5c2eff', '#fd5b2dff', '#fd5a2dff', '#fd592dff', '#fd582dff', '#fd572cff', '#fd562cff', '#fd552cff', '#fd542bff', '#fd532bff', '#fd522bff', '#fd512aff', '#fd502aff', '#fd4f2aff', '#fc4e2aff', '#fc4d29ff', '#fc4c29ff', '#fb4b29ff', '#fb4a29ff', '#fa4a29ff', '#fa4928ff', '#fa4828ff', '#f94728ff', '#f94628ff', '#f84527ff', '#f84427ff', '#f84427ff', '#f74327ff', '#f74226ff', '#f64126ff', '#f64026ff', '#f63f26ff', '#f53f26ff', '#f53e25ff', '#f43d25ff', '#f43c25ff', '#f43b25ff', '#f33a24ff', '#f33a24ff', '#f23924ff', '#f23824ff', '#f23724ff', '#f13623ff', '#f13523ff', '#f03523ff', '#f03423ff', '#f03322ff', '#ef3222ff', '#ef3122ff', '#ee3022ff', '#ee3022ff', '#ee2f21ff', '#ed2e21ff', '#ed2d21ff', '#ec2c21ff', '#ec2b20ff', '#ec2b20ff', '#eb2a20ff', '#eb2920ff', '#ea281fff', '#ea271fff', '#ea261fff', '#e9261fff', '#e9251fff', '#e8241eff', '#e8231eff', '#e8221eff', '#e7211eff', '#e7211dff', '#e6201dff', '#e61f1dff', '#e61e1dff', '#e51d1dff', '#e51c1cff', '#e41b1cff', '#e41b1cff', '#e31a1cff', '#e3191cff', '#e2191cff', '#e2181cff', '#e1181cff', '#e0181cff', '#e0171dff', '#df171dff', '#df161dff', '#de161dff', '#dd161dff', '#dd151dff', '#dc151eff', '#dc141eff', '#db141eff', '#da131eff', '#da131eff', '#d9131eff', '#d9121eff', '#d8121fff', '#d7111fff', '#d7111fff', '#d6111fff', '#d5101fff', '#d5101fff', '#d40f20ff', '#d40f20ff', '#d30e20ff', '#d20e20ff', '#d20e20ff', '#d10d20ff', '#d10d21ff', '#d00c21ff', '#cf0c21ff', '#cf0b21ff', '#ce0b21ff', '#ce0b21ff', '#cd0a22ff', '#cc0a22ff', '#cc0922ff', '#cb0922ff', '#ca0922ff', '#ca0822ff', '#c90822ff', '#c90723ff', '#c80723ff', '#c70623ff', '#c70623ff', '#c60623ff', '#c60523ff', '#c50524ff', '#c40424ff', '#c40424ff', '#c30424ff', '#c30324ff', '#c20324ff', '#c10225ff', '#c10225ff', '#c00125ff', '#bf0125ff', '#bf0125ff', '#be0025ff', '#be0026ff', '#bd0026ff', '#bc0026ff', '#bb0026ff', '#ba0026ff', '#b90026ff', '#b80026ff', '#b70026ff', '#b60026ff', '#b50026ff', '#b40026ff', '#b30026ff', '#b20026ff', '#b10026ff', '#b00026ff', '#af0026ff', '#ae0026ff', '#ad0026ff', '#ac0026ff', '#ab0026ff', '#aa0026ff', '#a90026ff', '#a80026ff', '#a70026ff', '#a60026ff', '#a50026ff', '#a40026ff', '#a30026ff', '#a20026ff', '#a10026ff', '#a00026ff', '#9f0026ff', '#9e0026ff', '#9d0026ff', '#9c0026ff', '#9b0026ff', '#9b0026ff', '#9a0026ff', '#990026ff', '#980026ff', '#970026ff', '#960026ff', '#950026ff', '#940026ff', '#930026ff', '#920026ff', '#910026ff', '#900026ff', '#8f0026ff', '#8e0026ff', '#8d0026ff', '#8c0026ff', '#8b0026ff', '#8a0026ff', '#890026ff', '#880026ff', '#870026ff', '#860026ff', '#850026ff', '#840026ff', '#830026ff', '#820026ff', '#810026ff', '#800026ff']);
+    
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x = d3.scale.linear()
+              .domain([0.0, 411.0])
+              .range([0, 450 - 50]);
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.legend = L.control({position: 'topright'});
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.legend.onAdd = function (map) {var div = L.DomUtil.create('div', 'legend'); return div};
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.legend.addTo(map_6ca1435400489c15dbb3bd26116647aa);
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.xAxis = d3.svg.axis()
+        .scale(color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x)
+        .orient("top")
+        .tickSize(1)
+        .tickValues([0.0, 51.375, 102.75, 154.125, 205.5, 256.875, 308.25, 359.625, 411.0]);
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.svg = d3.select(".legend.leaflet-control").append("svg")
+        .attr("id", 'legend')
+        .attr("width", 450)
+        .attr("height", 40);
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.g = color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.svg.append("g")
+        .attr("class", "key")
+        .attr("fill", "black")
+        .attr("transform", "translate(25,16)");
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.g.selectAll("rect")
+        .data(color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.color.range().map(function(d, i) {
+          return {
+            x0: i ? color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x(color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.color.domain()[i - 1]) : color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x.range()[0],
+            x1: i < color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.color.domain().length ? color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x(color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.color.domain()[i]) : color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.x.range()[1],
+            z: d
+          };
+        }))
+      .enter().append("rect")
+        .attr("height", 40 - 30)
+        .attr("x", function(d) { return d.x0; })
+        .attr("width", function(d) { return d.x1 - d.x0; })
+        .style("fill", function(d) { return d.z; });
+
+    color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.g.call(color_map_4f5635bdd23ba6c88bdcf2144bb1ad21.xAxis).append("text")
+        .attr("class", "caption")
+        .attr("y", 21)
+        .attr("fill", "black")
+        .text("pm2_5 mean");
+</script>
+</html>

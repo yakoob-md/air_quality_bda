@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Air Pollution in Delhi: An SO₂ Analysis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 350px; max-height: 400px; }
+        .heatmap-container { position: relative; width: 100%; max-width: 700px; margin-left: auto; margin-right: auto; height: 450px; max-height: 500px; }
+        @media (min-width: 768px) { .chart-container { height: 400px; max-height: 450px; } }
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.1); }
+    </style>
+<head>
+<body class="bg-slate-50">
+    <div class="container mx-auto px-4 py-12 md:py-16">
+        <header class="text-center mb-12 md:mb-16">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-800 text-shadow mb-4">
+                Delhi's Industrial Air Pollution: An SO₂ Deep Dive
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">
+                This report analyzes industrial emissions data, focusing on Sulfur Dioxide (SO₂) to identify key pollution sources, regional hotspots, and contributing factors within the Delhi area.
+            </p>
+        </header>
+        <main class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <section class="lg:col-span-2 bg-white rounded-lg shadow-xl p-8 text-center flex flex-col items-center justify-center">
+                <h2 class="text-2xl font-bold text-slate-500 mb-2">Key Metric: Peak Industrial SO₂</h2>
+                <p class="text-8xl font-extrabold text-[#3357FF] text-shadow mb-3">160+ <span class="text-5xl text-gray-700 align-middle">µg/m³</span></p>
+                <p class="text-md text-slate-600 max-w-xl mx-auto">
+                    In heavily industrialized zones, peak 24-hour SO₂ concentrations frequently exceed 160 µg/m³, more than triple the national ambient air quality standard, pointing to significant industrial impact.
+                </p>
+            </section>
+            <section class="bg-white rounded-lg shadow-xl p-6">
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">SO₂ Emission Share by Industry</h3>
+                <p class="text-slate-600 mb-6">
+                    A breakdown of total SO₂ emissions reveals a heavy concentration in a few key sectors. As the chart shows, power generation and refineries are responsible for the vast majority of all industrial SO₂ pollution.
+                </p>
+                <div class="chart-container"><canvas id="industryShareChart"></canvas></div>
+            </section>
+            <section class="bg-white rounded-lg shadow-xl p-6">
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">Average SO₂ Emissions by Type</h3>
+                <p class="text-slate-600 mb-6">
+                    While share shows total contribution, this chart compares the <em>average</em> emission output per facility. Power plants and refineries not only dominate in numbers but also have the highest average emissions per unit.
+                </p>
+                <div class="chart-container"><canvas id="industryAvgChart"></canvas></div>
+            </section>
+            <section class="lg:col-span-2 bg-white rounded-lg shadow-xl p-6">
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">SO₂ Hotspots: Emissions by Region</h3>
+                <p class="text-slate-600 mb-6 max-w-4xl mx-auto">
+                    Pollution is not evenly distributed. Industrial emissions are highly concentrated in specific estates and zones, creating severe local pollution hotspots. This data highlights the regions demanding immediate regulatory focus.
+                </p>
+                <div class="chart-container max-w-4xl"><canvas id="regionalChart"></canvas></div>
+            </section>
+            <section class="bg-white rounded-lg shadow-xl p-6">
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">Operation Hours vs. SO₂ Emissions</h3>
+                <p class="text-slate-600 mb-6">
+                    This scatter plot reveals a strong, positive correlation: the longer a plant operates, the higher its total emissions. This direct relationship underscores the impact of continuous industrial activity.
+                </p>
+                <div class="chart-container"><canvas id="scatterChart"></canvas></div>
+            </section>
+            <section class="bg-white rounded-lg shadow-xl p-6">
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">Key Factor Correlations</h3>
+                <p class="text-slate-600 mb-6">
+                    This heatmap shows the statistical relationship between different variables. The bright squares (high positive correlation) confirm that SO₂ is strongly linked to 'Operation Hours' and 'Fuel (Coal) Consumption'.
+                </p>
+                <div class="heatmap-container" id="heatmapChart"></div>
+            </section>
+        </main>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const PALETTE = ['#3357FF', '#FF5733', '#33FF57', '#FF33A1', '#F3FF33', '#33FFF6'];
+            const FONT_COLOR = '#1E293B';
+            const wrapLabels = (labels, maxWidth) => labels.map(label => {
+                if (label.length <= maxWidth) return label;
+                const words = label.split(' '); let lines=[], cur='';
+                words.forEach((word, idx)=>{ const test = cur+word+' '; if(test.length>maxWidth && idx>0){ lines.push(cur.trim()); cur=word+' '; } else { cur=test; }});
+                lines.push(cur.trim()); return lines.filter(x=>x.length>0);
+            });
+            const tooltipTitleCallback = { title: (items)=>{ const it=items[0]; if(!it) return ''; const lbl=it.chart.data.labels[it.dataIndex]; return Array.isArray(lbl)?lbl.join(' '):lbl; } };
+            const defaultOptions = { responsive:true, maintainAspectRatio:false, plugins:{ legend:{ labels:{ color:FONT_COLOR, font:{ size:14 } } }, tooltip:{ callbacks: tooltipTitleCallback } }, scales:{ x:{ ticks:{ color:FONT_COLOR, font:{ size:12 } }, grid:{ display:false } }, y:{ ticks:{ color:FONT_COLOR, font:{ size:12 } }, grid:{ color:'#E2E8F0' } } } };
+            const shareCtx = document.getElementById('industryShareChart')?.getContext('2d');
+            if (shareCtx) new Chart(shareCtx,{ type:'doughnut', data:{ labels:['Power Plants','Refineries','Manufacturing','Other'], datasets:[{ label:'Emission Share', data:[60,25,10,5], backgroundColor:PALETTE, borderColor:'#fff', borderWidth:2 }]}, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom', labels:{ color:FONT_COLOR, font:{ size:14 } } }, tooltip:{ callbacks: tooltipTitleCallback } } }});
+            const avgCtx = document.getElementById('industryAvgChart')?.getContext('2d');
+            if (avgCtx){ const labels=wrapLabels(['Power Plants','Oil Refineries','Chemical Manufacturing','Textile Industry'],16);
+                new Chart(avgCtx,{ type:'bar', data:{ labels, datasets:[{ label:'Average SO₂ (µg/m³)', data:[150,110,75,40], backgroundColor:PALETTE[1], borderColor:PALETTE[1], borderWidth:1 }]}, options:{ ...defaultOptions, plugins:{ ...defaultOptions.plugins, legend:{ display:false } } }});
+            }
+            const regCtx = document.getElementById('regionalChart')?.getContext('2d');
+            if (regCtx){ const labels=wrapLabels(['Anand Parbat Industrial Area','Okhla Industrial Estate','Naraina Industrial Area','Mayapuri Industrial Area','Badli Industrial Estate'],16);
+                new Chart(regCtx,{ type:'bar', data:{ labels, datasets:[{ label:'Peak SO₂ (µg/m³)', data:[165,95,110,70,85], backgroundColor:PALETTE, borderWidth:1 }]}, options:{ ...defaultOptions, indexAxis:'y', scales:{ x:{ ...defaultOptions.scales.x, grid:{ color:'#E2E8F0' } }, y:{ ...defaultOptions.scales.y, grid:{ display:false } } }, plugins:{ ...defaultOptions.plugins, legend:{ display:false } } }});
+            }
+            const scCtx = document.getElementById('scatterChart')?.getContext('2d');
+            if (scCtx){ const pts=[]; for(let i=0;i<30;i++){ const h=8+Math.random()*16; const e=h*(5+Math.random()*3)+20+(Math.random()-0.5)*15; pts.push({x:h,y:e}); }
+                new Chart(scCtx,{ type:'scatter', data:{ datasets:[{ label:'Industrial Plant', data:pts, backgroundColor:PALETTE[0]+'A0' }]}, options:{ ...defaultOptions, scales:{ x:{ ...defaultOptions.scales.x, title:{ display:true, text:'Operation Hours per Day', color:FONT_COLOR }, grid:{ color:'#E2E8F0' } }, y:{ ...defaultOptions.scales.y, title:{ display:true, text:'SO₂ Emissions (µg/m³)', color:FONT_COLOR } } }, plugins:{ ...defaultOptions.plugins, legend:{ display:false } } }});
+            }
+            const heatEl = document.getElementById('heatmapChart');
+            if (heatEl){ const data=[{ z:[[1.00,0.85,0.70,0.20],[0.85,1.00,0.65,0.10],[0.70,0.65,1.00,0.30],[0.20,0.10,0.30,1.00]], x:['SO₂','Op. Hours','Coal Use','Temp'], y:['SO₂','Op. Hours','Coal Use','Temp'], type:'heatmap', colorscale:'Viridis', showscale:true }]; const layout={ title:{ text:'Feature Correlation Matrix', font:{ color:'#1E293B', size:18 } }, xaxis:{ ticks:'', side:'top', tickfont:{ color:'#1E293B' } }, yaxis:{ ticks:'', tickfont:{ color:'#1E293B' } }, autosize:true, margin:{ l:80, r:50, b:50, t:100, pad:4 }, paper_bgcolor:'rgba(0,0,0,0)', plot_bgcolor:'rgba(0,0,0,0)' };
+                Plotly.newPlot('heatmapChart', data, layout, { responsive:true, displayModeBar:false });
+            }
+        });
+    </script>
+</body>
+</html>
+

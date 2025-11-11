@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Impact Analysis: Delhi Air Pollution</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+    .chart { position: relative; width: 100%; max-width: 700px; height: 380px; margin: 0 auto; }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <header class="text-center mb-10">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800">Delhi Vehicle Pollution: NO₂ and PM Analysis</h1>
+      <p class="text-lg text-gray-600 max-w-3xl mx-auto mt-3">Traffic emissions are a major source of NO₂ and fine particulates. This briefing shows key patterns and hotspots.</p>
+    </header>
+    <main class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <section class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-bold text-gray-800 mb-2 text-center">Fleet Composition vs Emissions</h2>
+        <p class="text-gray-600 text-center mb-4">Heavy-duty vehicles contribute disproportionately to NO₂/PM emissions despite a smaller fleet share.</p>
+        <div class="chart"><canvas id="fleetChart"></canvas></div>
+      </section>
+      <section class="bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-bold text-gray-800 mb-2 text-center">Regional Road NO₂ Levels</h2>
+        <p class="text-gray-600 text-center mb-4">Major corridors in Central and South-West Delhi show elevated roadside NO₂ concentrations.</p>
+        <div class="chart"><canvas id="regionChart"></canvas></div>
+      </section>
+      <section class="lg:col-span-2 bg-white rounded-xl shadow p-6">
+        <h2 class="text-xl font-bold text-gray-800 mb-2 text-center">Peak Hours and Pollution</h2>
+        <p class="text-gray-600 text-center mb-4 max-w-4xl mx-auto">Morning and evening rush hours align with the highest NO₂/PM spikes, emphasizing the need for peak-hour interventions.</p>
+        <div class="chart"><canvas id="rushChart"></canvas></div>
+      </section>
+    </main>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const PALETTE = ['#0ea5e9', '#22c55e', '#f97316', '#8b5cf6','#e11d48'];
+      const fleetCtx = document.getElementById('fleetChart')?.getContext('2d');
+      if (fleetCtx) new Chart(fleetCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Two-wheelers','Cars','Buses','Light Commercial','Heavy Duty'],
+          datasets: [
+            { label: 'Fleet Share (%)', data: [48, 35, 3, 8, 6], backgroundColor: PALETTE[0], borderRadius: 4 },
+            { label: 'Emission Share (index)', data: [15, 28, 20, 30, 45], backgroundColor: PALETTE[2], borderRadius: 4 }
+          ]
+        },
+        options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom' }}, scales:{ y:{ beginAtZero:true } } }
+      });
+      const regionCtx = document.getElementById('regionChart')?.getContext('2d');
+      if (regionCtx) new Chart(regionCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Connaught Place','Ring Road (SW)','Outer Ring (W)','ITO','NH-48 Corridor'],
+          datasets: [{ label:'Roadside NO₂ (µg/m³)', data:[78, 72, 66, 69, 75], backgroundColor: PALETTE[1], borderRadius: 4 }]
+        },
+        options: { responsive:true, maintainAspectRatio:false, indexAxis:'y', plugins:{ legend:{ display:false }}, scales:{ x:{ beginAtZero:true } } }
+      });
+      const rushCtx = document.getElementById('rushChart')?.getContext('2d');
+      if (rushCtx) new Chart(rushCtx, {
+        type: 'line',
+        data: {
+          labels: ['0','2','4','6','8','10','12','14','16','18','20','22'],
+          datasets: [
+            { label: 'NO₂ (µg/m³)', data: [32,30,28,40,72,60,45,42,55,76,58,40], borderColor: PALETTE[4], backgroundColor: PALETTE[4]+'40', tension: 0.25, fill: true },
+            { label: 'PM2.5 (µg/m³)', data: [25,22,20,35,60,52,38,36,48,65,50,35], borderColor: PALETTE[3], backgroundColor: PALETTE[3]+'40', tension: 0.25, fill: true }
+          ]
+        },
+        options: { responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom' }}, scales:{ y:{ beginAtZero:true } } }
+      });
+    });
+  </script>
+</body>
+</html>
+

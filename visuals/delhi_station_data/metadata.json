@@ -1,0 +1,18 @@
+{
+  "station_count_by_region.png": {
+    "title": "Station Coverage by Region",
+    "description": "Shows distribution of monitoring stations. Better coverage = better data quality."
+  },
+  "pollutant_boxplot_by_region.png": {
+    "title": "Pollutant Distribution by Region",
+    "description": "Box plots reveal median, quartiles, and outliers in regional pollution."
+  },
+  "top_polluted_stations.png": {
+    "title": "Top Polluted Stations",
+    "description": "Identifies stations with highest pollution levels - priority areas for intervention."
+  },
+  "station_pollutant_heatmap.png": {
+    "title": "Station-Pollutant Heatmap",
+    "description": "Shows which stations are hotspots for specific pollutants."
+  }
+}

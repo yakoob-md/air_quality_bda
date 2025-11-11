@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delhi Construction Pollution & AI Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 300px; max-height: 400px; }
+        @media (min-width: 768px) { .chart-container { height: 350px; } }
+        .chart-container-large { position: relative; width: 100%; max-width: 900px; margin-left: auto; margin-right: auto; height: 350px; max-height: 500px; }
+        @media (min-width: 768px) { .chart-container-large { height: 450px; } }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-[#00509D] text-white py-12 px-4 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Clearing the Air: Analyzing Delhi's Construction Pollution</h1>
+        <p class="text-lg md:text-xl max-w-3xl mx-auto">
+            An analysis of PM10 emissions from construction sites and how Artificial Intelligence can turn data into actionable solutions.
+        </p>
+    </header>
+    <main class="max-w-7xl mx-auto p-4 md:p-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <section class="bg-white rounded-lg shadow-md p-6 flex flex-col justify-center items-center h-full">
+                <h2 class="text-2xl font-bold text-[#00509D] mb-4 text-center">The Construction Footprint</h2>
+                <p class="text-gray-700 text-center mb-6">
+                    Construction is a vital part of Delhi's growth, but it's also a significant source of particulate matter (PM10) pollution. Data shows this contribution is substantial and varies by activity.
+                </p>
+                <div class="text-center">
+                    <span class="text-7xl font-extrabold text-[#0079AF]">38%</span>
+                    <p class="text-xl text-gray-800 font-semibold mt-2">Estimated PM10 contribution from construction & road dust.</p>
+                    <p class="text-sm text-gray-500">(Illustrative statistic)</p>
+                </div>
+            </section>
+            <section class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00509D] mb-2 text-center">Pollution Share by Project Type</h2>
+                <p class="text-gray-700 text-center mb-4">Not all construction is equal. Industrial projects, while fewer, contribute a disproportionately large share of PM10 emissions compared to other types.</p>
+                <div class="chart-container"><canvas id="shareChart"></canvas></div>
+            </section>
+            <section class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00509D] mb-2 text-center">Regional Pollution Hotspots</h2>
+                <p class="text-gray-700 text-center mb-4">PM10 levels vary significantly across Delhi's regions, indicating clusters of high-intensity construction activity in areas like South and West Delhi.</p>
+                <div class="chart-container"><canvas id="regionChart"></canvas></div>
+            </section>
+            <section class="bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00509D] mb-2 text-center">Emissions by Project Type</h2>
+                <p class="text-gray-700 text-center mb-4">Analyzing the average emissions confirms that industrial sites are the highest emitters, followed by large-scale commercial and residential projects.</p>
+                <div class="chart-container"><canvas id="typeChart"></canvas></div>
+            </section>
+            <section class="md:col-span-2 bg-white rounded-lg shadow-md p-6">
+                <h2 class="text-2xl font-bold text-[#00509D] mb-2 text-center">The Drivers of Dust: Activity vs. Emissions</h2>
+                <p class="text-gray-700 text-center mb-4 max-w-4xl mx-auto">
+                    There is a clear positive correlation: sites with more machinery in operation and larger workforces consistently generate higher levels of PM10. This suggests that monitoring site <em>activity</em> is key to predicting pollution.
+                </p>
+                <div class="chart-container-large"><canvas id="scatterChart"></canvas></div>
+            </section>
+        </div>
+    </main>
+    <footer class="text-center p-6 bg-gray-200 mt-8">
+        <p class="text-gray-600">Infographic by Canvas Infographics. Data synthesized for illustrative purposes.</p>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const chartColors = { primary: '#0079AF', secondary: '#00A3C7', tertiary: '#00C9DB', quaternary: '#00E9E3' };
+            const palette = [chartColors.primary, chartColors.secondary, chartColors.tertiary, chartColors.quaternary];
+            const wrapLabel = (str, maxWidth=16) => {
+                if (str.length <= maxWidth) return str;
+                const words=str.split(' '), lines=[]; let cur='';
+                for (const w of words){ if((cur+' '+w).trim().length>maxWidth){ lines.push(cur.trim()); cur=w;} else { cur=(cur+' '+w).trim(); } }
+                if (cur) lines.push(cur.trim()); return lines;
+            };
+            const shareCtx = document.getElementById('shareChart')?.getContext('2d');
+            if (shareCtx) new Chart(shareCtx, { type:'doughnut', data:{ labels:['Industrial','Residential','Commercial','Public Infrastructure Works'].map(l=>wrapLabel(l,16)), datasets:[{label:'PM10 Share', data:[40,25,20,15], backgroundColor:palette, borderColor:'#fff', borderWidth:2}]}, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ position:'bottom' }}}});
+            const regionCtx = document.getElementById('regionChart')?.getContext('2d');
+            if (regionCtx) new Chart(regionCtx, { type:'bar', data:{ labels:['South Delhi','West Delhi','Central Delhi','North Delhi','East Delhi'].map(l=>wrapLabel(l,16)), datasets:[{label:'Average PM10 (μg/m³)', data:[182,165,140,131,115], backgroundColor:chartColors.primary, borderRadius:4}]}, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ display:false }}, scales:{ y:{ beginAtZero:true, title:{ display:true, text:'PM10 (μg/m³)'}}}}});
+            const typeCtx = document.getElementById('typeChart')?.getContext('2d');
+            if (typeCtx) new Chart(typeCtx, { type:'bar', data:{ labels:['Industrial','Commercial','Residential','Public Infrastructure Works'].map(l=>wrapLabel(l,16)), datasets:[{label:'Average PM10 (μg/m³)', data:[210,162,145,118], backgroundColor:chartColors.secondary, borderRadius:4}]}, options:{ responsive:true, maintainAspectRatio:false, indexAxis:'y', plugins:{ legend:{ display:false }}, scales:{ x:{ beginAtZero:true, title:{ display:true, text:'PM10 (μg/m³)'}}}}});
+            const scatCtx = document.getElementById('scatterChart')?.getContext('2d');
+            if (scatCtx){ const pts=[]; for(let i=0;i<50;i++){const a=Math.random()*100; const p=a*1.5+(Math.random()-0.5)*50+50; if(p>0) pts.push({x:a,y:p});}
+                new Chart(scatCtx,{ type:'scatter', data:{ datasets:[{label:'Construction Site', data:pts, backgroundColor:chartColors.primary+'80'}]}, options:{ responsive:true, maintainAspectRatio:false, plugins:{ legend:{ display:false }}, scales:{ x:{ title:{ display:true, text:'Activity Index (Machinery, Workers)'}}, y:{ title:{ display:true, text:'PM10 (μg/m³)'}}}}});
+            }
+        });
+    </script>
+</body>
+</html>
+

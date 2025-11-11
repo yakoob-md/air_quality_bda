@@ -1,0 +1,12 @@
+region,Min,Mean,Max,Std Dev,Station Count
+Bihar (Muzaffarpur),8.0,8.0,8.0,,1
+Bihar (Patna),25.0,120.5,216.0,135.06,2
+Central Delhi,4.0,146.68,385.0,142.1,22
+East Delhi,3.0,144.83,399.0,145.91,29
+North Delhi,4.0,149.48,411.0,148.0,23
+North East Delhi,18.0,18.0,18.0,,1
+North West Delhi,6.0,117.37,400.0,141.53,19
+South Delhi,4.0,134.59,365.0,130.55,37
+South East Delhi,5.0,154.77,372.0,150.33,14
+South West Delhi,8.0,116.75,352.0,124.36,20
+West Delhi,2.0,131.33,376.0,137.1,15

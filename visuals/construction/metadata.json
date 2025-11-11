@@ -1,0 +1,26 @@
+{
+  "pm10_by_project_type.png": {
+    "title": "PM10 by Project Type",
+    "description": "Different construction types generate varying dust levels. Industrial projects have highest PM10."
+  },
+  "pm10_share_by_project.png": {
+    "title": "PM10 Share Distribution",
+    "description": "Shows relative contribution of each project type to total construction dust."
+  },
+  "pm10_by_region.png": {
+    "title": "PM10 by Region",
+    "description": "Regional variation in construction activity. Some regions have more active sites."
+  },
+  "pm10_grouped_region_type.png": {
+    "title": "PM10 by Region & Project Type",
+    "description": "Grouped view showing which project types dominate dust emissions in each region."
+  },
+  "pm10_heatmap_dust_region.png": {
+    "title": "PM10 by Dust Level & Region",
+    "description": "Shows relationship between dust generation classification and actual PM10 measurements."
+  },
+  "pm10_vs_machinery_workers.png": {
+    "title": "PM10 vs Machinery Activity",
+    "description": "More machinery and workers correlate with higher dust emissions."
+  }
+}
